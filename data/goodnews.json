@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T02:32:45.336774Z",
-  "count": 62,
-  "auto_count": 63,
+  "updated_at": "2026-11-29T10:53:01.615378Z",
+  "count": 59,
+  "auto_count": 60,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -26,16 +26,6 @@
       "score": 89
     },
     {
-      "id": "dacd12bac6b86638",
-      "category": "宇宙探索",
-      "title": "星系团 Abell 3827 的哈勃图像",
-      "text": "星系团 Abell 3827 的哈勃图像",
-      "source": "Eso.org",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBibjR1ejByLUR4WkFrQ2lpdnp3QmttdkZ5Vjl5UWdZdXl4RlpwbXdsS0dqWGVwNXVtQmwyOVVpbFFtb0lnSXRZdXJLVUdxd2hLdFlDMXNldmlWUW44MEVBdWVLRU9NdTFxZXpaN0Rn?oc=5",
-      "published_at": "2026-11-25T18:39:14Z",
-      "score": 89
-    },
-    {
       "id": "b248a415fa1ceaf4",
       "category": "粒子物理",
       "title": "费米实验室领导的团队为粒子探测器打造超快“秒表”",
@@ -53,16 +43,6 @@
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zYWRIWndDeVo0MkJKcjN0VFExQU5hZnlQcUI4NV80eHpvT2xRRUtEN0RqdTI0U3NSa3JhVVhfV0pIclNWTV90UVVOVnBFSUhkYlo2Zk1sZjVwMGVfTFRLRUJfSlZwbEdvU1NmS3dGbUMtd28?oc=5",
       "published_at": "2026-11-24T10:19:35Z",
-      "score": 83
-    },
-    {
-      "id": "b0237272f0c0e13d",
-      "category": "宇宙探索",
-      "title": "赫拉任务的不可思议的冒险——太空侦探到达",
-      "text": "赫拉任务的不可思议的冒险——太空侦探到达",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3htSGxCQkM3ZFlacmZCOEVnTXcwdExzLW0wUUpUQXkzQjhZZERxSmdlWlJDOFpfNzd4a3d5S0tGd3Y2QXR2TmdfZDdHZ2hwX1BWekswZ3ZjdDNqeUlPWmZLUEN2cnhIdVBEQWlLLUlKT3c3Z1VZY0htOXZ2eWpUR1BiWTEtVGExZGJ5WXNESXFHQW9JTk8xMUdRWE9pX1FCZFhV?oc=5",
-      "published_at": "2026-11-24T08:00:00Z",
       "score": 83
     },
     {
@@ -194,16 +174,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbVpGQlhMbXU5VC1FTUNRbFJoLV9RNTdjTmJNTXQzUElKQ2tRQldWVHZHY1dJbDM1RElhZjlSdk1KMER6eFBIREpZMGV1MkFUUFU0ZDRCN09KYzdBYTlqWFFFUHN0NVpFRlZUUEQ5S2lhLUJrS0ZybklwZlJObE1LLW9lcWF0RlU0M3VodnJB?oc=5",
       "published_at": "2026-10-30T07:00:00Z",
       "score": 90
-    },
-    {
-      "id": "c10a633442aa2241",
-      "category": "古生物学",
-      "title": "灭绝海洋板块上的大型板内地震揭示了断裂带的重新激活",
-      "text": "灭绝海洋板块上的大型板内地震揭示了断裂带的重新激活",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJZjQxSGtYUnFkd1JRSzBBWjktTmh0M1pnak1rbUpLRXUwd1pQb0lYdkdEVWJKam9jeGUxMXFEcWhYRGZfTk1hdHV3dHBhQkZIOHNfV0djM3M2T0ZRenVzSlZVT3g?oc=5",
-      "published_at": "2026-10-30T07:00:00Z",
-      "score": 83
     },
     {
       "id": "2bbdc1f01ba47642",
@@ -396,16 +366,6 @@
       "score": 90
     },
     {
-      "id": "6187325b6e1eaaa7",
-      "category": "粒子物理",
-      "title": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
-      "text": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBad1diZ25MNVNKMHp4WklQekxLU25EMjZIbHVxYzhMd1FVTVJITFc2cVZWb0Y3Wk9yU2ZuWTRrRlRqSDRnYllPZHFub2Q3QnpuVW9pbWNFcGtHZ3lRVTB5QkVqUkJsUQ?oc=5",
-      "published_at": "2026-09-24T06:59:52Z",
-      "score": 96
-    },
-    {
       "id": "3ad10587cee2946c",
       "category": "粒子物理",
       "title": "搜索 $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$ 质子-质子碰撞中 X 型双希格斯双峰模型中一对附加希格斯玻色子的非共振产生",
@@ -486,6 +446,16 @@
       "score": 83
     },
     {
+      "id": "fa606acd3c8de1b5",
+      "category": "古生物学",
+      "title": "蜥脚类恐龙皮肤的颜色。评论：“化石黑素体揭示了蜥脚类恐龙的颜色图案”（2025 年），作者：Gallagher 等人。",
+      "text": "蜥脚类恐龙皮肤的颜色。评论：“化石黑素体揭示了蜥脚类恐龙的颜色图案”（2025 年），作者：Gallagher 等人。",
+      "source": "royalsocietypublishing.org",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0ptc1BnTzVuMVQ4SDZKRGp3eFFIb0xfMXdfZGNTYWJKVFAwWDgyYmV0amdVeXViYWFvM19IMXFYZGJXdTJTNS1BYkM3eXY4ajZUWUFLd2dsVXBlOGdzeGFRdVJQNjFyREUyVkxRWExTT1hqOWhMT3hZSGVURE95QTJ4aW10UGZGaHZlMjVkVTJWNzJ0RmI0LXZKdWZzNXN5SGpES2JQYkJUY0ZmRDNlRA?oc=5",
+      "published_at": "2026-09-09T07:00:00Z",
+      "score": 95
+    },
+    {
       "id": "703c0b563fef4786",
       "category": "粒子物理",
       "title": "寻找潮汐破坏事件中的中微子排放",
@@ -493,16 +463,6 @@
       "source": "IceCube Neutrino Observatory",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVpKeTZCZWlfY1RMRGVRTENFbFYxaGJHTlZibU45VElrTnVoeWtVQS0ycnF1RlpLUWtqN3NtbXRhb3RlVDNWenlMQTlidy1KR0x1Skl6ckl5YUFqMG9YdlJ6NnpFQ1R3OFFxYTlMWFVDMWJ1QWlCU1RTU3JkaXhtS0xBVVFuY0xhOHJyS29aLVdVdm5RSUozam8xS2lwdGJldkFYTVdJUm0?oc=5",
       "published_at": "2026-09-09T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "2f259e18d03dadfa",
-      "category": "古生物学",
-      "title": "脚跟着地机制揭示了古人类双足行走的进化权衡",
-      "text": "脚跟着地机制揭示了古人类双足行走的进化权衡",
-      "source": "PNAS",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUGd3TGlMcnJvS3VlRGhNRGh6Q3M4RXZlYXJxdXMyUG1EYWlSM3AtLUJwdU5nYVctWnBaRUJZUWl5YjlsWDNxRTlNN2ducmstSTJzODVXVzJMSnBX?oc=5",
-      "published_at": "2026-09-08T18:42:37Z",
       "score": 83
     },
     {
@@ -584,6 +544,16 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wOE9wMjdRcW42X1ZrOWtkNnVhRlZDWGZtYlpHeVpTNzBITzJMR1gwZDRkNGRza2k5VWVZc2RQREdLN2h1S1dVS25fdHBhVzBzLUg1TGl0QQ?oc=5",
       "published_at": "2026-08-10T07:00:00Z",
       "score": 83
+    },
+    {
+      "id": "d3fd5b81fc4873f2",
+      "category": "宇宙探索",
+      "title": "超新星 SN 2026gzf 宿主星系爆炸前的 DECam 图像（2016 年 3 月 9 日）",
+      "text": "超新星 SN 2026gzf 宿主星系爆炸前的 DECam 图像（2016 年 3 月 9 日）",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbDBkWUFJZGZUM1dwTGRLaTdUWEtfMEZmbW5hbTZKMWZfMklNVXVUeVBOUW5pZXNidHNCSndkNk1Tekc2SlFyRTI5R3JYSy1lTnFpcWJkZmRrRU0?oc=5",
+      "published_at": "2026-08-05T07:00:00Z",
+      "score": 89
     },
     {
       "id": "51ea8add2dba8082",
