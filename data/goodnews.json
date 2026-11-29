@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T10:53:01.615378Z",
-  "count": 59,
-  "auto_count": 60,
+  "updated_at": "2026-11-29T19:05:46.921771Z",
+  "count": 61,
+  "auto_count": 62,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -46,6 +46,16 @@
       "score": 83
     },
     {
+      "id": "b0237272f0c0e13d",
+      "category": "宇宙探索",
+      "title": "赫拉任务的不可思议的冒险——太空侦探到达",
+      "text": "赫拉任务的不可思议的冒险——太空侦探到达",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3htSGxCQkM3ZFlacmZCOEVnTXcwdExzLW0wUUpUQXkzQjhZZERxSmdlWlJDOFpfNzd4a3d5S0tGd3Y2QXR2TmdfZDdHZ2hwX1BWekswZ3ZjdDNqeUlPWmZLUEN2cnhIdVBEQWlLLUlKT3c3Z1VZY0htOXZ2eWpUR1BiWTEtVGExZGJ5WXNESXFHQW9JTk8xMUdRWE9pX1FCZFhV?oc=5",
+      "published_at": "2026-11-24T08:00:00Z",
+      "score": 83
+    },
+    {
       "id": "4e6f7ded87f53161",
       "category": "宇宙探索",
       "title": "NASA 的 ESCAPADE 在前往火星的途中捕捉到了地球的分离图像",
@@ -53,16 +63,6 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTlxRy1kN0ROVUI3dnQzSWFBY2QtSURDM1BmSUdpSE1jU2tpQlNCY2V5RTlFcHlqWU9nWTVFbmc3U2pMX2pDVnlaSEpMWm1KNTVGN3lPSW5rVlA2Ukp4eHpacTNGaDFLNGIwN3UtbDB2Wi1zTXN0QmhOdlpiWDk4dVhRcGs3bXNmQXZfdTZBaHlSUVVSOU1DMnFmZjhaX1dUUDBSODVTNkJtWWdLNjU2YlFQaFQyVi1jOVE?oc=5",
       "published_at": "2026-11-23T16:53:07Z",
-      "score": 83
-    },
-    {
-      "id": "aae2afc7d4c48b39",
-      "category": "粒子物理",
-      "title": "使用 nuSCOPE 中微子标记进行短基线振荡搜索的新方法",
-      "text": "使用 nuSCOPE 中微子标记进行短基线振荡搜索的新方法",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53TXpoTmpjMlRJeVg1N24zUFV5MDZPX3dvNnBnNnRjWHBBV01qcHVRM2x6U1JKbnpIS3lsZmVIR0k0TFFXSmlqTEJzNVVXQnF3Z0ZiUllOQmEzTXZUcU5iRzlGR3lvQQ?oc=5",
-      "published_at": "2026-11-19T17:11:06Z",
       "score": 83
     },
     {
@@ -126,6 +126,26 @@
       "score": 83
     },
     {
+      "id": "916c6d9d60cea43a",
+      "category": "古生物学",
+      "title": "美国怀俄明州兰斯地层存在上白垩纪岸线矿床的证据",
+      "text": "美国怀俄明州兰斯地层存在上白垩纪岸线矿床的证据",
+      "source": "PLOS",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BZ3pmS1RLYlF4NVdRMmNkdkM2dUZpS0hDb2tQaktkV3FGeG5UWnVuMU9hS1FWSGtqWHZvb29Ea3FudWNDOGdXU0FaTm5VN0RzakNGRS1wX2tXWXdBRi1nOThaZk5qQk5wSC1hak96ZXVvUDdERzJRV0xPdUdiUQ?oc=5",
+      "published_at": "2026-11-12T19:05:16Z",
+      "score": 83
+    },
+    {
+      "id": "344e88052199e1aa",
+      "category": "宇宙探索",
+      "title": "Euclid 为其有史以来最好的 3D 宇宙地图奠定了基础",
+      "text": "Euclid 为其有史以来最好的 3D 宇宙地图奠定了基础",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjNQRmMzN3VCZXU5aXNqb1VqN0JsZlVGZHZzRmlhcTR6VUU1LUlpUHNDQ25FWlNoRmZxUzZDc3A2QXJaVTRZV3VURFlLQ0Y5bmZpbGk3WnZpSXFsUDV0WEhQRENkbVB6VkxfallrTmFib2F4S2pXbHpHQmFYcHNxWmEtWExuUVMxcnV2bkhGbjZBUUJodE5fdUhsQ2hsTFJYd3lVOGthNjBSTmQwdUJXc2Z1NzN3VFZ5ejc2T2ZOa2NGaG9LLW5xSmZlTkd0TGV4OXc?oc=5",
+      "published_at": "2026-11-12T08:00:00Z",
+      "score": 83
+    },
+    {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
       "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
@@ -176,12 +196,12 @@
       "score": 90
     },
     {
-      "id": "2bbdc1f01ba47642",
+      "id": "c10a633442aa2241",
       "category": "古生物学",
-      "title": "埃迪卡拉纪中期到寒武纪早期，后生动物多样化的特点是进化速度加快",
-      "text": "埃迪卡拉纪中期到寒武纪早期，后生动物多样化的特点是进化速度加快",
-      "source": "Science",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2bVNUeEVPRkdZUjUzczRBNklsZXBkWERBZnc0Rm0wbnJWRThZMmZwcTc4bERaOUw0N05PU1pPQ2QxU0ljX2k3bm9iRkZkZk9hYVVCb0hJb29vNGVOZHNz?oc=5",
+      "title": "灭绝海洋板块上的大型板内地震揭示了断裂带的重新激活",
+      "text": "灭绝海洋板块上的大型板内地震揭示了断裂带的重新激活",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJZjQxSGtYUnFkd1JRSzBBWjktTmh0M1pnak1rbUpLRXUwd1pQb0lYdkdEVWJKam9jeGUxMXFEcWhYRGZfTk1hdHV3dHBhQkZIOHNfV0djM3M2T0ZRenVzSlZVT3g?oc=5",
       "published_at": "2026-10-30T07:00:00Z",
       "score": 83
     },
@@ -386,16 +406,6 @@
       "score": 78
     },
     {
-      "id": "ba83eaa321aa8de2",
-      "category": "粒子物理",
-      "title": "具有胶子辐射效应的强子碰撞中完全魅力四夸克的产生",
-      "text": "具有胶子辐射效应的强子碰撞中完全魅力四夸克的产生",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ndDJQVlo5d3ZUUjJpR1BRSkVBYlBfQUlibS0ycDV2WUI5Z0RBVFBxeUFPT2lROFNCcVhLRktJR0Q0VTF4VlBNb2Yxb0dzeElidEdGRHhGVjdCRXkyODBtRDd1MFpBZw?oc=5",
-      "published_at": "2026-09-21T17:05:34Z",
-      "score": 89
-    },
-    {
       "id": "f009c63eb97a5bdd",
       "category": "宇宙探索",
       "title": "美国宇航局的发现揭示了早期火星上复杂的水系统",
@@ -463,6 +473,16 @@
       "source": "IceCube Neutrino Observatory",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVpKeTZCZWlfY1RMRGVRTENFbFYxaGJHTlZibU45VElrTnVoeWtVQS0ycnF1RlpLUWtqN3NtbXRhb3RlVDNWenlMQTlidy1KR0x1Skl6ckl5YUFqMG9YdlJ6NnpFQ1R3OFFxYTlMWFVDMWJ1QWlCU1RTU3JkaXhtS0xBVVFuY0xhOHJyS29aLVdVdm5RSUozam8xS2lwdGJldkFYTVdJUm0?oc=5",
       "published_at": "2026-09-09T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "2f259e18d03dadfa",
+      "category": "古生物学",
+      "title": "脚跟着地机制揭示了古人类双足行走的进化权衡",
+      "text": "脚跟着地机制揭示了古人类双足行走的进化权衡",
+      "source": "PNAS",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUGd3TGlMcnJvS3VlRGhNRGh6Q3M4RXZlYXJxdXMyUG1EYWlSM3AtLUJwdU5nYVctWnBaRUJZUWl5YjlsWDNxRTlNN2ducmstSTJzODVXVzJMSnBX?oc=5",
+      "published_at": "2026-09-08T18:42:37Z",
       "score": 83
     },
     {
@@ -546,16 +566,6 @@
       "score": 83
     },
     {
-      "id": "d3fd5b81fc4873f2",
-      "category": "宇宙探索",
-      "title": "超新星 SN 2026gzf 宿主星系爆炸前的 DECam 图像（2016 年 3 月 9 日）",
-      "text": "超新星 SN 2026gzf 宿主星系爆炸前的 DECam 图像（2016 年 3 月 9 日）",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbDBkWUFJZGZUM1dwTGRLaTdUWEtfMEZmbW5hbTZKMWZfMklNVXVUeVBOUW5pZXNidHNCSndkNk1Tekc2SlFyRTI5R3JYSy1lTnFpcWJkZmRrRU0?oc=5",
-      "published_at": "2026-08-05T07:00:00Z",
-      "score": 89
-    },
-    {
       "id": "51ea8add2dba8082",
       "category": "古生物学",
       "title": "寒武纪早期最早的带有管管的头足类动物",
@@ -582,6 +592,16 @@
       "text": "博物馆科学家命名的新津巴布韦恐龙物种揭示了非洲隐藏的历史",
       "source": "Natural History Museum",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDVkSFRfU1hMQl9LdUpvZm9tYktqelRyLVpaX3hBWWJ2U29yaWZwMnpIS3F6RFpSa1JDY19la3hzMXE3TzVwVENtRE16NFctRFdKejlUdG1hSEJwRmdZUGwtOXN4eExzUzBJOFRVWTFkRUdmQU13R1QxbXppS2JSYUJITjBPeGJDYWc1U1dLU0lNaDFJdkNZeF9GZjNKZnZMemsyT19fcjZlZWstdUo4eHM1dEJpejI2UzNN?oc=5",
+      "published_at": "2026-07-29T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "2517175562575c7c",
+      "category": "古生物学",
+      "title": "一种会发出气味和发光的萤火虫亲戚：白垩纪萤火虫中复杂信号系统的证据",
+      "text": "一种会发出气味和发光的萤火虫亲戚：白垩纪萤火虫中复杂信号系统的证据",
+      "source": "royalsocietypublishing.org",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFV3MFlyT1lHbml2ZmN6a0d5NE51Z2VoTEhmVEVKczloQ2NhTjNLWmJWaFN6bHJyM0czYzBDWUt3RU1yc3RuRHIxTlVMbTU4RS1MSUZkWGpaRUt1cU96VS04UE44YmRDODNQV1JhT0l0eXhVVmJjNWs5YWZYS2FMU1ZzLVA0dUNPVS1GaG5HcUw1NmdHODZ0N0JOMUZpY2JBaE1JMDI0Y0pDdUI0TDR6YW0zaWlXZw?oc=5",
       "published_at": "2026-07-29T07:00:00Z",
       "score": 83
     },
