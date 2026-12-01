@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-11-30T23:37:18.582424Z",
-  "count": 62,
+  "updated_at": "2026-12-01T12:08:15.515974Z",
+  "count": 61,
   "auto_count": 63,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "b84de6f666781eb7",
+      "category": "宇宙探索",
+      "title": "新发现的星系超星系团PLCK G214.6+37.0",
+      "text": "新发现的星系超星系团PLCK G214.6+37.0",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDVpN0tsSVFueXRRMzUtd3RDTXJSc09lNWdiRXBXMXlNZVVEWElzS3hqY3pMNGozcno5M0VZZzc3aUVMVWtTQU9mTWk5RzRoM0FJWlhjTUM2OUdJbEwwS1lGVmpSV0MxeTZGckdLSFJwVjBVSEZ3Q3AxcVZRR3pkamlmODBOSnM?oc=5",
+      "published_at": "2026-11-29T05:47:58Z",
+      "score": 89
+    },
     {
       "id": "617b93a2c12d52d1",
       "category": "宇宙探索",
@@ -33,16 +43,6 @@
       "source": "Fermilab",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
       "published_at": "2026-11-24T14:32:11Z",
-      "score": 83
-    },
-    {
-      "id": "b0237272f0c0e13d",
-      "category": "宇宙探索",
-      "title": "赫拉任务的不可思议的冒险——太空侦探到达",
-      "text": "赫拉任务的不可思议的冒险——太空侦探到达",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3htSGxCQkM3ZFlacmZCOEVnTXcwdExzLW0wUUpUQXkzQjhZZERxSmdlWlJDOFpfNzd4a3d5S0tGd3Y2QXR2TmdfZDdHZ2hwX1BWekswZ3ZjdDNqeUlPWmZLUEN2cnhIdVBEQWlLLUlKT3c3Z1VZY0htOXZ2eWpUR1BiWTEtVGExZGJ5WXNESXFHQW9JTk8xMUdRWE9pX1FCZFhV?oc=5",
-      "published_at": "2026-11-24T08:00:00Z",
       "score": 83
     },
     {
@@ -96,16 +96,6 @@
       "score": 83
     },
     {
-      "id": "d2c7e1d684baefa4",
-      "category": "宇宙探索",
-      "title": "美国宇航局邀请媒体和公众观看罗马望远镜的第一批图像",
-      "text": "美国宇航局邀请媒体和公众观看罗马望远镜的第一批图像",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcktfNTROLW9QM3M4dW5JT0ZrQUNiNHc0Sm9DNnFNV05sd0xiTGpSWFV5ODZ6OG8wcjc2ZkNkelJLcXc3RFc5RVRGMWNhM2ZyQjBXaVRVTUFQX0JhNDl1Y0ExY091TlJCWU9rV1pQdzdvS0FCdU9DU1ZJM1BPNFZzUnMxdE5iNzVVbkl4N2c1SXRxZHN1emN2cVFDQlpUOFU?oc=5",
-      "published_at": "2026-11-17T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "dfe5b9c855704f7d",
       "category": "古生物学",
       "title": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
@@ -138,8 +128,8 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
-      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
+      "text": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
@@ -356,6 +346,16 @@
       "score": 83
     },
     {
+      "id": "31c5893fd9d18739",
+      "category": "宇宙探索",
+      "title": "成功飞越地球改善了 Juice 飞往木星的航线",
+      "text": "成功飞越地球改善了 Juice 飞往木星的航线",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDBWMjM3alBkZGJ0aDdVa2NReEpMWTVZV3ZxcUdtaTFma003ZG1yNV9oeUQwelZaa0ZFNnN4VzlHQW1mMHV6ei01V2ZvYUxibzd3NGJGYzdJRWpoQXczb20zWmxEUDJxT1BrdkEtSVlvMmV3aFJLSlY0MjhTMXZEVGxhYmtGZ1BRVnpjaVZtT3hEYlh4U2Vta3hWcjhEWUZfUkpNVmQxUkQ2VUhLR2JHY3QwSEVteFJlaW5Kc2NXZw?oc=5",
+      "published_at": "2026-09-28T07:00:00Z",
+      "score": 83
+    },
+    {
       "id": "eef61633e40dd416",
       "category": "粒子物理",
       "title": "使用氩气吸收中微子的第一个证据",
@@ -486,14 +486,14 @@
       "score": 83
     },
     {
-      "id": "96e51e289d764f5b",
-      "category": "粒子物理",
-      "title": "使用暗物质探测器 XENONnT 探索中微子雾（及其他）",
-      "text": "使用暗物质探测器 XENONnT 探索中微子雾（及其他）",
-      "source": "Agenda (Indico)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjllajRzYjlhaks2Z0JHS3pLMzRtOGJHc2dqLXFZdUw3RlB1TmZDZXNwOVdZeTJ6Qzh5RHVscWZ1Q2xJQ1Y4YWp5LW1ISnpQc2FDQ2VYTXUzZVlGSG9rdWlPSG1CRWNiY3lXdVZZTTI5VllLV2MtUzRTVHBoVVAxTU1XS2taQW1PU1l6UEY4b3VLc1owVUJsNmdRbFhRM3NEUlllYXdMREtZVDZlUEVBNmUwSVFmemlwZENnWQ?oc=5",
+      "id": "3fdcf5b6d435a1b9",
+      "category": "宇宙探索",
+      "title": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
+      "text": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
+      "source": "Eso.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DalZDUVBjSjhldHA0SzNrX00weW9oWXJfUEpsdTZpUGhTaVYzSGQtb3A0UGFMZ0Z0N0xFTmFDcl9vU1Q5U0xWNzRzUmtHUDEwUjkyNk9GM1VvMk1KbF9z?oc=5",
       "published_at": "2026-09-03T07:00:00Z",
-      "score": 89
+      "score": 90
     },
     {
       "id": "seed-esa-bepicolombo-20260903",
@@ -528,8 +528,8 @@
     {
       "id": "0def6259205820b8",
       "category": "宇宙探索",
-      "title": "夏威夷学生命名为闪闪发光的银河对双胞胎精神一起描绘生活的图像",
-      "text": "夏威夷学生命名为闪闪发光的银河对双胞胎精神一起描绘生活的图像",
+      "title": "夏威夷学生命名闪闪发光的银河对双胞胎精神一起描绘生活的形象",
+      "text": "夏威夷学生命名闪闪发光的银河对双胞胎精神一起描绘生活的形象",
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PbmVGN0VRTU1ER3UtYXBXOTExU0dIM0tBWXowZHJnVldiY3V3WmgySnZfc2tCT3Jud2tWNEhTUGppWS1PUmdfbm01OGswQ1A2elZnUl9Kcw?oc=5",
       "published_at": "2026-09-01T07:00:00Z",
@@ -574,16 +574,6 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wOE9wMjdRcW42X1ZrOWtkNnVhRlZDWGZtYlpHeVpTNzBITzJMR1gwZDRkNGRza2k5VWVZc2RQREdLN2h1S1dVS25fdHBhVzBzLUg1TGl0QQ?oc=5",
       "published_at": "2026-08-10T07:00:00Z",
       "score": 83
-    },
-    {
-      "id": "d3fd5b81fc4873f2",
-      "category": "宇宙探索",
-      "title": "超新星 SN 2026gzf 宿主星系爆炸前的 DECam 图像（2016 年 3 月 9 日）",
-      "text": "超新星 SN 2026gzf 宿主星系爆炸前的 DECam 图像（2016 年 3 月 9 日）",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbDBkWUFJZGZUM1dwTGRLaTdUWEtfMEZmbW5hbTZKMWZfMklNVXVUeVBOUW5pZXNidHNCSndkNk1Tekc2SlFyRTI5R3JYSy1lTnFpcWJkZmRrRU0?oc=5",
-      "published_at": "2026-08-05T07:00:00Z",
-      "score": 89
     },
     {
       "id": "51ea8add2dba8082",
