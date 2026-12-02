@@ -1,10 +1,30 @@
 {
-  "updated_at": "2026-12-01T12:08:15.515974Z",
-  "count": 61,
-  "auto_count": 63,
+  "updated_at": "2026-12-02T11:11:45.065826Z",
+  "count": 58,
+  "auto_count": 59,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "31fadf16fd91a970",
+      "category": "宇宙探索",
+      "title": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
+      "text": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
+      "published_at": "2026-12-02T09:18:33Z",
+      "score": 83
+    },
+    {
+      "id": "d0518d20c5d84e91",
+      "category": "粒子物理",
+      "title": "物理评论快报 - 已接受论文：利用 LUX-ZEPLIN (LZ) 实验在扩展核反冲能量窗口中寻找暗物质粒子相互作用",
+      "text": "物理评论快报 - 已接受论文：利用 LUX-ZEPLIN (LZ) 实验在扩展核反冲能量窗口中寻找暗物质粒子相互作用",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnMGU5SFdHdC1sR0tBWVJFeHkycVVNUWJoNEZhR3J3c3dndE5RQXZpdGsyZmxoX05OWm52UDhzeHNaOVpSSjdnNkktbW5EUDZOQndZanU5b0tkb2JDZkxSS0xxWThkQQ?oc=5",
+      "published_at": "2026-12-01T23:26:20Z",
+      "score": 89
+    },
     {
       "id": "b84de6f666781eb7",
       "category": "宇宙探索",
@@ -52,7 +72,7 @@
       "text": "NASA 的 ESCAPADE 在前往火星的途中捕捉到了地球的分离图像",
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTlxRy1kN0ROVUI3dnQzSWFBY2QtSURDM1BmSUdpSE1jU2tpQlNCY2V5RTlFcHlqWU9nWTVFbmc3U2pMX2pDVnlaSEpMWm1KNTVGN3lPSW5rVlA2Ukp4eHpacTNGaDFLNGIwN3UtbDB2Wi1zTXN0QmhOdlpiWDk4dVhRcGs3bXNmQXZfdTZBaHlSUVVSOU1DMnFmZjhaX1dUUDBSODVTNkJtWWdLNjU2YlFQaFQyVi1jOVE?oc=5",
-      "published_at": "2026-11-23T16:53:07Z",
+      "published_at": "2026-11-23T08:00:00Z",
       "score": 83
     },
     {
@@ -66,16 +86,6 @@
       "score": 83
     },
     {
-      "id": "f43c654d9a7335f8",
-      "category": "粒子物理",
-      "title": "PandaX-4T Run 2 数据首次表明低能太阳中微子电子散射",
-      "text": "PandaX-4T Run 2 数据首次表明低能太阳中微子电子散射",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVkplWmlTTnJFZGNtSWFXaEEtYkotQUJoOVM5Mlduc2JVVVdVRVdBQmZOV0FlaUZSOFVaVFhjd0p3N3pMY1FnNkdNcmtxaGstTE1YME80aHllTVJxUGdKNGNjN0ViUQ?oc=5",
-      "published_at": "2026-11-18T15:52:25Z",
-      "score": 83
-    },
-    {
       "id": "958e8b069bd7adbe",
       "category": "粒子物理",
       "title": "改进对μ子电偶极矩的直接限制",
@@ -83,6 +93,16 @@
       "source": "APS Journals",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUVA0dDV2c3BxQTJQTW9vTlNqcFZTU3ZWbEhuNGtTVU9yTzYtcEFKbno5SldvOFNUZk9na1NIcWZ5SDktVkNfUVluS1JGMmpOVDZZTFI4Q3ZJM0RxZHBsUG8yeFlxdw?oc=5",
       "published_at": "2026-11-18T15:52:24Z",
+      "score": 83
+    },
+    {
+      "id": "f43c654d9a7335f8",
+      "category": "粒子物理",
+      "title": "PandaX-4T Run 2 数据首次表明低能太阳中微子电子散射",
+      "text": "PandaX-4T Run 2 数据首次表明低能太阳中微子电子散射",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVkplWmlTTnJFZGNtSWFXaEEtYkotQUJoOVM5Mlduc2JVVVdVRVdBQmZOV0FlaUZSOFVaVFhjd0p3N3pMY1FnNkdNcmtxaGstTE1YME80aHllTVJxUGdKNGNjN0ViUQ?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
       "score": 83
     },
     {
@@ -143,6 +163,16 @@
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
       "published_at": "2026-11-10T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "1dc1bfad369dc01c",
+      "category": "粒子物理",
+      "title": "寻找新物理学中中微子中性流和带电电流事件之间的互补性",
+      "text": "寻找新物理学中中微子中性流和带电电流事件之间的互补性",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPMU1YVUtpcDhzQXJGUVNpdk5DSGstdV9UQktpV01XYlZKNDJtVHpMMXp1Nm92Qm55NGowUlFzTHg1bWpaeDZFTS1UdE1sbklmTDlBTmNpRFUzcnl3SU5mNTNlV2hwZw?oc=5",
+      "published_at": "2026-11-09T21:06:44Z",
       "score": 83
     },
     {
@@ -234,16 +264,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tdlAzcHZEMDZsNlFlRGo0Yml5eUtxbVJnMWM3cXFmaFVuc0FVMjVPSEZwZHk0UnZoQ3ZFdkstODZpdmlsX2s4cGVrc3M4Zk1uRmR1clQtZjE4dGxNaDZqbTRoV0RkUQ?oc=5",
       "published_at": "2026-10-23T07:00:00Z",
       "score": 90
-    },
-    {
-      "id": "abff581823346a3c",
-      "category": "粒子物理",
-      "title": "质子中横向动量相关和共线帕子分布的首次同步分析",
-      "text": "质子中横向动量相关和共线帕子分布的首次同步分析",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14b2dlZ19IYnRtZ3YyLTg4RGVHU0dESmc4Vk9lb1JHZWxIOEZtZjFRcmdRNFltUi1rNHZEdVQ1cEtsS1h3MEhRMm4tX2R5Nm96WlZpRTVHVFdhMDRfU2FtSi1TU3NiQQ?oc=5",
-      "published_at": "2026-10-22T03:51:18Z",
-      "score": 83
     },
     {
       "id": "fdc9823de901a7e8",
@@ -366,6 +386,16 @@
       "score": 90
     },
     {
+      "id": "583253ef21e6f08a",
+      "category": "古生物学",
+      "title": "利用化石证据重建古环境 - 最新研究和新闻",
+      "text": "利用化石证据重建古环境 - 最新研究和新闻",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc01XbENpVHdjMWN4WFJXMS1tcDhEX1FRTUVQcElzTnNzdS1uVTFvb29FUFFnSUZMcVNzSmctMVR1ZHhfbFRBYkYtWVFmbTVYdV90eTFJQVJLRm1NZ1lMUDFZRnlsSWJ0cDNmTmE5bHVHX2ViUENRbXhEc3FlaG1VV2pDRGJPRnM4MDhxNWstVWI?oc=5",
+      "published_at": "2026-09-24T14:55:14Z",
+      "score": 97
+    },
+    {
       "id": "6187325b6e1eaaa7",
       "category": "粒子物理",
       "title": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
@@ -476,16 +506,6 @@
       "score": 83
     },
     {
-      "id": "2f259e18d03dadfa",
-      "category": "古生物学",
-      "title": "脚跟着地机制揭示了古人类双足行走的进化权衡",
-      "text": "脚跟着地机制揭示了古人类双足行走的进化权衡",
-      "source": "PNAS",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUGd3TGlMcnJvS3VlRGhNRGh6Q3M4RXZlYXJxdXMyUG1EYWlSM3AtLUJwdU5nYVctWnBaRUJZUWl5YjlsWDNxRTlNN2ducmstSTJzODVXVzJMSnBX?oc=5",
-      "published_at": "2026-09-08T18:42:37Z",
-      "score": 83
-    },
-    {
       "id": "3fdcf5b6d435a1b9",
       "category": "宇宙探索",
       "title": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
@@ -494,6 +514,16 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DalZDUVBjSjhldHA0SzNrX00weW9oWXJfUEpsdTZpUGhTaVYzSGQtb3A0UGFMZ0Z0N0xFTmFDcl9vU1Q5U0xWNzRzUmtHUDEwUjkyNk9GM1VvMk1KbF9z?oc=5",
       "published_at": "2026-09-03T07:00:00Z",
       "score": 90
+    },
+    {
+      "id": "96e51e289d764f5b",
+      "category": "粒子物理",
+      "title": "使用暗物质探测器 XENONnT 探索中微子雾（及其他）",
+      "text": "使用暗物质探测器 XENONnT 探索中微子雾（及其他）",
+      "source": "Agenda (Indico)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjllajRzYjlhaks2Z0JHS3pLMzRtOGJHc2dqLXFZdUw3RlB1TmZDZXNwOVdZeTJ6Qzh5RHVscWZ1Q2xJQ1Y4YWp5LW1ISnpQc2FDQ2VYTXUzZVlGSG9rdWlPSG1CRWNiY3lXdVZZTTI5VllLV2MtUzRTVHBoVVAxTU1XS2taQW1PU1l6UEY4b3VLc1owVUJsNmdRbFhRM3NEUlllYXdMREtZVDZlUEVBNmUwSVFmemlwZENnWQ?oc=5",
+      "published_at": "2026-09-03T07:00:00Z",
+      "score": 89
     },
     {
       "id": "seed-esa-bepicolombo-20260903",
@@ -554,66 +584,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRFZsRG1hejlQUDlyck1BYTZ1eUVydTZiRkdlVTRLZk5uU1B3MWU1OTNPN19oSGZINnZJUWhpV1piY0h3VUhwT3lub21wRGozUDVNZlNERWUzYWd1?oc=5",
       "published_at": "2026-08-25T17:33:06Z",
       "score": 99
-    },
-    {
-      "id": "b050ee82b7767fdd",
-      "category": "粒子物理",
-      "title": "μ 子 g-2 实验对 μ 子的禁忌特性提出了新的限制",
-      "text": "μ 子 g-2 实验对 μ 子的禁忌特性提出了新的限制",
-      "source": "Fermilab",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzB6bDhuWDdJLXh5ZWFmSWkyQkN1Qkc2cVU5S21mQmtrUVNyXzJuWWdLWEg0NFljQU9QZTlUMU5HT0kxMXh1cXI1bXJPMWVva0NlenhIdHJVcHoySi10RzBkT1ZURlh1cURsLWJqQ0RILVN3U1hWTC1OWW9fNWtBNUlwV0xNS1FET2xwcno2NkctU0NfYUh0c3A3c3hHOW5TRlRiZ3BIUDdxZw?oc=5",
-      "published_at": "2026-08-12T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "5df570450b98c754",
-      "category": "宇宙探索",
-      "title": "科学家发布最大的二维宇宙地图",
-      "text": "科学家发布最大的二维宇宙地图",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wOE9wMjdRcW42X1ZrOWtkNnVhRlZDWGZtYlpHeVpTNzBITzJMR1gwZDRkNGRza2k5VWVZc2RQREdLN2h1S1dVS25fdHBhVzBzLUg1TGl0QQ?oc=5",
-      "published_at": "2026-08-10T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "51ea8add2dba8082",
-      "category": "古生物学",
-      "title": "寒武纪早期最早的带有管管的头足类动物",
-      "text": "寒武纪早期最早的带有管管的头足类动物",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00TmNYUjNVZnZqdWZhQXU4ODF3eE9uTUhVSUZXZ0FReEp3b1FEZ05zTWdQRE4tSFp2T0R2bzBGSGVsekpDc21nX2VWeldzcEZtNzV4WTJmSmZsZm1PV1BZ?oc=5",
-      "published_at": "2026-07-29T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "cd0f62b4a473f7ff",
-      "category": "古生物学",
-      "title": "穆桑戈：从船上发现的新津巴布韦恐龙",
-      "text": "穆桑戈：从船上发现的新津巴布韦恐龙",
-      "source": "Natural History Museum",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1VZV0FqWEkwQ0R4VWxlYmc5dG02S1JHaER2VzYyRXRza2FtNE9vVl9fTTRCd3doTmduempHLV92MWFPWUdfdE0tYTlfYkZ2TFM5Mk5iVlNCbDFWbDY3N3phOElRbk5ROElaTHVDdkk2SkpyOUNrcHJ0Nk9tNGdZdzJlWF9PTTVzMnF6Vmx4Qks5Y3dwcTBUcy1KZkZleTIzZldPSXNwazBVWmc2d2c?oc=5",
-      "published_at": "2026-07-29T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "c9e514233f38561e",
-      "category": "古生物学",
-      "title": "博物馆科学家命名的新津巴布韦恐龙物种揭示了非洲隐藏的历史",
-      "text": "博物馆科学家命名的新津巴布韦恐龙物种揭示了非洲隐藏的历史",
-      "source": "Natural History Museum",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDVkSFRfU1hMQl9LdUpvZm9tYktqelRyLVpaX3hBWWJ2U29yaWZwMnpIS3F6RFpSa1JDY19la3hzMXE3TzVwVENtRE16NFctRFdKejlUdG1hSEJwRmdZUGwtOXN4eExzUzBJOFRVWTFkRUdmQU13R1QxbXppS2JSYUJITjBPeGJDYWc1U1dLU0lNaDFJdkNZeF9GZjNKZnZMemsyT19fcjZlZWstdUo4eHM1dEJpejI2UzNN?oc=5",
-      "published_at": "2026-07-29T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "2517175562575c7c",
-      "category": "古生物学",
-      "title": "一种会发出气味和发光的萤火虫亲戚：白垩纪萤火虫中复杂信号系统的证据",
-      "text": "一种会发出气味和发光的萤火虫亲戚：白垩纪萤火虫中复杂信号系统的证据",
-      "source": "royalsocietypublishing.org",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFV3MFlyT1lHbml2ZmN6a0d5NE51Z2VoTEhmVEVKczloQ2NhTjNLWmJWaFN6bHJyM0czYzBDWUt3RU1yc3RuRHIxTlVMbTU4RS1MSUZkWGpaRUt1cU96VS04UE44YmRDODNQV1JhT0l0eXhVVmJjNWs5YWZYS2FMU1ZzLVA0dUNPVS1GaG5HcUw1NmdHODZ0N0JOMUZpY2JBaE1JMDI0Y0pDdUI0TDR6YW0zaWlXZw?oc=5",
-      "published_at": "2026-07-29T07:00:00Z",
-      "score": 83
     }
   ]
 }
