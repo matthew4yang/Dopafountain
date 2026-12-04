@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-03T13:46:26.488607Z",
-  "count": 28,
+  "updated_at": "2026-12-04T08:31:22.141608Z",
+  "count": 26,
   "auto_count": 60,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "8588fc069da882fc",
+      "category": "宇宙探索",
+      "title": "How Machine Learning Helps Build Moon Maps",
+      "text": "How Machine Learning Helps Build Moon Maps",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmtreGJWMUpQclhOMl9oWi1aNDdEU1R0QVlWMWVzYlAwOW4yZ3dmcWlOdXRjYlRRVHhQRXR4bVEzZUlzRlhBZlk4S0Z5MC1RSmZTeXl6MmlYajN0VFBxYUs2NmMyNTNMSG5iRWY0VzllSUphVkV4NFVPeWE2STlCM3pyeU5tNnZxd19acndRejBsUWlx?oc=5",
+      "published_at": "2026-12-04T07:44:19Z",
+      "score": 83
+    },
     {
       "id": "19f75221fae212be",
       "category": "宇宙探索",
@@ -56,26 +66,6 @@
       "score": 83
     },
     {
-      "id": "8588fc069da882fc",
-      "category": "宇宙探索",
-      "title": "How Machine Learning Helps Build Moon Maps",
-      "text": "How Machine Learning Helps Build Moon Maps",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmtreGJWMUpQclhOMl9oWi1aNDdEU1R0QVlWMWVzYlAwOW4yZ3dmcWlOdXRjYlRRVHhQRXR4bVEzZUlzRlhBZlk4S0Z5MC1RSmZTeXl6MmlYajN0VFBxYUs2NmMyNTNMSG5iRWY0VzllSUphVkV4NFVPeWE2STlCM3pyeU5tNnZxd19acndRejBsUWlx?oc=5",
-      "published_at": "2026-12-01T14:32:51Z",
-      "score": 83
-    },
-    {
-      "id": "b84de6f666781eb7",
-      "category": "宇宙探索",
-      "title": "Newly detected galaxy supercluster PLCK G214.6+37.0",
-      "text": "Newly detected galaxy supercluster PLCK G214.6+37.0",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDVpN0tsSVFueXRRMzUtd3RDTXJSc09lNWdiRXBXMXlNZVVEWElzS3hqY3pMNGozcno5M0VZZzc3aUVMVWtTQU9mTWk5RzRoM0FJWlhjTUM2OUdJbEwwS1lGVmpSV0MxeTZGckdLSFJwVjBVSEZ3Q3AxcVZRR3pkamlmODBOSnM?oc=5",
-      "published_at": "2026-11-29T05:47:58Z",
-      "score": 89
-    },
-    {
       "id": "b761f607b46b58ea",
       "category": "宇宙探索",
       "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
@@ -106,16 +96,6 @@
       "score": 83
     },
     {
-      "id": "958e8b069bd7adbe",
-      "category": "粒子物理",
-      "title": "Improved direct limit on the muon electric dipole moment",
-      "text": "Improved direct limit on the muon electric dipole moment",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUVA0dDV2c3BxQTJQTW9vTlNqcFZTU3ZWbEhuNGtTVU9yTzYtcEFKbno5SldvOFNUZk9na1NIcWZ5SDktVkNfUVluS1JGMmpOVDZZTFI4Q3ZJM0RxZHBsUG8yeFlxdw?oc=5",
-      "published_at": "2026-11-18T15:52:24Z",
-      "score": 83
-    },
-    {
       "id": "dfe5b9c855704f7d",
       "category": "古生物学",
       "title": "High-resolution paleobiome reconstructions highlight ecological and historical dynamics underpinning global terrestrial vertebrate diversity",
@@ -133,16 +113,6 @@
       "source": "Brookhaven National Laboratory",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dVZ5LTIwSVZyYjBrSW5WRFd2aEpSbHpwSnFIUjVKZzk2d3NsOW9vX0xTc2EzbWFHSTE1VGd0VEllNnd1Z1p4azZTdW5rUjFPNFlqbW40aDdSUQ?oc=5",
       "published_at": "2026-11-13T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "344e88052199e1aa",
-      "category": "宇宙探索",
-      "title": "Euclid lays the foundation for its best-ever 3D map of the Universe",
-      "text": "Euclid lays the foundation for its best-ever 3D map of the Universe",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjNQRmMzN3VCZXU5aXNqb1VqN0JsZlVGZHZzRmlhcTR6VUU1LUlpUHNDQ25FWlNoRmZxUzZDc3A2QXJaVTRZV3VURFlLQ0Y5bmZpbGk3WnZpSXFsUDV0WEhQRENkbVB6VkxfallrTmFib2F4S2pXbHpHQmFYcHNxWmEtWExuUVMxcnV2bkhGbjZBUUJodE5fdUhsQ2hsTFJYd3lVOGthNjBSTmQwdUJXc2Z1NzN3VFZ5ejc2T2ZOa2NGaG9LLW5xSmZlTkd0TGV4OXc?oc=5",
-      "published_at": "2026-11-12T08:00:00Z",
       "score": 83
     },
     {
@@ -196,6 +166,16 @@
       "score": 89
     },
     {
+      "id": "8052bd422054534d",
+      "category": "粒子物理",
+      "title": "Search for heavy resonances decaying into four-lepton final states via light bosons in proton-proton collisions at",
+      "text": "Search for heavy resonances decaying into four-lepton final states via light bosons in proton-proton collisions at",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HWFNMdUVkOHNpbS0wS0tnenJkblNtUVN6cGZySS1iQkp3dXFZWkxxRU1JSDFGdEU0NkV5R0Z5NXNSN3lDZFlYdHI0SVB0dDB6TFptRnF4RzNOcmhBU1VxVFNkMy12UQ?oc=5",
+      "published_at": "2026-10-28T07:00:00Z",
+      "score": 96
+    },
+    {
       "id": "abff581823346a3c",
       "category": "粒子物理",
       "title": "First Simultaneous Analysis of Transverse Momentum Dependent and Collinear Parton Distributions in the Proton",
@@ -246,16 +226,6 @@
       "score": 89
     },
     {
-      "id": "3ad10587cee2946c",
-      "category": "粒子物理",
-      "title": "Search for the Nonresonant Production of a Pair of Additional Higgs Bosons in the Type-X Two-Higgs-Doublet Model in Proton-Proton Collisions at $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$",
-      "text": "Search for the Nonresonant Production of a Pair of Additional Higgs Bosons in the Type-X Two-Higgs-Doublet Model in Proton-Proton Collisions at $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Vk42VzExNDZoS3BCOWo0enhKX29hTHBOQ3cxRVNLUllvNXpWX1h6eGwwWU9pZHRsaTJtSm80R0ZFWDl5NEdJX0s3OF9jZmtvRGZoTkFYaFI5elYyOWxFa1NIUEdkZw?oc=5",
-      "published_at": "2026-09-23T06:20:08Z",
-      "score": 99
-    },
-    {
       "id": "seed-nasa-prima-20260923",
       "category": "宇宙探索",
       "title": "NASA选定PRIMA远红外望远镜进入下一阶段开发",
@@ -264,6 +234,16 @@
       "url": "https://www.jpl.nasa.gov/news/nasa-selects-far-infrared-telescope-as-first-in-new-mission-class/",
       "published_at": "2026-09-23T00:00:00Z",
       "score": 78
+    },
+    {
+      "id": "1b041436bc61b51a",
+      "category": "宇宙探索",
+      "title": "Smithsonian Astrophysical Observatory Receives $3.6M from Gordon and Betty Moore Foundation to Advance Next-Generation Event Horizon Telescope | Center for Astrophysics | Harvard & Smithsonian",
+      "text": "Smithsonian Astrophysical Observatory Receives $3.6M from Gordon and Betty Moore Foundation to Advance Next-Generation Event Horizon Telescope | Center for Astrophysics | Harvard & Smithsonian",
+      "source": "Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYU93VW1NUUNzR3R3TEpoUGJLZFhweUpxcXR2X1dTQmx2WDRQc0ZxMjBQY2xrMUQ0NE0yaVhNcUF3QThHVE4yZDh6c0gxVUtyMnl6djh2emNEMkJqNVRUenpSOHJ5Zk15VFNrMVU5d1FLbWNqdWVyc3RvNE5tUU84X0d2d1FSVjNSSXI2bWFoUjNQbU83SjFfcVhQUGxpbGRuTjFka0dwZ0xhTG8xci1TcThpeVdWRVFPNUdKdXJfUDBTODA4TUpSakV3?oc=5",
+      "published_at": "2026-09-17T07:00:00Z",
+      "score": 83
     },
     {
       "id": "seed-esa-bepicolombo-20260903",
