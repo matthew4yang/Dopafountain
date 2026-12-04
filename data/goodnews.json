@@ -1,10 +1,30 @@
 {
-  "updated_at": "2026-12-04T08:31:22.141608Z",
-  "count": 26,
-  "auto_count": 60,
+  "updated_at": "2026-12-04T17:20:36.729972Z",
+  "count": 25,
+  "auto_count": 61,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "19f75221fae212be",
+      "category": "宇宙探索",
+      "title": "Gaia discovers our galaxy’s great wave (side-by-side)",
+      "text": "Gaia discovers our galaxy’s great wave (side-by-side)",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkFMOVNFcVREVVgxV3lFejN3dnFlSy0waXUycmFLTHV6b1otby16cDEtVV9iX2IwQUZqRTNkbXBRQy1fckRENjJJa3FLX0E0Y0xsZHZpTXJVQ1cyRkx3dHRzX051ekYyS0ZjSTVZeTdWYVZEVHdpNzF1UTZQVkhhUFN6REh1Nm8?oc=5",
+      "published_at": "2026-12-04T12:19:12Z",
+      "score": 83
+    },
+    {
+      "id": "2850049b65ea36e9",
+      "category": "宇宙探索",
+      "title": "fits2web image viewer (hlsp_mt_hst_acs-hrc_j9f72asbq-asteroid-13230_f435w_v1-0_img.fits)",
+      "text": "fits2web image viewer (hlsp_mt_hst_acs-hrc_j9f72asbq-asteroid-13230_f435w_v1-0_img.fits)",
+      "source": "Hubble Legacy Archive (HLA)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcGpVcDBXZEpxdTE0TklqbXo1N3o3aTFxeVIyazFmYUQ2QVIwaDZ1MWNBV2RXN29JWi04N1FNajliZ0NxNGtlYkFJV2MtNWthc1RhSlFsQ2R1Si1wdVJiNVZUcnk2UklfU3lMcVhzSUdSZ1hYd0pGTjBZYVlwVDRiSGd3a2NZS2R0dElNMXdveTlxN2pTZzlMWnpwWk9uS2syeld1TlJjdXpJUHRqNGVDWGl0b2tMTTM5S2FubXdHdThDcFRfS1lEY1N3?oc=5",
+      "published_at": "2026-12-03T23:12:57Z",
+      "score": 83
+    },
     {
       "id": "8588fc069da882fc",
       "category": "宇宙探索",
@@ -12,27 +32,17 @@
       "text": "How Machine Learning Helps Build Moon Maps",
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmtreGJWMUpQclhOMl9oWi1aNDdEU1R0QVlWMWVzYlAwOW4yZ3dmcWlOdXRjYlRRVHhQRXR4bVEzZUlzRlhBZlk4S0Z5MC1RSmZTeXl6MmlYajN0VFBxYUs2NmMyNTNMSG5iRWY0VzllSUphVkV4NFVPeWE2STlCM3pyeU5tNnZxd19acndRejBsUWlx?oc=5",
-      "published_at": "2026-12-04T07:44:19Z",
+      "published_at": "2026-12-03T08:00:00Z",
       "score": 83
     },
     {
-      "id": "19f75221fae212be",
+      "id": "80150b68adbcc319",
       "category": "宇宙探索",
-      "title": "Gaia discovers our galaxy’s great wave (side-by-side)",
-      "text": "Gaia discovers our galaxy’s great wave (side-by-side)",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQTFxdXk4bkZpOV9yaURUZ0hLNG40bzZ0ZTF4VmdLQ18zQnZYVjBZNlItUjFzMTItUUxQUXVYdUJhR1pkb1FKSTZZa1hjZHR1cS1sVnRDRGVwWU9ZTkhMc2pCa2FXcjFyeC16RVZhVnU1WTZlRjVqam9KN3JxdlUtekFRaFhCOWM?oc=5",
-      "published_at": "2026-12-03T03:35:54Z",
-      "score": 83
-    },
-    {
-      "id": "86bc9c8b1d76942c",
-      "category": "宇宙探索",
-      "title": "fits2web image viewer (hlsp_mt_hst_wfpc2_u2n20201t-jupiter-io_f336w_v1-0_sci.fits)",
-      "text": "fits2web image viewer (hlsp_mt_hst_wfpc2_u2n20201t-jupiter-io_f336w_v1-0_sci.fits)",
-      "source": "Hubble Legacy Archive (HLA)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmdseExuLXFId1FvTWh2NG5iVUxiX0o2LVV2blJ1SjlXbVJyZDQ5TW9paEswazhaTnNuWGc2Vl9ncVcwYnBqaHNPWDZ1YTlFZmxmLW5hNEc2RU5fUFpyREtIMVllckR0NUh1NnpvN2JsUlpWNHcxZDhHZW5yX0h1YnVPV2ZfaGJXblRtaUd6YjM1UnlyS2p0UzZSV3g4Q1RvcWVBWmpqVmNleXlHOUV0ekpBc04tNVN4T2k0WU5BcFJjQQ?oc=5",
-      "published_at": "2026-12-02T22:00:34Z",
+      "title": "First Images from NASA’s Nancy Grace Roman Space Telescope",
+      "text": "First Images from NASA’s Nancy Grace Roman Space Telescope",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1I4TzIwN3pVeVN4S0xTQ2tQbDVxc0p4SnlJUHo5WmZFN0RFRE9YNFh1ZnBDYTRwamdqZDlkZXRwVTREeGpZWTVGa3N6RURKckxtaUluUm1jcEtzcUJLTWg1dVJJeEZtUEtLQ3RGVjQ5dmxDVmNHVUZXYy1OTTdqNEwxNDVoRF9BSlJQT0RNVGI3aFFDNUtlOENhSjQ?oc=5",
+      "published_at": "2026-12-02T20:08:26Z",
       "score": 83
     },
     {
@@ -54,6 +64,16 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
       "published_at": "2026-12-02T09:18:33Z",
       "score": 83
+    },
+    {
+      "id": "d0518d20c5d84e91",
+      "category": "粒子物理",
+      "title": "Physical Review Letters - Accepted Paper: Search for dark matter particle interactions in an extended nuclear recoil energy window with the LUX-ZEPLIN (LZ) experiment",
+      "text": "Physical Review Letters - Accepted Paper: Search for dark matter particle interactions in an extended nuclear recoil energy window with the LUX-ZEPLIN (LZ) experiment",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnMGU5SFdHdC1sR0tBWVJFeHkycVVNUWJoNEZhR3J3c3dndE5RQXZpdGsyZmxoX05OWm52UDhzeHNaOVpSSjdnNkktbW5EUDZOQndZanU5b0tkb2JDZkxSS0xxWThkQQ?oc=5",
+      "published_at": "2026-12-01T23:26:20Z",
+      "score": 89
     },
     {
       "id": "122cae4591f1b784",
@@ -83,16 +103,6 @@
       "source": "Fermilab",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
       "published_at": "2026-11-24T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "4e6f7ded87f53161",
-      "category": "宇宙探索",
-      "title": "NASA’s ESCAPADE Captures Parting Images of Earth on Its Way to Mars",
-      "text": "NASA’s ESCAPADE Captures Parting Images of Earth on Its Way to Mars",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTlxRy1kN0ROVUI3dnQzSWFBY2QtSURDM1BmSUdpSE1jU2tpQlNCY2V5RTlFcHlqWU9nWTVFbmc3U2pMX2pDVnlaSEpMWm1KNTVGN3lPSW5rVlA2Ukp4eHpacTNGaDFLNGIwN3UtbDB2Wi1zTXN0QmhOdlpiWDk4dVhRcGs3bXNmQXZfdTZBaHlSUVVSOU1DMnFmZjhaX1dUUDBSODVTNkJtWWdLNjU2YlFQaFQyVi1jOVE?oc=5",
-      "published_at": "2026-11-23T08:00:00Z",
       "score": 83
     },
     {
@@ -166,16 +176,6 @@
       "score": 89
     },
     {
-      "id": "8052bd422054534d",
-      "category": "粒子物理",
-      "title": "Search for heavy resonances decaying into four-lepton final states via light bosons in proton-proton collisions at",
-      "text": "Search for heavy resonances decaying into four-lepton final states via light bosons in proton-proton collisions at",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HWFNMdUVkOHNpbS0wS0tnenJkblNtUVN6cGZySS1iQkp3dXFZWkxxRU1JSDFGdEU0NkV5R0Z5NXNSN3lDZFlYdHI0SVB0dDB6TFptRnF4RzNOcmhBU1VxVFNkMy12UQ?oc=5",
-      "published_at": "2026-10-28T07:00:00Z",
-      "score": 96
-    },
-    {
       "id": "abff581823346a3c",
       "category": "粒子物理",
       "title": "First Simultaneous Analysis of Transverse Momentum Dependent and Collinear Parton Distributions in the Proton",
@@ -236,14 +236,14 @@
       "score": 78
     },
     {
-      "id": "1b041436bc61b51a",
-      "category": "宇宙探索",
-      "title": "Smithsonian Astrophysical Observatory Receives $3.6M from Gordon and Betty Moore Foundation to Advance Next-Generation Event Horizon Telescope | Center for Astrophysics | Harvard & Smithsonian",
-      "text": "Smithsonian Astrophysical Observatory Receives $3.6M from Gordon and Betty Moore Foundation to Advance Next-Generation Event Horizon Telescope | Center for Astrophysics | Harvard & Smithsonian",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYU93VW1NUUNzR3R3TEpoUGJLZFhweUpxcXR2X1dTQmx2WDRQc0ZxMjBQY2xrMUQ0NE0yaVhNcUF3QThHVE4yZDh6c0gxVUtyMnl6djh2emNEMkJqNVRUenpSOHJ5Zk15VFNrMVU5d1FLbWNqdWVyc3RvNE5tUU84X0d2d1FSVjNSSXI2bWFoUjNQbU83SjFfcVhQUGxpbGRuTjFka0dwZ0xhTG8xci1TcThpeVdWRVFPNUdKdXJfUDBTODA4TUpSakV3?oc=5",
-      "published_at": "2026-09-17T07:00:00Z",
-      "score": 83
+      "id": "ba83eaa321aa8de2",
+      "category": "粒子物理",
+      "title": "Fully Charm-Tetraquark Production at Hadronic Collisions with Gluon Radiation Effects",
+      "text": "Fully Charm-Tetraquark Production at Hadronic Collisions with Gluon Radiation Effects",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ndDJQVlo5d3ZUUjJpR1BRSkVBYlBfQUlibS0ycDV2WUI5Z0RBVFBxeUFPT2lROFNCcVhLRktJR0Q0VTF4VlBNb2Yxb0dzeElidEdGRHhGVjdCRXkyODBtRDd1MFpBZw?oc=5",
+      "published_at": "2026-09-21T17:05:34Z",
+      "score": 89
     },
     {
       "id": "seed-esa-bepicolombo-20260903",
@@ -254,16 +254,6 @@
       "url": "https://www.esa.int/Enabling_Support/Operations/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success",
       "published_at": "2026-09-03T00:00:00Z",
       "score": 82
-    },
-    {
-      "id": "b050ee82b7767fdd",
-      "category": "粒子物理",
-      "title": "Muon g-2 experiment places new constraints on a forbidden property of muons",
-      "text": "Muon g-2 experiment places new constraints on a forbidden property of muons",
-      "source": "Fermilab",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzB6bDhuWDdJLXh5ZWFmSWkyQkN1Qkc2cVU5S21mQmtrUVNyXzJuWWdLWEg0NFljQU9QZTlUMU5HT0kxMXh1cXI1bXJPMWVva0NlenhIdHJVcHoySi10RzBkT1ZURlh1cURsLWJqQ0RILVN3U1hWTC1OWW9fNWtBNUlwV0xNS1FET2xwcno2NkctU0NfYUh0c3A3c3hHOW5TRlRiZ3BIUDdxZw?oc=5",
-      "published_at": "2026-08-12T07:00:00Z",
-      "score": 83
     }
   ]
 }
