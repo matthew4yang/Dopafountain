@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T16:30:48.708322Z",
-  "count": 57,
-  "auto_count": 60,
+  "updated_at": "2026-12-05T22:46:27.033837Z",
+  "count": 54,
+  "auto_count": 54,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -16,76 +16,6 @@
       "score": 83
     },
     {
-      "id": "19f75221fae212be",
-      "category": "宇宙探索",
-      "title": "盖亚发现了我们银河系的巨浪（并排）",
-      "text": "盖亚发现了我们银河系的巨浪（并排）",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkFMOVNFcVREVVgxV3lFejN3dnFlSy0waXUycmFLTHV6b1otby16cDEtVV9iX2IwQUZqRTNkbXBRQy1fckRENjJJa3FLX0E0Y0xsZHZpTXJVQ1cyRkx3dHRzX051ekYyS0ZjSTVZeTdWYVZEVHdpNzF1UTZQVkhhUFN6REh1Nm8?oc=5",
-      "published_at": "2026-12-04T12:19:12Z",
-      "score": 83
-    },
-    {
-      "id": "d431c158330ed975",
-      "category": "宇宙探索",
-      "title": "韦伯发现了最近的太阳双胞胎周围行星的新线索",
-      "text": "韦伯发现了最近的太阳双胞胎周围行星的新线索",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNU1XbnJyUERFMkl5NmNMLW1oSnIyMHBsbTFUX2xrdml5ekZwQTdKT2xlOTRhZHo3aXIwYWVvaU5IcjRKMmFFcXZJVGRmN0MzaV83cmVQcjdWWGdvRk5Tbm8yU0pwSVV1R2pOcG15bjI3eTFBUmIzeVZUemgwTS15ak81bWplYjIxcnl2Tkhya2pmcXMxU2VFTnFYOFcxOTU2TVlSVTlTWUp6VDYwcU1kUk5wMkRWcEJGc2gtUjhMMkdpUQ?oc=5",
-      "published_at": "2026-12-04T07:57:48Z",
-      "score": 83
-    },
-    {
-      "id": "2850049b65ea36e9",
-      "category": "宇宙探索",
-      "title": "fits2web 图像查看器（hlsp_mt_hst_acs-hrc_j9f72asbq-asteroid-13230_f435w_v1-0_img.fits）",
-      "text": "fits2web 图像查看器（hlsp_mt_hst_acs-hrc_j9f72asbq-asteroid-13230_f435w_v1-0_img.fits）",
-      "source": "Hubble Legacy Archive (HLA)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcGpVcDBXZEpxdTE0TklqbXo1N3o3aTFxeVIyazFmYUQ2QVIwaDZ1MWNBV2RXN29JWi04N1FNajliZ0NxNGtlYkFJV2MtNWthc1RhSlFsQ2R1Si1wdVJiNVZUcnk2UklfU3lMcVhzSUdSZ1hYd0pGTjBZYVlwVDRiSGd3a2NZS2R0dElNMXdveTlxN2pTZzlMWnpwWk9uS2syeld1TlJjdXpJUHRqNGVDWGl0b2tMTTM5S2FubXdHdThDcFRfS1lEY1N3?oc=5",
-      "published_at": "2026-12-03T23:12:57Z",
-      "score": 83
-    },
-    {
-      "id": "24bc24609bac7ee9",
-      "category": "宇宙探索",
-      "title": "盖亚银河系及其邻居的新地图",
-      "text": "盖亚银河系及其邻居的新地图",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RkcXcwOWxSSFJKa2xUdWpud1I2ZTZRVGd2Y0FGSTE0dDdqZmg4VkhwNllxeXloVDJ3T1l6Q0tmcmNiNU1keUwwbXlsRUZHdlYwVFlZN2VTSlZDY3FYemtPTFZPRkJVdWJ1SDB6TTIweUNsNThBdk1CLVMwLTg4cGVmQjgtTW1WU3p2N3ZvRVI5alB6R1E5YmNmYzE0ZDFTeG9OVkZCX2RvWWk1?oc=5",
-      "published_at": "2026-12-02T09:31:25Z",
-      "score": 83
-    },
-    {
-      "id": "31fadf16fd91a970",
-      "category": "宇宙探索",
-      "title": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
-      "text": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
-      "published_at": "2026-12-02T09:18:33Z",
-      "score": 83
-    },
-    {
-      "id": "122cae4591f1b784",
-      "category": "古生物学",
-      "title": "可爱岛多样化生物群的化石证据及其自人类抵达以来的转变",
-      "text": "可爱岛多样化生物群的化石证据及其自人类抵达以来的转变",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VVWJBejZLWjZCamZmV1FaOV9Dei1ybkNWbEV1X0xaRkM2cUxGREhNNS10cW5DOEp2Rks1ZGV0bW5xMDEzTFM0T0hBQW9kM0I1d2Mtc0tVLVhxajMwRE5HM1VGRXNLYXoxZUt4WDBpd29KWkdVdEpz?oc=5",
-      "published_at": "2026-12-01T16:32:58Z",
-      "score": 83
-    },
-    {
-      "id": "b761f607b46b58ea",
-      "category": "宇宙探索",
-      "title": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
-      "text": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRGMnFiSWJWY0xTTFl2cjBLSmE2QkJCU3VNdHl6TnVSMWplV3l1TnFqZTdKZ0RlQ0xHWnZ3QU0zMF9jdzJwRGxTOWgxR1c5Y2RGTmJDNmk0ZXhFYlV2bHJuSFY3S1IxVVBKSDBVYm8wRVNXNzZsZ2tJemFvUEZzQnNsM09iMkstRzM1YmhaMk5ha3NnODYxQkRYU2trSGJlNEVQLTdheHllUjRvT3BNMUFqTjNPLXRRRkxUczhkSi1wVzcycUQxMWl1LXo3WFhQV00wc1BmQmVjaTZwLU5qeTV0TDJFUQ?oc=5",
-      "published_at": "2026-11-25T08:00:00Z",
-      "score": 89
-    },
-    {
       "id": "b248a415fa1ceaf4",
       "category": "粒子物理",
       "title": "费米实验室领导的团队为粒子探测器打造超快“秒表”",
@@ -93,16 +23,6 @@
       "source": "Fermilab",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
       "published_at": "2026-11-24T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "1703a2d3877e3c95",
-      "category": "宇宙探索",
-      "title": "加入我们现场观看小行星 Dimorphos 的第一张图像",
-      "text": "加入我们现场观看小行星 Dimorphos 的第一张图像",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3FTTHU0dER0WFppREwzQ1F4Q2NVZjRmRVNLNEZZMHJRZ2V1TmlnUHlUOE9kLVdMamRmNUFaclV6aUsxMzUzY1htcldZRWFZdVRWR3J4QzVsQzZ3SFo5NEE4VjlOUGx6c1ZXUWg2NWdiY3Q4ellUX19JVTBQMkhTSXRCc1M3eW1BQlBwSnoxTDdNZkkwMEZseFFDMnYwbzlXMzJWWENXTzNRLVhYOVNNSFVwMlg?oc=5",
-      "published_at": "2026-11-18T08:00:00Z",
       "score": 83
     },
     {
@@ -126,14 +46,14 @@
       "score": 83
     },
     {
-      "id": "d2c7e1d684baefa4",
-      "category": "宇宙探索",
-      "title": "美国宇航局邀请媒体和公众观看罗马望远镜的第一批图像",
-      "text": "美国宇航局邀请媒体和公众观看罗马望远镜的第一批图像",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcktfNTROLW9QM3M4dW5JT0ZrQUNiNHc0Sm9DNnFNV05sd0xiTGpSWFV5ODZ6OG8wcjc2ZkNkelJLcXc3RFc5RVRGMWNhM2ZyQjBXaVRVTUFQX0JhNDl1Y0ExY091TlJCWU9rV1pQdzdvS0FCdU9DU1ZJM1BPNFZzUnMxdE5iNzVVbkl4N2c1SXRxZHN1emN2cVFDQlpUOFU?oc=5",
-      "published_at": "2026-11-17T08:00:00Z",
-      "score": 83
+      "id": "dfe5b9c855704f7d",
+      "category": "古生物学",
+      "title": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
+      "text": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
+      "source": "PLOS",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
+      "published_at": "2026-11-14T09:22:59Z",
+      "score": 90
     },
     {
       "id": "432e6b978bbf7aeb",
@@ -153,16 +73,6 @@
       "source": "PLOS",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BZ3pmS1RLYlF4NVdRMmNkdkM2dUZpS0hDb2tQaktkV3FGeG5UWnVuMU9hS1FWSGtqWHZvb29Ea3FudWNDOGdXU0FaTm5VN0RzakNGRS1wX2tXWXdBRi1nOThaZk5qQk5wSC1hak96ZXVvUDdERzJRV0xPdUdiUQ?oc=5",
       "published_at": "2026-11-12T19:05:16Z",
-      "score": 83
-    },
-    {
-      "id": "344e88052199e1aa",
-      "category": "宇宙探索",
-      "title": "Euclid 为其有史以来最好的 3D 宇宙地图奠定了基础",
-      "text": "Euclid 为其有史以来最好的 3D 宇宙地图奠定了基础",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjNQRmMzN3VCZXU5aXNqb1VqN0JsZlVGZHZzRmlhcTR6VUU1LUlpUHNDQ25FWlNoRmZxUzZDc3A2QXJaVTRZV3VURFlLQ0Y5bmZpbGk3WnZpSXFsUDV0WEhQRENkbVB6VkxfallrTmFib2F4S2pXbHpHQmFYcHNxWmEtWExuUVMxcnV2bkhGbjZBUUJodE5fdUhsQ2hsTFJYd3lVOGthNjBSTmQwdUJXc2Z1NzN3VFZ5ejc2T2ZOa2NGaG9LLW5xSmZlTkd0TGV4OXc?oc=5",
-      "published_at": "2026-11-12T08:00:00Z",
       "score": 83
     },
     {
@@ -204,16 +114,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tVTBLMzZzNG5hVTJvU1QxSzRTSDJfbmRodi1QUzFzR0tnZFZCaVZaSjBXdG9ib3lILUhOOVJ0TWFzVkJhTi1BaldmNXZ5M3hKVEVlQTFWcnlfNHU5bUtpVGZYc1gtQQ?oc=5",
       "published_at": "2026-11-02T08:00:00Z",
       "score": 97
-    },
-    {
-      "id": "c31d05049984b58d",
-      "category": "古生物学",
-      "title": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态公共科学图书馆生物学",
-      "text": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态公共科学图书馆生物学",
-      "source": "PLOS",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWFdoSlo3NmVIREZJNGMtZXctbDZ4d0Fib3dSWDFsOTRpWktncENLY2h2YkJ6LXZadFpUN1NlS1FIQTF5WlJxZnp1MmFSSFNTOUozMF8zaHB2SXljZk01YW9zQUNrY3hqc280RkRlNkRMamowOEVGNVdBVVZsMmw3cWtkRWpBaExVOGpV?oc=5",
-      "published_at": "2026-10-30T18:15:34Z",
-      "score": 90
     },
     {
       "id": "05ce6c30dde0f3ef",
@@ -416,16 +316,6 @@
       "score": 83
     },
     {
-      "id": "31c5893fd9d18739",
-      "category": "宇宙探索",
-      "title": "成功飞越地球改善了 Juice 飞往木星的航线",
-      "text": "成功飞越地球改善了 Juice 飞往木星的航线",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDBWMjM3alBkZGJ0aDdVa2NReEpMWTVZV3ZxcUdtaTFma003ZG1yNV9oeUQwelZaa0ZFNnN4VzlHQW1mMHV6ei01V2ZvYUxibzd3NGJGYzdJRWpoQXczb20zWmxEUDJxT1BrdkEtSVlvMmV3aFJLSlY0MjhTMXZEVGxhYmtGZ1BRVnpjaVZtT3hEYlh4U2Vta3hWcjhEWUZfUkpNVmQxUkQ2VUhLR2JHY3QwSEVteFJlaW5Kc2NXZw?oc=5",
-      "published_at": "2026-09-28T07:00:00Z",
-      "score": 83
-    },
-    {
       "id": "6187325b6e1eaaa7",
       "category": "粒子物理",
       "title": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
@@ -476,6 +366,26 @@
       "score": 90
     },
     {
+      "id": "6304c49a695d91b4",
+      "category": "宇宙探索",
+      "title": "取消：国际月夜观测及望远镜诊所",
+      "text": "取消：国际月夜观测及望远镜诊所",
+      "source": "Night Sky Network (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yaUNJMEx5ZnNQaTlwT3JMT1I5X0JVWkxadmZ6NHRyWjBINTNEb0k1UXlIVXFMa2dPUEpOOFNtcWRjQzFnMnVvSDlOaVRPRURuRUJETzJIVQ?oc=5",
+      "published_at": "2026-09-19T07:00:00Z",
+      "score": 89
+    },
+    {
+      "id": "1b041436bc61b51a",
+      "category": "宇宙探索",
+      "title": "史密森天体物理观测站从戈登和贝蒂摩尔基金会获得 360 万美元，用于推进下一代视界望远镜 |天体物理学中心|哈佛和史密森学会",
+      "text": "史密森天体物理观测站从戈登和贝蒂摩尔基金会获得 360 万美元，用于推进下一代视界望远镜 |天体物理学中心|哈佛和史密森学会",
+      "source": "Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYU93VW1NUUNzR3R3TEpoUGJLZFhweUpxcXR2X1dTQmx2WDRQc0ZxMjBQY2xrMUQ0NE0yaVhNcUF3QThHVE4yZDh6c0gxVUtyMnl6djh2emNEMkJqNVRUenpSOHJ5Zk15VFNrMVU5d1FLbWNqdWVyc3RvNE5tUU84X0d2d1FSVjNSSXI2bWFoUjNQbU83SjFfcVhQUGxpbGRuTjFka0dwZ0xhTG8xci1TcThpeVdWRVFPNUdKdXJfUDBTODA4TUpSakV3?oc=5",
+      "published_at": "2026-09-17T07:00:00Z",
+      "score": 83
+    },
+    {
       "id": "b2d84bfcf027a39a",
       "category": "粒子物理",
       "title": "使用 ATLAS 探测器进行矢量-玻色子融合生产",
@@ -493,6 +403,16 @@
       "source": "IceCube Neutrino Observatory",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHFlelN1OFFlUlo1WU1JTGotcmtja3pVRnROMTF3dElxa3BVRF9fYjI4Ylo5ZnJlOEpQS2VGemN6SkN6YTNOa2JoX2NjbWktcWh3WUpXOGNQZW1aV1JOZVBTMHpQbFE4SG15M1k4bzd2ZmpsUm9nUmxwM2xlNU11NGR3RXNjOUhvVFJCdEdBWXdvRWpYWFRrbndTcWJwVGszSURsQ1gzU0hYVC1YVFYwR3p3?oc=5",
       "published_at": "2026-09-15T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "0d76b9d308fae3b0",
+      "category": "宇宙探索",
+      "title": "新研究揭示了黑洞活动塑造附近星系的常见模式",
+      "text": "新研究揭示了黑洞活动塑造附近星系的常见模式",
+      "source": "Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHEzUXgxMHF6NlFWSVNlNEl5eWZNUU9ydWpvNldUQzEwYWk1SEtrTWVzU0lWYXBKUlhCWFNJX0Vfc3FucHJibXJHNll6SGJoWjZEV056bWtuY2g3U3FweVpES3dVRUdzc2VIcHJRVnFfTXgyWl92TlEzaFhPLXE0XzRZN2xlZnBDWmJHdWJXaGF5SzN6QzF2TjNUM184eHFxVWt6MlhKQkhLcnNLSXc?oc=5",
+      "published_at": "2026-09-13T07:00:00Z",
       "score": 83
     },
     {
@@ -514,6 +434,16 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUGd3TGlMcnJvS3VlRGhNRGh6Q3M4RXZlYXJxdXMyUG1EYWlSM3AtLUJwdU5nYVctWnBaRUJZUWl5YjlsWDNxRTlNN2ducmstSTJzODVXVzJMSnBX?oc=5",
       "published_at": "2026-09-08T18:42:37Z",
       "score": 83
+    },
+    {
+      "id": "3fdcf5b6d435a1b9",
+      "category": "宇宙探索",
+      "title": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
+      "text": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
+      "source": "Eso.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DalZDUVBjSjhldHA0SzNrX00weW9oWXJfUEpsdTZpUGhTaVYzSGQtb3A0UGFMZ0Z0N0xFTmFDcl9vU1Q5U0xWNzRzUmtHUDEwUjkyNk9GM1VvMk1KbF9z?oc=5",
+      "published_at": "2026-09-03T07:00:00Z",
+      "score": 90
     },
     {
       "id": "96e51e289d764f5b",
@@ -556,6 +486,26 @@
       "score": 90
     },
     {
+      "id": "0def6259205820b8",
+      "category": "宇宙探索",
+      "title": "夏威夷学生命名为闪闪发光的银河对双胞胎精神一起描绘生活的图像",
+      "text": "夏威夷学生命名为闪闪发光的银河对双胞胎精神一起描绘生活的图像",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PbmVGN0VRTU1ER3UtYXBXOTExU0dIM0tBWXowZHJnVldiY3V3WmgySnZfc2tCT3Jud2tWNEhTUGppWS1PUmdfbm01OGswQ1A2elZnUl9Kcw?oc=5",
+      "published_at": "2026-09-01T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "8484ae7aebe9d8a2",
+      "category": "宇宙探索",
+      "title": "雷达观测到的小行星和彗星任务目标",
+      "text": "雷达观测到的小行星和彗星任务目标",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42d01LdEdLODR3eU8xZ3N1b0o2OUJfbGFkaFJVSlg0Qk05Q09TZnQzMkVzeTJMMV9HZG9iS0F6UEZMbUczOW5TWEJVZUhKRndBVExBcA?oc=5",
+      "published_at": "2026-08-28T07:00:00Z",
+      "score": 89
+    },
+    {
       "id": "036f9d6cfb5779ba",
       "category": "古生物学",
       "title": "灭绝音景的重建揭示了侏罗纪的超声波通信",
@@ -574,6 +524,26 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzB6bDhuWDdJLXh5ZWFmSWkyQkN1Qkc2cVU5S21mQmtrUVNyXzJuWWdLWEg0NFljQU9QZTlUMU5HT0kxMXh1cXI1bXJPMWVva0NlenhIdHJVcHoySi10RzBkT1ZURlh1cURsLWJqQ0RILVN3U1hWTC1OWW9fNWtBNUlwV0xNS1FET2xwcno2NkctU0NfYUh0c3A3c3hHOW5TRlRiZ3BIUDdxZw?oc=5",
       "published_at": "2026-08-12T07:00:00Z",
       "score": 83
+    },
+    {
+      "id": "5df570450b98c754",
+      "category": "宇宙探索",
+      "title": "科学家发布最大的二维宇宙地图",
+      "text": "科学家发布最大的二维宇宙地图",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wOE9wMjdRcW42X1ZrOWtkNnVhRlZDWGZtYlpHeVpTNzBITzJMR1gwZDRkNGRza2k5VWVZc2RQREdLN2h1S1dVS25fdHBhVzBzLUg1TGl0QQ?oc=5",
+      "published_at": "2026-08-10T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "d3fd5b81fc4873f2",
+      "category": "宇宙探索",
+      "title": "超新星 SN 2026gzf 宿主星系爆炸前的 DECam 图像（2016 年 3 月 9 日）",
+      "text": "超新星 SN 2026gzf 宿主星系爆炸前的 DECam 图像（2016 年 3 月 9 日）",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbDBkWUFJZGZUM1dwTGRLaTdUWEtfMEZmbW5hbTZKMWZfMklNVXVUeVBOUW5pZXNidHNCSndkNk1Tekc2SlFyRTI5R3JYSy1lTnFpcWJkZmRrRU0?oc=5",
+      "published_at": "2026-08-05T07:00:00Z",
+      "score": 89
     }
   ]
 }
