@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:08:34.319575Z",
+  "updated_at": "2026-12-06T21:27:19.577973Z",
   "count": 55,
   "auto_count": 59,
   "verified_seed_count": 2,
@@ -76,16 +76,6 @@
       "score": 83
     },
     {
-      "id": "503f47a424b1d3d3",
-      "category": "粒子物理",
-      "title": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
-      "text": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnMGU5SFdHdC1sR0tBWVJFeHkycVVNUWJoNEZhR3J3c3dndE5RQXZpdGsyZmxoX05OWm52UDhzeHNaOVpSSjdnNkktbW5EUDZOQndZanU5b0tkb2JDZkxSS0xxWThkQQ?oc=5",
-      "published_at": "2026-12-01T23:26:20Z",
-      "score": 89
-    },
-    {
       "id": "617b93a2c12d52d1",
       "category": "宇宙探索",
       "title": "赫拉首次展示小行星 Dimorphos 的图像",
@@ -144,6 +134,16 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcktfNTROLW9QM3M4dW5JT0ZrQUNiNHc0Sm9DNnFNV05sd0xiTGpSWFV5ODZ6OG8wcjc2ZkNkelJLcXc3RFc5RVRGMWNhM2ZyQjBXaVRVTUFQX0JhNDl1Y0ExY091TlJCWU9rV1pQdzdvS0FCdU9DU1ZJM1BPNFZzUnMxdE5iNzVVbkl4N2c1SXRxZHN1emN2cVFDQlpUOFU?oc=5",
       "published_at": "2026-11-17T08:00:00Z",
       "score": 83
+    },
+    {
+      "id": "51677b459d01cc6d",
+      "category": "粒子物理",
+      "title": "电子离子对撞机 (EIC) |时事通讯 |新型 EIC 探测器的第一份采购合同完成",
+      "text": "电子离子对撞机 (EIC) |时事通讯 |新型 EIC 探测器的第一份采购合同完成",
+      "source": "Brookhaven National Laboratory",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnN1MxWXBNUEZPcXNCS0twZGtFeTdISzR5RHpHM3VXdnF3U0V6VVIzZzVLVjJkYkhnZFZmQUNQZjFwVzhZR0VoejhGUE9HREhHR1Vabkd2Y1d0M09md1hhTkFn?oc=5",
+      "published_at": "2026-11-15T16:23:56Z",
+      "score": 96
     },
     {
       "id": "dfe5b9c855704f7d",
