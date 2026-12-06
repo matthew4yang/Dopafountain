@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-06T03:47:05.672893Z",
-  "count": 52,
-  "auto_count": 57,
+  "updated_at": "2026-12-06T13:08:34.319575Z",
+  "count": 55,
+  "auto_count": 59,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "8a82d40d17f3be20",
+      "category": "宇宙探索",
+      "title": "韦伯和哈勃揭示了我们银河系形成的遗迹",
+      "text": "韦伯和哈勃揭示了我们银河系形成的遗迹",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkNzdlJsWnFidXZpNUNtSkdORFdSdm9DQzc0V0JKdFotNTBSTENBcmY0c0V4ay10YVVfV3p1c3VqOTFSVzRTb0N6YWNmbkxoN2QxZm4tTk0xVnVWMmNMS29aNnR3VnBKellZN2ltNXZWdExUVnUwenZZUTlCRmpOeVlNeFMzU252aXQ4U2l4SEhnQVp1YVNsNXJrRDB3UEd1VDVkVTI3M0pVN0dhNjQxM3Ntclc2VXExM3NpUnZUVVE?oc=5",
+      "published_at": "2026-12-06T03:05:21Z",
+      "score": 83
+    },
     {
       "id": "8aae1b05dd8ee875",
       "category": "宇宙探索",
@@ -64,6 +74,16 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
       "published_at": "2026-12-02T09:18:33Z",
       "score": 83
+    },
+    {
+      "id": "503f47a424b1d3d3",
+      "category": "粒子物理",
+      "title": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
+      "text": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnMGU5SFdHdC1sR0tBWVJFeHkycVVNUWJoNEZhR3J3c3dndE5RQXZpdGsyZmxoX05OWm52UDhzeHNaOVpSSjdnNkktbW5EUDZOQndZanU5b0tkb2JDZkxSS0xxWThkQQ?oc=5",
+      "published_at": "2026-12-01T23:26:20Z",
+      "score": 89
     },
     {
       "id": "617b93a2c12d52d1",
@@ -168,8 +188,8 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
-      "text": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
+      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
@@ -396,16 +416,6 @@
       "score": 83
     },
     {
-      "id": "0a6640ca362cdb9c",
-      "category": "宇宙探索",
-      "title": "詹姆斯·韦伯太空望远镜拍摄的蟹状星云红外图像",
-      "text": "詹姆斯·韦伯太空望远镜拍摄的蟹状星云红外图像",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SbzN3R19JLXA0NVE4Mnc0SURNSDN1aklNMENZZWpWNXBiS0pWR0RNcjVQRzRWLS1HczU5SlBLY01NNWJTV3Faakp1TlhfTmdxZl9tZW90UnVEX293YmpubWRuX2xFMUdxek9FakdBYmNENGtveTBZ?oc=5",
-      "published_at": "2026-09-30T07:00:00Z",
-      "score": 83
-    },
-    {
       "id": "6187325b6e1eaaa7",
       "category": "粒子物理",
       "title": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
@@ -476,6 +486,16 @@
       "score": 83
     },
     {
+      "id": "2f259e18d03dadfa",
+      "category": "古生物学",
+      "title": "脚跟着地机制揭示了古人类双足行走的进化权衡",
+      "text": "脚跟着地机制揭示了古人类双足行走的进化权衡",
+      "source": "PNAS",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUGd3TGlMcnJvS3VlRGhNRGh6Q3M4RXZlYXJxdXMyUG1EYWlSM3AtLUJwdU5nYVctWnBaRUJZUWl5YjlsWDNxRTlNN2ducmstSTJzODVXVzJMSnBX?oc=5",
+      "published_at": "2026-09-08T18:42:37Z",
+      "score": 83
+    },
+    {
       "id": "96e51e289d764f5b",
       "category": "粒子物理",
       "title": "使用暗物质探测器 XENONnT 探索中微子雾（及其他）",
@@ -514,6 +534,16 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFZmdWRXV0RxaDB2VjdWNWZJeXZoWllQYXpWWUhYaVJHQmQ4UktPcklyMHN6eWtPbW9xbHFQTklKTnEwbGNJZmlIaGJLYkR3OXlsdnNKREVlSWg3dlZkTmZzWndIS01KdXRtTV81a0dyOXhSVVZpS05xdG9XTy1IRktEeTd5WC1iLTNHSjR4Qk80ZGxOaVE?oc=5",
       "published_at": "2026-09-01T07:00:00Z",
       "score": 90
+    },
+    {
+      "id": "036f9d6cfb5779ba",
+      "category": "古生物学",
+      "title": "灭绝音景的重建揭示了侏罗纪的超声波通信",
+      "text": "灭绝音景的重建揭示了侏罗纪的超声波通信",
+      "source": "PNAS",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRFZsRG1hejlQUDlyck1BYTZ1eUVydTZiRkdlVTRLZk5uU1B3MWU1OTNPN19oSGZINnZJUWhpV1piY0h3VUhwT3lub21wRGozUDVNZlNERWUzYWd1?oc=5",
+      "published_at": "2026-08-25T17:33:06Z",
+      "score": 99
     },
     {
       "id": "b050ee82b7767fdd",
