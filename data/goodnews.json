@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T02:53:19.571350Z",
-  "count": 53,
+  "updated_at": "2026-12-08T14:09:39.590496Z",
+  "count": 46,
   "auto_count": 57,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
@@ -8,38 +8,28 @@
     {
       "id": "80150b68adbcc319",
       "category": "宇宙探索",
-      "title": "美国宇航局南希·格雷斯·罗马太空望远镜拍摄的第一批图像",
-      "text": "美国宇航局南希·格雷斯·罗马太空望远镜拍摄的第一批图像",
+      "title": "First Images from NASA’s Nancy Grace Roman Space Telescope",
+      "text": "First Images from NASA’s Nancy Grace Roman Space Telescope",
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1I4TzIwN3pVeVN4S0xTQ2tQbDVxc0p4SnlJUHo5WmZFN0RFRE9YNFh1ZnBDYTRwamdqZDlkZXRwVTREeGpZWTVGa3N6RURKckxtaUluUm1jcEtzcUJLTWg1dVJJeEZtUEtLQ3RGVjQ5dmxDVmNHVUZXYy1OTTdqNEwxNDVoRF9BSlJQT0RNVGI3aFFDNUtlOENhSjQ?oc=5",
-      "published_at": "2026-12-08T00:53:50Z",
+      "published_at": "2026-12-08T09:59:30Z",
       "score": 83
     },
     {
-      "id": "5cb5a469a638008f",
+      "id": "e73ce446224645a1",
       "category": "宇宙探索",
-      "title": "美国宇航局罗马太空望远镜首张图像揭晓",
-      "text": "美国宇航局罗马太空望远镜首张图像揭晓",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3pfaWZWVThULVdaUXlLd1dCcF9VNm4tZFdrVWNySXl5emc3cGpwSjY0RnZLRVhCYWhGa19aejhDT0hjVVNEbFd4aWZ1dy1RRkdUR0lRLXR6YlAtZmZOZjZBSnRQRXE2LVZNMHBQeDhmOUpGUnV6dHpiX3hPTk0tV0d2a1FsalRfcVNSbkhn?oc=5",
-      "published_at": "2026-12-07T23:32:56Z",
-      "score": 90
-    },
-    {
-      "id": "aa59ee56334e3778",
-      "category": "宇宙探索",
-      "title": "在一张新图像中，美国宇航局的罗马捕捉到了流动的星系",
-      "text": "在一张新图像中，美国宇航局的罗马捕捉到了流动的星系",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUhtejI3Y180UlRuM1pzZGhSNDdocmJWSV9pbW1FYmowaVFKSFNqVjZIc3VZbFV5eDZSZ3lJTS1fQ1Q5a0xPUEFTRUtuQTVVbWF2RlZkVXJ0RVhFbW5nTHV3UHd0bG5NcnliT1FXbXdmcllhMW1pYWY4aF92M3Y0LXE3MVVsV0JQQmcwSTFJWF83dEQycEtZU0xibGM5WVhNTzF3N01NM0kybnhlVk16R2hn?oc=5",
-      "published_at": "2026-12-07T20:32:40Z",
-      "score": 83
+      "title": "Webb reveals black hole that formed before its galaxy",
+      "text": "Webb reveals black hole that formed before its galaxy",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUxjOXdidUpVWUlFMUxHN0dEd2szSXg4RmJ5dllvY2JEbmJGR0JiY18yQ1FiWDFIOGRPUGFFdGRCNTh5aDg1THo2MUdyLUxzVXg2NWM3eW45RnpGQ2JfMkNETTZfN19yVzNqTGJXMTVuaHhXdU05b0dycmttVTRHdDhYNXZBc1BUcEdHUzl0ZC1WTDQwY3h5dy1pUWpDMUc0a29oVWJHN2hlRVNPLURQS3dLR1MtRnQzLTF6Qg?oc=5",
+      "published_at": "2026-12-07T15:04:59Z",
+      "score": 89
     },
     {
       "id": "8a82d40d17f3be20",
       "category": "宇宙探索",
-      "title": "韦伯和哈勃揭示了我们银河系形成的遗迹",
-      "text": "韦伯和哈勃揭示了我们银河系形成的遗迹",
+      "title": "Webb & Hubble reveal relic of our galaxy’s formation",
+      "text": "Webb & Hubble reveal relic of our galaxy’s formation",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkNzdlJsWnFidXZpNUNtSkdORFdSdm9DQzc0V0JKdFotNTBSTENBcmY0c0V4ay10YVVfV3p1c3VqOTFSVzRTb0N6YWNmbkxoN2QxZm4tTk0xVnVWMmNMS29aNnR3VnBKellZN2ltNXZWdExUVnUwenZZUTlCRmpOeVlNeFMzU252aXQ4U2l4SEhnQVp1YVNsNXJrRDB3UEd1VDVkVTI3M0pVN0dhNjQxM3Ntclc2VXExM3NpUnZUVVE?oc=5",
       "published_at": "2026-12-06T03:05:21Z",
@@ -48,38 +38,18 @@
     {
       "id": "8aae1b05dd8ee875",
       "category": "宇宙探索",
-      "title": "fits2web 图像查看器（hlsp_mt_hst_wfpc2_ub96320bm-saturn-titan_f439w_v1-0_img.fits）",
-      "text": "fits2web 图像查看器（hlsp_mt_hst_wfpc2_ub96320bm-saturn-titan_f439w_v1-0_img.fits）",
+      "title": "fits2web image viewer (hlsp_mt_hst_wfpc2_ub96320bm-saturn-titan_f439w_v1-0_img.fits)",
+      "text": "fits2web image viewer (hlsp_mt_hst_wfpc2_ub96320bm-saturn-titan_f439w_v1-0_img.fits)",
       "source": "Hubble Legacy Archive (HLA)",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWNpdVlRQWVlb3prcGFvQnFucVlRTElFTnRUQXQzVTQxWDRBWFU2YlJnMjB0bmZUd2Nab2lwT1Q3Tm9RNGtnd0pMNm9GRHVJQUNLZXEzTkd5Q18zUGlqY083ejNkYV9NUEZ1aGJCZDB1MEFNQlJ0ZVdWY19WbFdheE5lV1BERjBvLWxZY0pBa0NzWUc0OXJKNnczMXc3S3FtWm9YOUdGd2lTWWhuLXptQ3FwQzRPYkctMDlUaGhPX25jTmV0?oc=5",
       "published_at": "2026-12-05T17:25:54Z",
       "score": 83
     },
     {
-      "id": "3e19ec066a4b605b",
-      "category": "宇宙探索",
-      "title": "美国宇航局的罗马揭示了撒在遥远星系团中的宇宙五彩纸屑",
-      "text": "美国宇航局的罗马揭示了撒在遥远星系团中的宇宙五彩纸屑",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWJnMTIyd1RNTnA3bC1YWmQyNVo0MC14ZHFsOVJNdDZHSXlhTTN6WEY4c2lMZTZmd05FRlpZVE9QbXNmdGNIaU1DZkhld09xME9JTU5QN181UUlCbmlOSjdIdWswalhtU0pEVUN4cm9WQXZvU1djcm41Y1ZnVkFxUTA0YUJmM0ZIOHJuVUM1QzFiUC1DX1lRVlZDamQ4WmtBZzJXYWl2bzkxTUFKdzdPWGRUZzNXVU9BNHlGR2FIaUlrQkRsRmVn?oc=5",
-      "published_at": "2026-12-04T19:01:45Z",
-      "score": 83
-    },
-    {
-      "id": "a27cd298d312ea7d",
-      "category": "宇宙探索",
-      "title": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
-      "text": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkxNZ1k2dnljdjRJSmtIbjVBM09uQTh1akJGbER0X3dpRkQtMDZSb0JWQWIxZTdDeDVxdlhjNHllazdvWkwzU3V4c2xtNjg2S05TWTlUVG1md2lxcXo2U096RnB0bFNubTVvZEc5WXNQdVgtcTV4SWU2S21WOTNVeFUydzAyRlpzVDg3dHF1NVBjLXBkV2N0QWlHeUV1endqbTJUdnhiOG5xSVdLMktQSDJ6WnBmRFpCdkdJ?oc=5",
-      "published_at": "2026-12-04T18:22:57Z",
-      "score": 83
-    },
-    {
       "id": "19f75221fae212be",
       "category": "宇宙探索",
-      "title": "盖亚发现了我们银河系的巨浪（并排）",
-      "text": "盖亚发现了我们银河系的巨浪（并排）",
+      "title": "Gaia discovers our galaxy’s great wave (side-by-side)",
+      "text": "Gaia discovers our galaxy’s great wave (side-by-side)",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkFMOVNFcVREVVgxV3lFejN3dnFlSy0waXUycmFLTHV6b1otby16cDEtVV9iX2IwQUZqRTNkbXBRQy1fckRENjJJa3FLX0E0Y0xsZHZpTXJVQ1cyRkx3dHRzX051ekYyS0ZjSTVZeTdWYVZEVHdpNzF1UTZQVkhhUFN6REh1Nm8?oc=5",
       "published_at": "2026-12-04T12:19:12Z",
@@ -88,28 +58,18 @@
     {
       "id": "d431c158330ed975",
       "category": "宇宙探索",
-      "title": "韦伯发现了最近的太阳双胞胎周围行星的新线索",
-      "text": "韦伯发现了最近的太阳双胞胎周围行星的新线索",
+      "title": "Webb finds new hints for planet around closest solar twin",
+      "text": "Webb finds new hints for planet around closest solar twin",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNU1XbnJyUERFMkl5NmNMLW1oSnIyMHBsbTFUX2xrdml5ekZwQTdKT2xlOTRhZHo3aXIwYWVvaU5IcjRKMmFFcXZJVGRmN0MzaV83cmVQcjdWWGdvRk5Tbm8yU0pwSVV1R2pOcG15bjI3eTFBUmIzeVZUemgwTS15ak81bWplYjIxcnl2Tkhya2pmcXMxU2VFTnFYOFcxOTU2TVlSVTlTWUp6VDYwcU1kUk5wMkRWcEJGc2gtUjhMMkdpUQ?oc=5",
       "published_at": "2026-12-04T07:57:48Z",
       "score": 83
     },
     {
-      "id": "1ce8bcf343fb7776",
-      "category": "宇宙探索",
-      "title": "美国国家航空航天局 (NASA) 的罗马太空望远镜下周将发布第一张图像——您可以领取像素！",
-      "text": "美国国家航空航天局 (NASA) 的罗马太空望远镜下周将发布第一张图像——您可以领取像素！",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5seUlWZjVsWm9FR1IxRWxOTDBnUHJmVXZUU1ZNbVFpWUd5VWdzbFlua21leXVyX2ZzblAwejJ1ZEU1M2lmdm5z?oc=5",
-      "published_at": "2026-12-02T11:00:00Z",
-      "score": 83
-    },
-    {
       "id": "24bc24609bac7ee9",
       "category": "宇宙探索",
-      "title": "盖亚银河系及其邻居的新地图",
-      "text": "盖亚银河系及其邻居的新地图",
+      "title": "Gaia’s new map of our galaxy and its neighbours",
+      "text": "Gaia’s new map of our galaxy and its neighbours",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RkcXcwOWxSSFJKa2xUdWpud1I2ZTZRVGd2Y0FGSTE0dDdqZmg4VkhwNllxeXloVDJ3T1l6Q0tmcmNiNU1keUwwbXlsRUZHdlYwVFlZN2VTSlZDY3FYemtPTFZPRkJVdWJ1SDB6TTIweUNsNThBdk1CLVMwLTg4cGVmQjgtTW1WU3p2N3ZvRVI5alB6R1E5YmNmYzE0ZDFTeG9OVkZCX2RvWWk1?oc=5",
       "published_at": "2026-12-02T09:31:25Z",
@@ -118,48 +78,28 @@
     {
       "id": "31fadf16fd91a970",
       "category": "宇宙探索",
-      "title": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
-      "text": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "text": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
       "published_at": "2026-12-02T09:18:33Z",
       "score": 83
     },
     {
-      "id": "b761f607b46b58ea",
-      "category": "宇宙探索",
-      "title": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
-      "text": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRGMnFiSWJWY0xTTFl2cjBLSmE2QkJCU3VNdHl6TnVSMWplV3l1TnFqZTdKZ0RlQ0xHWnZ3QU0zMF9jdzJwRGxTOWgxR1c5Y2RGTmJDNmk0ZXhFYlV2bHJuSFY3S1IxVVBKSDBVYm8wRVNXNzZsZ2tJemFvUEZzQnNsM09iMkstRzM1YmhaMk5ha3NnODYxQkRYU2trSGJlNEVQLTdheHllUjRvT3BNMUFqTjNPLXRRRkxUczhkSi1wVzcycUQxMWl1LXo3WFhQV00wc1BmQmVjaTZwLU5qeTV0TDJFUQ?oc=5",
-      "published_at": "2026-11-25T08:00:00Z",
-      "score": 89
-    },
-    {
       "id": "b248a415fa1ceaf4",
       "category": "粒子物理",
-      "title": "费米实验室领导的团队为粒子探测器打造超快“秒表”",
-      "text": "费米实验室领导的团队为粒子探测器打造超快“秒表”",
+      "title": "Fermilab-led team builds ultrafast ‘stopwatch’ for particle detectors",
+      "text": "Fermilab-led team builds ultrafast ‘stopwatch’ for particle detectors",
       "source": "Fermilab",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
       "published_at": "2026-11-24T08:00:00Z",
       "score": 83
     },
     {
-      "id": "1703a2d3877e3c95",
-      "category": "宇宙探索",
-      "title": "加入我们现场观看小行星 Dimorphos 的第一张图像",
-      "text": "加入我们现场观看小行星 Dimorphos 的第一张图像",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3FTTHU0dER0WFppREwzQ1F4Q2NVZjRmRVNLNEZZMHJRZ2V1TmlnUHlUOE9kLVdMamRmNUFaclV6aUsxMzUzY1htcldZRWFZdVRWR3J4QzVsQzZ3SFo5NEE4VjlOUGx6c1ZXUWg2NWdiY3Q4ellUX19JVTBQMkhTSXRCc1M3eW1BQlBwSnoxTDdNZkkwMEZseFFDMnYwbzlXMzJWWENXTzNRLVhYOVNNSFVwMlg?oc=5",
-      "published_at": "2026-11-18T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "958e8b069bd7adbe",
       "category": "粒子物理",
-      "title": "改进对μ子电偶极矩的直接限制",
-      "text": "改进对μ子电偶极矩的直接限制",
+      "title": "Improved direct limit on the muon electric dipole moment",
+      "text": "Improved direct limit on the muon electric dipole moment",
       "source": "APS Journals",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUVA0dDV2c3BxQTJQTW9vTlNqcFZTU3ZWbEhuNGtTVU9yTzYtcEFKbno5SldvOFNUZk9na1NIcWZ5SDktVkNfUVluS1JGMmpOVDZZTFI4Q3ZJM0RxZHBsUG8yeFlxdw?oc=5",
       "published_at": "2026-11-18T08:00:00Z",
@@ -168,28 +108,18 @@
     {
       "id": "6b6654147c0de29b",
       "category": "古生物学",
-      "title": "东亚大陆中更新世晚期直立人的证据",
-      "text": "东亚大陆中更新世晚期直立人的证据",
+      "title": "Evidence for late Middle Pleistocene Homo erectus in mainland East Asia",
+      "text": "Evidence for late Middle Pleistocene Homo erectus in mainland East Asia",
       "source": "Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWWVUVzRFQmMzWEJrdVNMTklnaVJfU2NtU3J1LWxIUDU2Z3ZVZWlQNGFMb0tCU1RjcUVoZTZYZ0pFd3gyTlJBZ2hFbFI2am9laExRUUtaelJESld4T2Rr?oc=5",
       "published_at": "2026-11-18T08:00:00Z",
       "score": 83
     },
     {
-      "id": "d2c7e1d684baefa4",
-      "category": "宇宙探索",
-      "title": "美国宇航局邀请媒体和公众观看罗马望远镜的第一批图像",
-      "text": "美国宇航局邀请媒体和公众观看罗马望远镜的第一批图像",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcktfNTROLW9QM3M4dW5JT0ZrQUNiNHc0Sm9DNnFNV05sd0xiTGpSWFV5ODZ6OG8wcjc2ZkNkelJLcXc3RFc5RVRGMWNhM2ZyQjBXaVRVTUFQX0JhNDl1Y0ExY091TlJCWU9rV1pQdzdvS0FCdU9DU1ZJM1BPNFZzUnMxdE5iNzVVbkl4N2c1SXRxZHN1emN2cVFDQlpUOFU?oc=5",
-      "published_at": "2026-11-17T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "dfe5b9c855704f7d",
       "category": "古生物学",
-      "title": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
-      "text": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
+      "title": "High-resolution paleobiome reconstructions highlight ecological and historical dynamics underpinning global terrestrial vertebrate diversity",
+      "text": "High-resolution paleobiome reconstructions highlight ecological and historical dynamics underpinning global terrestrial vertebrate diversity",
       "source": "PLOS",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
       "published_at": "2026-11-14T09:22:59Z",
@@ -228,8 +158,8 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
-      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "title": "Nyana rooiwalensis: South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
+      "text": "Nyana rooiwalensis: South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
@@ -248,10 +178,20 @@
     {
       "id": "749e0c11e05e761b",
       "category": "粒子物理",
-      "title": "LHCb 发现了百亿分之一粒子衰变的证据 – 家",
-      "text": "LHCb 发现了百亿分之一粒子衰变的证据 – 家",
+      "title": "LHCb finds evidence of one-in-ten-billion particle decay – Home",
+      "text": "LHCb finds evidence of one-in-ten-billion particle decay – Home",
       "source": "CERN",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNTWmx0TnUwZzdobjloZG10WE5UWkJ4aW5wcXdyY3A0YUt1elU3Sm9YNE1jUkJGc0JaNlVJdWVoRUJ6RWtCZE1aNHBMZlFnbmFVUjYwM1RJNzJjSnJNTVBBQnNjLTl1LV9YcFR2YjhvNU1mRWYwWkd4azhrVHMtUg?oc=5",
+      "published_at": "2026-11-03T08:00:00Z",
+      "score": 90
+    },
+    {
+      "id": "5db2d32cf6ffadb1",
+      "category": "粒子物理",
+      "title": "LHCb 发现了百亿分之一粒子衰变的证据",
+      "text": "LHCb 发现了百亿分之一粒子衰变的证据",
+      "source": "INFN - Istituto Nazionale di Fisica Nucleare",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnk0M2NEdldYNUUwR21tbFNSQnBwcklaekNzZGd5U20wWDNneW01ZW55RFVUODduWUlGUVpiMndZc2lhYmY5V0RlX3VyaW1ISzVVVHlmS0tNLTJrTUxEWTlCU24wejc0cU05YjdUbEhDalNLVnRJOFl2NGM3ejR1Qm9iSWVZWGc?oc=5",
       "published_at": "2026-11-03T08:00:00Z",
       "score": 90
     },
@@ -286,6 +226,16 @@
       "score": 83
     },
     {
+      "id": "ada703b5149ce406",
+      "category": "宇宙探索",
+      "title": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
+      "text": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEs0UzdnZHp1cHhudDNsa1BwX3p4eTc4REM4dzJ4ZnMwOWtTX3BubGdWSEdFMXVEeUFYU3AwNEJpRnFqdS1PMVcxbnBGR29yZWk5R2lhZ3h4cUhKemVvLWlfQ0RQakdZV28xUjdFa2tyclN1a2RwRjJKMDFuY19MUVpZa1UteWdjV1kwQkItdWFhU1VGdHRETkYwUjYyZw?oc=5",
+      "published_at": "2026-10-29T18:40:49Z",
+      "score": 83
+    },
+    {
       "id": "20d23446e0200450",
       "category": "古生物学",
       "title": "自然历史博物馆化石显示，飞虫比最初想象的要年轻8000万年",
@@ -294,16 +244,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObU1ON2Vubng1Y2puTnJQQ3Nxb1FwdEFBOU94REdmT21pMjRjWEMxSXI2RHVRaEM3Rm9mVUMxMmZ6VVpCRldiVzc1TmMwU0Z2UTJ6Wk9FMnB5THNwOGw5WkJhYmMwcy0xNU5WVTB1Uk1lbE1FcnpGUHloWTh0MnltZ1l0UTNVV2p5aFN0eDBCVEJnY216OGdINjI3NF83eXc0X0tISXJabVctS3VjakthY2lqSVRVX1Fz?oc=5",
       "published_at": "2026-10-29T07:00:00Z",
       "score": 89
-    },
-    {
-      "id": "ada703b5149ce406",
-      "category": "宇宙探索",
-      "title": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
-      "text": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEs0UzdnZHp1cHhudDNsa1BwX3p4eTc4REM4dzJ4ZnMwOWtTX3BubGdWSEdFMXVEeUFYU3AwNEJpRnFqdS1PMVcxbnBGR29yZWk5R2lhZ3h4cUhKemVvLWlfQ0RQakdZV28xUjdFa2tyclN1a2RwRjJKMDFuY19MUVpZa1UteWdjV1kwQkItdWFhU1VGdHRETkYwUjYyZw?oc=5",
-      "published_at": "2026-10-29T07:00:00Z",
-      "score": 83
     },
     {
       "id": "8052bd422054534d",
@@ -343,16 +283,6 @@
       "source": "APS Journals",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14b2dlZ19IYnRtZ3YyLTg4RGVHU0dESmc4Vk9lb1JHZWxIOEZtZjFRcmdRNFltUi1rNHZEdVQ1cEtsS1h3MEhRMm4tX2R5Nm96WlZpRTVHVFdhMDRfU2FtSi1TU3NiQQ?oc=5",
       "published_at": "2026-10-22T03:51:18Z",
-      "score": 83
-    },
-    {
-      "id": "fdc9823de901a7e8",
-      "category": "宇宙探索",
-      "title": "研究发现银河系中心黑洞周围的气体富含金属",
-      "text": "研究发现银河系中心黑洞周围的气体富含金属",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3RScWx4MUdCdEdaNFc4eFZiUElCdHZMaXg3dnpCTUVjOFpvaVVKd21VdmU4WmNrSkRJaUxpSmJ6dzhERk5MWTdaZ3BtRmZ3Rk9PX3B6Mm5pb3d0bUNENlNfMlNOZkJqWmdRZnpvVEdKeXk4d0ZzVmU2ZkxSWl9GU0xXR1pXaW53d255R3NIa3ZsakI1QTlEOW9WaV9uUQ?oc=5",
-      "published_at": "2026-10-20T07:00:00Z",
       "score": 83
     },
     {
