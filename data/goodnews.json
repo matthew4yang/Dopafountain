@@ -1,10 +1,40 @@
 {
-  "updated_at": "2026-12-07T13:00:11.786713Z",
-  "count": 55,
-  "auto_count": 58,
+  "updated_at": "2026-12-08T02:53:19.571350Z",
+  "count": 53,
+  "auto_count": 57,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "80150b68adbcc319",
+      "category": "宇宙探索",
+      "title": "美国宇航局南希·格雷斯·罗马太空望远镜拍摄的第一批图像",
+      "text": "美国宇航局南希·格雷斯·罗马太空望远镜拍摄的第一批图像",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1I4TzIwN3pVeVN4S0xTQ2tQbDVxc0p4SnlJUHo5WmZFN0RFRE9YNFh1ZnBDYTRwamdqZDlkZXRwVTREeGpZWTVGa3N6RURKckxtaUluUm1jcEtzcUJLTWg1dVJJeEZtUEtLQ3RGVjQ5dmxDVmNHVUZXYy1OTTdqNEwxNDVoRF9BSlJQT0RNVGI3aFFDNUtlOENhSjQ?oc=5",
+      "published_at": "2026-12-08T00:53:50Z",
+      "score": 83
+    },
+    {
+      "id": "5cb5a469a638008f",
+      "category": "宇宙探索",
+      "title": "美国宇航局罗马太空望远镜首张图像揭晓",
+      "text": "美国宇航局罗马太空望远镜首张图像揭晓",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3pfaWZWVThULVdaUXlLd1dCcF9VNm4tZFdrVWNySXl5emc3cGpwSjY0RnZLRVhCYWhGa19aejhDT0hjVVNEbFd4aWZ1dy1RRkdUR0lRLXR6YlAtZmZOZjZBSnRQRXE2LVZNMHBQeDhmOUpGUnV6dHpiX3hPTk0tV0d2a1FsalRfcVNSbkhn?oc=5",
+      "published_at": "2026-12-07T23:32:56Z",
+      "score": 90
+    },
+    {
+      "id": "aa59ee56334e3778",
+      "category": "宇宙探索",
+      "title": "在一张新图像中，美国宇航局的罗马捕捉到了流动的星系",
+      "text": "在一张新图像中，美国宇航局的罗马捕捉到了流动的星系",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUhtejI3Y180UlRuM1pzZGhSNDdocmJWSV9pbW1FYmowaVFKSFNqVjZIc3VZbFV5eDZSZ3lJTS1fQ1Q5a0xPUEFTRUtuQTVVbWF2RlZkVXJ0RVhFbW5nTHV3UHd0bG5NcnliT1FXbXdmcllhMW1pYWY4aF92M3Y0LXE3MVVsV0JQQmcwSTFJWF83dEQycEtZU0xibGM5WVhNTzF3N01NM0kybnhlVk16R2hn?oc=5",
+      "published_at": "2026-12-07T20:32:40Z",
+      "score": 83
+    },
     {
       "id": "8a82d40d17f3be20",
       "category": "宇宙探索",
@@ -26,13 +56,23 @@
       "score": 83
     },
     {
-      "id": "80150b68adbcc319",
+      "id": "3e19ec066a4b605b",
       "category": "宇宙探索",
-      "title": "美国宇航局南希·格雷斯·罗马太空望远镜拍摄的第一批图像",
-      "text": "美国宇航局南希·格雷斯·罗马太空望远镜拍摄的第一批图像",
+      "title": "美国宇航局的罗马揭示了撒在遥远星系团中的宇宙五彩纸屑",
+      "text": "美国宇航局的罗马揭示了撒在遥远星系团中的宇宙五彩纸屑",
       "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1I4TzIwN3pVeVN4S0xTQ2tQbDVxc0p4SnlJUHo5WmZFN0RFRE9YNFh1ZnBDYTRwamdqZDlkZXRwVTREeGpZWTVGa3N6RURKckxtaUluUm1jcEtzcUJLTWg1dVJJeEZtUEtLQ3RGVjQ5dmxDVmNHVUZXYy1OTTdqNEwxNDVoRF9BSlJQT0RNVGI3aFFDNUtlOENhSjQ?oc=5",
-      "published_at": "2026-12-04T20:08:26Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWJnMTIyd1RNTnA3bC1YWmQyNVo0MC14ZHFsOVJNdDZHSXlhTTN6WEY4c2lMZTZmd05FRlpZVE9QbXNmdGNIaU1DZkhld09xME9JTU5QN181UUlCbmlOSjdIdWswalhtU0pEVUN4cm9WQXZvU1djcm41Y1ZnVkFxUTA0YUJmM0ZIOHJuVUM1QzFiUC1DX1lRVlZDamQ4WmtBZzJXYWl2bzkxTUFKdzdPWGRUZzNXVU9BNHlGR2FIaUlrQkRsRmVn?oc=5",
+      "published_at": "2026-12-04T19:01:45Z",
+      "score": 83
+    },
+    {
+      "id": "a27cd298d312ea7d",
+      "category": "宇宙探索",
+      "title": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
+      "text": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkxNZ1k2dnljdjRJSmtIbjVBM09uQTh1akJGbER0X3dpRkQtMDZSb0JWQWIxZTdDeDVxdlhjNHllazdvWkwzU3V4c2xtNjg2S05TWTlUVG1md2lxcXo2U096RnB0bFNubTVvZEc5WXNQdVgtcTV4SWU2S21WOTNVeFUydzAyRlpzVDg3dHF1NVBjLXBkV2N0QWlHeUV1endqbTJUdnhiOG5xSVdLMktQSDJ6WnBmRFpCdkdJ?oc=5",
+      "published_at": "2026-12-04T18:22:57Z",
       "score": 83
     },
     {
@@ -158,8 +198,8 @@
     {
       "id": "432e6b978bbf7aeb",
       "category": "粒子物理",
-      "title": "超级智能方法通过自身学习从重离子碰撞数据中挑选出喷流信号BNL 新闻室",
-      "text": "超级智能方法通过自身学习从重离子碰撞数据中挑选出喷流信号BNL 新闻室",
+      "title": "超级智能方法通过自身学习在重离子碰撞数据中挑选出喷流信号BNL 新闻室",
+      "text": "超级智能方法通过自身学习在重离子碰撞数据中挑选出喷流信号BNL 新闻室",
       "source": "Brookhaven National Laboratory",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dVZ5LTIwSVZyYjBrSW5WRFd2aEpSbHpwSnFIUjVKZzk2d3NsOW9vX0xTc2EzbWFHSTE1VGd0VEllNnd1Z1p4azZTdW5rUjFPNFlqbW40aDdSUQ?oc=5",
       "published_at": "2026-11-13T08:00:00Z",
@@ -296,16 +336,6 @@
       "score": 89
     },
     {
-      "id": "7edf8d2714dffb03",
-      "category": "粒子物理",
-      "title": "物理评论快报 - 已接受论文：形成超临界磁化无碰撞激波中反射离子和离子温度各向异性的实验证据",
-      "text": "物理评论快报 - 已接受论文：形成超临界磁化无碰撞激波中反射离子和离子温度各向异性的实验证据",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tdlAzcHZEMDZsNlFlRGo0Yml5eUtxbVJnMWM3cXFmaFVuc0FVMjVPSEZwZHk0UnZoQ3ZFdkstODZpdmlsX2s4cGVrc3M4Zk1uRmR1clQtZjE4dGxNaDZqbTRoV0RkUQ?oc=5",
-      "published_at": "2026-10-23T07:00:00Z",
-      "score": 90
-    },
-    {
       "id": "abff581823346a3c",
       "category": "粒子物理",
       "title": "质子中横向动量相关和共线帕子分布的首次同步分析",
@@ -346,26 +376,6 @@
       "score": 89
     },
     {
-      "id": "c172283fa26f4b8b",
-      "category": "宇宙探索",
-      "title": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
-      "text": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
-      "source": "ALMA Observatory",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXBmellaaUh0MWxaSHhzRTIxanFFVU13XzFtTmVvOVNKZFEwNU9TTWNGaktZTWtWdmFyMlVjSjBncDVFVmsybU52UDZIYWI1TWdfUHBCSldkcjZTX200U3lZQkdSWkNLMVh0b2MtaTBTcnJDNURCenlTRGtyXzBkNXd2LVl4Z1hUM1RjSW1kcjAweTBVTDNTa3RFZ25tc0luSzRnUW5uS3BEeWZmZVZRWHdUT3ZSNGhkeGc?oc=5",
-      "published_at": "2026-10-14T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "1e6bc82b126730e0",
-      "category": "宇宙探索",
-      "title": "最大的二维宇宙地图帮助科学家发现新的宇宙放大镜",
-      "text": "最大的二维宇宙地图帮助科学家发现新的宇宙放大镜",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90Y0tBZG1ydGdHU0hSblRtazBzcHlHZzBsR19ROFRQX3ZDZko2ZWdYbmRLdXlmQ1F1Z0VIaUhib21KUzdHRjJaR0VlMmJZOGVnWUc0cUFhR1h1WDh6R25WNm5xVUptVFB1RHVJOQ?oc=5",
-      "published_at": "2026-10-07T07:00:00Z",
-      "score": 90
-    },
-    {
       "id": "65e8a1146a356eb2",
       "category": "粒子物理",
       "title": "光束测试推动了未来圆形对撞机探测器技术的进步 – 主页",
@@ -393,36 +403,6 @@
       "source": "Cell Press",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVUgtNHYyQTBLMThtMW5FanlVdkdGTlJHcDR1LWw3VFRIMXNiVkV5SXpMZ0ItZlI2bi0yUC1xZXQyOTdqT2JyelctN2RqYVJaRUJNVVdVMGdpRXU4Q3UxaWVLSkpiMXhSVllic2RJYURXci1KMFE?oc=5",
       "published_at": "2026-10-05T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "3dca4b13fa57060f",
-      "category": "宇宙探索",
-      "title": "科学月期间：ALMA 敞开大门庆祝观测宇宙 15 周年",
-      "text": "科学月期间：ALMA 敞开大门庆祝观测宇宙 15 周年",
-      "source": "ALMA Observatory",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZEFRRkg1SE1mQmhSTVF3YWdXTlRJcjVXeTBCVkxON3YzSGN1OThFRkI4QlVjN3VSUUROcG9nR1BuUnFUMjI1LXZqWDZ0bE5waXM5TEhmbENlTzd4UEw3ZFJDdUgxaVItYVRpNlNzODFLTVRiVEJWNmk3eEdqbVd5dXd4RmlJNjREXzBycjlWQW02MzEzZFV3eVFyUm85MTVkTWJzaWh4QUJQMjduRVotX0dRYzlJOWllT2MtYU85QmI2UWtqTGlHelYtRWRlTUNhRmRSQVRR?oc=5",
-      "published_at": "2026-10-02T07:00:00Z",
-      "score": 89
-    },
-    {
-      "id": "91f3ece0e6ef6cf4",
-      "category": "宇宙探索",
-      "title": "费米伽马射线太空望远镜拍摄的蟹状星云图像",
-      "text": "费米伽马射线太空望远镜拍摄的蟹状星云图像",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpZHRjcFBKQ252YzZGVlpIYmVtbUdvSGc4UzlBcUQ2UGJhN2hrVnFnU1Y2ZE5qNU42RWpIaU9YNzhYd1BKSlhuclV6VjlLYUo5MVFabTdDQTN1YUpPQkNMZ2pwR0dWVzQtRDB5Mi1ZbF9WeEt4V3c?oc=5",
-      "published_at": "2026-09-30T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "31c5893fd9d18739",
-      "category": "宇宙探索",
-      "title": "成功飞越地球改善了 Juice 飞往木星的航线",
-      "text": "成功飞越地球改善了 Juice 飞往木星的航线",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDBWMjM3alBkZGJ0aDdVa2NReEpMWTVZV3ZxcUdtaTFma003ZG1yNV9oeUQwelZaa0ZFNnN4VzlHQW1mMHV6ei01V2ZvYUxibzd3NGJGYzdJRWpoQXczb20zWmxEUDJxT1BrdkEtSVlvMmV3aFJLSlY0MjhTMXZEVGxhYmtGZ1BRVnpjaVZtT3hEYlh4U2Vta3hWcjhEWUZfUkpNVmQxUkQ2VUhLR2JHY3QwSEVteFJlaW5Kc2NXZw?oc=5",
-      "published_at": "2026-09-28T07:00:00Z",
       "score": 83
     },
     {
