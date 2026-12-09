@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T00:56:46.045970Z",
-  "count": 24,
-  "auto_count": 57,
+  "updated_at": "2026-12-09T12:33:56.827437Z",
+  "count": 26,
+  "auto_count": 59,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -76,13 +76,23 @@
       "score": 83
     },
     {
+      "id": "64f6f1449a6fe2fd",
+      "category": "粒子物理",
+      "title": "Search for Nonresonant Triple Higgs Boson Production in the Final State with Six Bottom Quarks in Proton-Proton Collisions at $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$",
+      "text": "Search for Nonresonant Triple Higgs Boson Production in the Final State with Six Bottom Quarks in Proton-Proton Collisions at $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83Y2ZkUW1nTC1pa1FkTmFDWUNpX0htMXlvckp5MmpOQUxOb19kaURObFY2aTk1SVNhUWtDaG1UOHBHNWdWZTlUbUZjWS1xYk81YXZvS2J0ZmtucXlHd0RUanpQVC1WQQ?oc=5",
+      "published_at": "2026-12-01T03:22:34Z",
+      "score": 99
+    },
+    {
       "id": "4c03b2a5ba5ea35c",
       "category": "粒子物理",
       "title": "First Measurement of the Decay, Study of Dynamics and Test of Lepton Universality with Decays | Phys. Rev. Lett.",
       "text": "First Measurement of the Decay, Study of Dynamics and Test of Lepton Universality with Decays | Phys. Rev. Lett.",
       "source": "APS Journals",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT0pBd3lPdGVUWDNvcTFxYzRjWExKeDFIaHR4UXJLd1N4OERkWVhUVTVnWlVaMGFuYTB6X3NTV0JmSlpEcXNMbmpBSlBLYmV6d2REcW5UZ0MwTmljMC01eWt6N0ZZUQ?oc=5",
-      "published_at": "2026-11-25T16:02:17Z",
+      "published_at": "2026-11-25T08:00:00Z",
       "score": 97
     },
     {
@@ -176,14 +186,14 @@
       "score": 89
     },
     {
-      "id": "8052bd422054534d",
-      "category": "粒子物理",
-      "title": "Search for heavy resonances decaying into four-lepton final states via light bosons in proton-proton collisions at",
-      "text": "Search for heavy resonances decaying into four-lepton final states via light bosons in proton-proton collisions at",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HWFNMdUVkOHNpbS0wS0tnenJkblNtUVN6cGZySS1iQkp3dXFZWkxxRU1JSDFGdEU0NkV5R0Z5NXNSN3lDZFlYdHI0SVB0dDB6TFptRnF4RzNOcmhBU1VxVFNkMy12UQ?oc=5",
-      "published_at": "2026-10-28T07:00:00Z",
-      "score": 96
+      "id": "dfe5b9c855704f7d",
+      "category": "古生物学",
+      "title": "High-resolution paleobiome reconstructions highlight ecological and historical dynamics underpinning global terrestrial vertebrate diversity",
+      "text": "High-resolution paleobiome reconstructions highlight ecological and historical dynamics underpinning global terrestrial vertebrate diversity",
+      "source": "PLOS",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
+      "published_at": "2026-10-23T18:29:53Z",
+      "score": 90
     },
     {
       "id": "abff581823346a3c",
@@ -213,6 +223,16 @@
       "source": "Cell Press",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVUgtNHYyQTBLMThtMW5FanlVdkdGTlJHcDR1LWw3VFRIMXNiVkV5SXpMZ0ItZlI2bi0yUC1xZXQyOTdqT2JyelctN2RqYVJaRUJNVVdVMGdpRXU4Q3UxaWVLSkpiMXhSVllic2RJYURXci1KMFE?oc=5",
       "published_at": "2026-10-05T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "31c5893fd9d18739",
+      "category": "宇宙探索",
+      "title": "Successful Earth flyby improves Juice’s course to Jupiter",
+      "text": "Successful Earth flyby improves Juice’s course to Jupiter",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDBWMjM3alBkZGJ0aDdVa2NReEpMWTVZV3ZxcUdtaTFma003ZG1yNV9oeUQwelZaa0ZFNnN4VzlHQW1mMHV6ei01V2ZvYUxibzd3NGJGYzdJRWpoQXczb20zWmxEUDJxT1BrdkEtSVlvMmV3aFJLSlY0MjhTMXZEVGxhYmtGZ1BRVnpjaVZtT3hEYlh4U2Vta3hWcjhEWUZfUkpNVmQxUkQ2VUhLR2JHY3QwSEVteFJlaW5Kc2NXZw?oc=5",
+      "published_at": "2026-09-28T07:00:00Z",
       "score": 83
     },
     {
