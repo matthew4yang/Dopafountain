@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-09T12:33:56.827437Z",
-  "count": 26,
-  "auto_count": 59,
+  "updated_at": "2026-12-10T03:31:44.151022Z",
+  "count": 27,
+  "auto_count": 57,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
     {
-      "id": "230e46c0ea0cbef8",
+      "id": "b465e48e972419e3",
       "category": "宇宙探索",
-      "title": "First images from Roman space telescope unveiled",
-      "text": "First images from Roman space telescope unveiled",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2hyTmVfYmlaYnpxLWQtejJici14REpZSC1BeG1nY0lIWnR0RWdwLTUzRGl5N0tybkVBb0ZLUmE1TlJLQVB5MlJpaUdNeHl0SFJydWVjckVFdEJ0eWNIV0xkMzV0azdTQ0FoVHRPQ0JwcXZYRm4xczJwRnctZG5xSDBLazZPWTA0WFRackczMFd1TVhfYjQ3MnkzVWdYNmRUMnl5SEM2bW5RMXc?oc=5",
-      "published_at": "2026-12-08T07:56:00Z",
-      "score": 83
+      "title": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+      "text": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+      "source": "Harvard University",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BSGdUSHdMVnVmeUVWbGZJZXA3cGZTVVc5cjAtZkxrLTVNOXZSc1BVcWlXX3dnNFdMNjRYcF9wQVhLY1QzZk9tenJJVlBJTGNRRWkwbXV4bjdCWkVWeXc?oc=5",
+      "published_at": "2026-12-09T20:46:20Z",
+      "score": 90
     },
     {
-      "id": "b9f378bdaf63a1cc",
+      "id": "31174cdb74109ea0",
       "category": "宇宙探索",
-      "title": "fits2web image viewer (hlsp_mt_hst_acs-hrc_j8z302csq-comet-tempel-1_f606w_v1-0_sci.fits)",
-      "text": "fits2web image viewer (hlsp_mt_hst_acs-hrc_j8z302csq-comet-tempel-1_f606w_v1-0_sci.fits)",
-      "source": "Hubble Legacy Archive (HLA)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNzFzTXdOd2oyTVhMY21tUzlWd0ZQWG1qSVNEN2hQX2hRSFl2NWZ4T1RTY0RheGhFVS0wYmVqVnliUlJ5N0tnT1ByS2RvRlZJRVNma3ZHQzNKaE55R1pyWVlwa2E1ZmU4Z2JvRFNQcWZVYnlaTjVIeUZwc3dBOUtRSC1tQjloc3lPVXFYeXZydUtxU2dncWt1T2ZvbnNvbEljeGhzN0U0S1pkRlByeklEV0Y1d2gzalRaa3k5RVZiNndabFVhTFg0OUFR?oc=5",
-      "published_at": "2026-12-08T05:37:18Z",
-      "score": 83
-    },
-    {
-      "id": "e73ce446224645a1",
-      "category": "宇宙探索",
-      "title": "Webb reveals black hole that formed before its galaxy",
-      "text": "Webb reveals black hole that formed before its galaxy",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUxjOXdidUpVWUlFMUxHN0dEd2szSXg4RmJ5dllvY2JEbmJGR0JiY18yQ1FiWDFIOGRPUGFFdGRCNTh5aDg1THo2MUdyLUxzVXg2NWM3eW45RnpGQ2JfMkNETTZfN19yVzNqTGJXMTVuaHhXdU05b0dycmttVTRHdDhYNXZBc1BUcEdHUzl0ZC1WTDQwY3h5dy1pUWpDMUc0a29oVWJHN2hlRVNPLURQS3dLR1MtRnQzLTF6Qg?oc=5",
-      "published_at": "2026-12-07T15:04:59Z",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "text": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5",
+      "published_at": "2026-12-09T17:36:02Z",
       "score": 89
+    },
+    {
+      "id": "6a64afebf8805f2b",
+      "category": "宇宙探索",
+      "title": "fits2web image viewer (hlsp_mt_hst_acs-wfc_j9gr01plq-comet-tempel-1-herit_f435w_v1-0_img.fits)",
+      "text": "fits2web image viewer (hlsp_mt_hst_acs-wfc_j9gr01plq-comet-tempel-1-herit_f435w_v1-0_img.fits)",
+      "source": "Hubble Legacy Archive (HLA)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQXNjNFo3eXk4SU94ZVg4aS1QVUZvVVJMWHZvTk5nV29FYm5Sa0Z0cUpobzBnSWRqX05EQTdnMTdyYTVFTGVLc1Q5MEpROFloblcySUVKUmRfRmktd1hsS3h0ZU1RamVlZGhXVzlkb2pIRVVKWndjYXc2b2t4NXRlX3lpS0FZZGNOVmhMbGVLTnBhWnVBOWlFVXNKT3dyLUxhTnRSMHYwU2ZXSGNtaFpSSEE1Q1JiUHh6ZUVLQmNHd3BVMnY3aUg5bDNCT3M1N3YyZHc?oc=5",
+      "published_at": "2026-12-09T16:45:05Z",
+      "score": 83
     },
     {
       "id": "8a82d40d17f3be20",
@@ -96,6 +96,16 @@
       "score": 97
     },
     {
+      "id": "b761f607b46b58ea",
+      "category": "宇宙探索",
+      "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+      "text": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRGMnFiSWJWY0xTTFl2cjBLSmE2QkJCU3VNdHl6TnVSMWplV3l1TnFqZTdKZ0RlQ0xHWnZ3QU0zMF9jdzJwRGxTOWgxR1c5Y2RGTmJDNmk0ZXhFYlV2bHJuSFY3S1IxVVBKSDBVYm8wRVNXNzZsZ2tJemFvUEZzQnNsM09iMkstRzM1YmhaMk5ha3NnODYxQkRYU2trSGJlNEVQLTdheHllUjRvT3BNMUFqTjNPLXRRRkxUczhkSi1wVzcycUQxMWl1LXo3WFhQV00wc1BmQmVjaTZwLU5qeTV0TDJFUQ?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 89
+    },
+    {
       "id": "b248a415fa1ceaf4",
       "category": "粒子物理",
       "title": "Fermilab-led team builds ultrafast ‘stopwatch’ for particle detectors",
@@ -106,12 +116,32 @@
       "score": 83
     },
     {
+      "id": "344e88052199e1aa",
+      "category": "宇宙探索",
+      "title": "Euclid lays the foundation for its best-ever 3D map of the Universe",
+      "text": "Euclid lays the foundation for its best-ever 3D map of the Universe",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdnUxTjVKXzhacFJQdzc5T05BQXA2dXdqU24zd2VCVnlLZ1NTVG5EWlNocE93OW9pWUp2YlVZQTNfaWZlMTVta0kyMnpmWXUweWdfM0ZVLTFRZnpUM0N5Qjg2T1JKcm52R2hacnM2bUhDZi1jYUJicTlYOUJQWUQwV1p3UTNqVS1UcXlaS2RucEFzTVVjWHZfa05qX2kyR1lQZHVYYU1rdDh2V2ctYTZkT2ZDNHhhSkhQU18zSUpSc0VybEI0dlFqRnNNTmlZbTBPcHc?oc=5",
+      "published_at": "2026-11-22T10:23:03Z",
+      "score": 83
+    },
+    {
       "id": "958e8b069bd7adbe",
       "category": "粒子物理",
       "title": "Improved direct limit on the muon electric dipole moment",
       "text": "Improved direct limit on the muon electric dipole moment",
       "source": "APS Journals",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUVA0dDV2c3BxQTJQTW9vTlNqcFZTU3ZWbEhuNGtTVU9yTzYtcEFKbno5SldvOFNUZk9na1NIcWZ5SDktVkNfUVluS1JGMmpOVDZZTFI4Q3ZJM0RxZHBsUG8yeFlxdw?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "f43c654d9a7335f8",
+      "category": "粒子物理",
+      "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "text": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVkplWmlTTnJFZGNtSWFXaEEtYkotQUJoOVM5Mlduc2JVVVdVRVdBQmZOV0FlaUZSOFVaVFhjd0p3N3pMY1FnNkdNcmtxaGstTE1YME80aHllTVJxUGdKNGNjN0ViUQ?oc=5",
       "published_at": "2026-11-18T08:00:00Z",
       "score": 83
     },
@@ -133,16 +163,6 @@
       "source": "Brookhaven National Laboratory",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dVZ5LTIwSVZyYjBrSW5WRFd2aEpSbHpwSnFIUjVKZzk2d3NsOW9vX0xTc2EzbWFHSTE1VGd0VEllNnd1Z1p4azZTdW5rUjFPNFlqbW40aDdSUQ?oc=5",
       "published_at": "2026-11-13T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "344e88052199e1aa",
-      "category": "宇宙探索",
-      "title": "Euclid lays the foundation for its best-ever 3D map of the Universe",
-      "text": "Euclid lays the foundation for its best-ever 3D map of the Universe",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjNQRmMzN3VCZXU5aXNqb1VqN0JsZlVGZHZzRmlhcTR6VUU1LUlpUHNDQ25FWlNoRmZxUzZDc3A2QXJaVTRZV3VURFlLQ0Y5bmZpbGk3WnZpSXFsUDV0WEhQRENkbVB6VkxfallrTmFib2F4S2pXbHpHQmFYcHNxWmEtWExuUVMxcnV2bkhGbjZBUUJodE5fdUhsQ2hsTFJYd3lVOGthNjBSTmQwdUJXc2Z1NzN3VFZ5ejc2T2ZOa2NGaG9LLW5xSmZlTkd0TGV4OXc?oc=5",
-      "published_at": "2026-11-12T08:00:00Z",
       "score": 83
     },
     {
@@ -223,16 +243,6 @@
       "source": "Cell Press",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVUgtNHYyQTBLMThtMW5FanlVdkdGTlJHcDR1LWw3VFRIMXNiVkV5SXpMZ0ItZlI2bi0yUC1xZXQyOTdqT2JyelctN2RqYVJaRUJNVVdVMGdpRXU4Q3UxaWVLSkpiMXhSVllic2RJYURXci1KMFE?oc=5",
       "published_at": "2026-10-05T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "31c5893fd9d18739",
-      "category": "宇宙探索",
-      "title": "Successful Earth flyby improves Juice’s course to Jupiter",
-      "text": "Successful Earth flyby improves Juice’s course to Jupiter",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDBWMjM3alBkZGJ0aDdVa2NReEpMWTVZV3ZxcUdtaTFma003ZG1yNV9oeUQwelZaa0ZFNnN4VzlHQW1mMHV6ei01V2ZvYUxibzd3NGJGYzdJRWpoQXczb20zWmxEUDJxT1BrdkEtSVlvMmV3aFJLSlY0MjhTMXZEVGxhYmtGZ1BRVnpjaVZtT3hEYlh4U2Vta3hWcjhEWUZfUkpNVmQxUkQ2VUhLR2JHY3QwSEVteFJlaW5Kc2NXZw?oc=5",
-      "published_at": "2026-09-28T07:00:00Z",
       "score": 83
     },
     {
