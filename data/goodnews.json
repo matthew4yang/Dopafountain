@@ -1,19 +1,39 @@
 {
-  "updated_at": "2026-12-11T09:39:54.820380Z",
+  "updated_at": "2026-12-12T03:10:07.695644Z",
   "count": 25,
-  "auto_count": 60,
+  "auto_count": 61,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
     {
-      "id": "e73ce446224645a1",
+      "id": "197f7d0f7d8900a8",
       "category": "宇宙探索",
-      "title": "Webb reveals black hole that formed before its galaxy",
-      "text": "Webb reveals black hole that formed before its galaxy",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODV5ZWtrZ1MxVUp3WDY0YmpXYUQxWGQ2OGxCTDFmLXAxMzRWRDBXTHg0bm9va01EbHl0NVdhM1V2aTlmanp3QkhVTllMaEszSFBQQzJjN3hoMlNDbEJrWGdNN0lDQU5fcHI3dk4yYlpzUFdtQWNTVlpnUEJOMDh1eWxQenZkTFZiemhoeUQteW1vSENOZGg0ZkFQMHRLZjZtV2NJVTgtN2k0VGdwSkRpcnFHeHpubzFYcW1GZA?oc=5",
-      "published_at": "2026-12-10T23:13:48Z",
+      "title": "Rubin’s Asteroid Discoveries (as of 8 December 2026)",
+      "text": "Rubin’s Asteroid Discoveries (as of 8 December 2026)",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZmp1SVBvVXNvZ3JhZGpmMnlRR3lwcm9kVDhmQ0dqOHhpelhhSy1xUHV5SHQ5TWxhSGNtRXdoVU5YM1NBOTh5bWZDWTk1bTBjSkpQaHhZd0otSlU?oc=5",
+      "published_at": "2026-12-11T22:44:12Z",
       "score": 89
+    },
+    {
+      "id": "339851043b6f51ae",
+      "category": "宇宙探索",
+      "title": "Close Black Hole Pair Confirmed by Chandra",
+      "text": "Close Black Hole Pair Confirmed by Chandra",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtqTmFXelNMTzdYTUgwT3NJVjdkMHF6T3R6dUFOckZiTjV3eWIyUmF3TWpzLW5ueDBKRldWemh5d3IxSkc1UHRpV0dfb1dKcEVOTGJEMGc2RjhJenV5NjZJSnMtQTlJbkFMZi05Ql96UDlZMDVBVU15dWtYUUZDVWFsNUc?oc=5",
+      "published_at": "2026-12-11T16:10:21Z",
+      "score": 83
+    },
+    {
+      "id": "c9caedcc97976408",
+      "category": "宇宙探索",
+      "title": "ALMA finds gas around the youngest known “dead” galaxy",
+      "text": "ALMA finds gas around the youngest known “dead” galaxy",
+      "source": "ALMA Observatory",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkJOc05Mc08xYlU3eHVsLUpuYmRDYkZ4MEhBRk9mdDFPai0xVl9WTTA3U0NIRU9KTTRDSEo1NUY2Rmk1UlBqSlpCaE8yMlRDbU1BanVxYTlCNGxzczFtSnZpcG82WVBLRmpTaW9pZUNrTXFGU3FsTm9yVXdBLUlQT2Vfd3FBUTM1aDhNTm5BNHlmODFvdjJqQ1hCdktaX1k?oc=5",
+      "published_at": "2026-12-11T12:53:56Z",
+      "score": 83
     },
     {
       "id": "bddd7378fa942af5",
@@ -26,6 +46,16 @@
       "score": 90
     },
     {
+      "id": "012aefa612725806",
+      "category": "宇宙探索",
+      "title": "Webb reveals millions of stars in nearby galaxy",
+      "text": "Webb reveals millions of stars in nearby galaxy",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjJrZVFSQUphWWRzdzRja1NnVFp5M3diR1NLR3hKaG51eTVUN21NUHhGeWg5cEtycFc5Wi1DSlktaUxPZWVSb1RzZ2RhTmxQLXJXclNGOVg0NjBrSEt1WjVtMDNvYVdLM0RFWVQzS25JVzdMa0pvRzFzcWdhamFSNzJUX1NFZWZHUE4xWlJ1RWl3V0Jjd1NEMXNRMVNkOWZmZjI4TFRoUkd3cnRoQ0M2MTNxNjU?oc=5",
+      "published_at": "2026-12-10T20:13:15Z",
+      "score": 83
+    },
+    {
       "id": "c09f685a71f5abb6",
       "category": "宇宙探索",
       "title": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
@@ -33,16 +63,6 @@
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGZHN05NUGVQRUoxZ0Rrd3JIbkQ4QldWMnJsSHhNSFl4QUNPUi04VHY4VHEwTk1xalZnOVladzFFRm9LeTlSRUVTam9NZWVZRnBwM0U3eUVmY0xNemwtdi1FQ2F3cDJIVmF0SDdzNkFOczFNUjB5Z1FvUFEtZC1oY19JWQ?oc=5",
       "published_at": "2026-12-10T12:38:07Z",
-      "score": 83
-    },
-    {
-      "id": "ddcd2977830e76ea",
-      "category": "宇宙探索",
-      "title": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-      "text": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-      "source": "Eso.org",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRmtNOUR0eUdYalk0STJ1ckhPVF9DVnBTYTBYTEl0M3hZeTItdTc5U0UzLTc0OEZFYTM1Z3VSUzk0SGJPcFBHaGhMSlg4MmEwaGc?oc=5",
-      "published_at": "2026-12-10T08:00:46Z",
       "score": 83
     },
     {
@@ -113,16 +133,6 @@
       "source": "Fermilab",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
       "published_at": "2026-11-24T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "344e88052199e1aa",
-      "category": "宇宙探索",
-      "title": "Euclid lays the foundation for its best-ever 3D map of the Universe",
-      "text": "Euclid lays the foundation for its best-ever 3D map of the Universe",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdnUxTjVKXzhacFJQdzc5T05BQXA2dXdqU24zd2VCVnlLZ1NTVG5EWlNocE93OW9pWUp2YlVZQTNfaWZlMTVta0kyMnpmWXUweWdfM0ZVLTFRZnpUM0N5Qjg2T1JKcm52R2hacnM2bUhDZi1jYUJicTlYOUJQWUQwV1p3UTNqVS1UcXlaS2RucEFzTVVjWHZfa05qX2kyR1lQZHVYYU1rdDh2V2ctYTZkT2ZDNHhhSkhQU18zSUpSc0VybEI0dlFqRnNNTmlZbTBPcHc?oc=5",
-      "published_at": "2026-11-22T10:23:03Z",
       "score": 83
     },
     {
@@ -244,16 +254,6 @@
       "url": "https://www.esa.int/Enabling_Support/Operations/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success",
       "published_at": "2026-09-03T00:00:00Z",
       "score": 82
-    },
-    {
-      "id": "00697891cba65b5a",
-      "category": "粒子物理",
-      "title": "Constraints on nonstandard neutrino interactions from the Borexino extended data set",
-      "text": "Constraints on nonstandard neutrino interactions from the Borexino extended data set",
-      "source": "INFN - Istituto Nazionale di Fisica Nucleare",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0xNc1NubXB3ejR0LW1YN01sa2pxQU0wWENTX2dxeUFIX0NIdXdxZG9BV0RzQ0JwbGllYUJLa3hSRUxDeDVjSmRJeFlicXNsVFBVNlpXb21KSUdCa19YUUJVNEJQd3JrTFc4eFRzbEMwY1I1OC01ajNpcnNsak8tN1Q0QnlfOVBKajZr?oc=5",
-      "published_at": "2026-08-24T07:00:00Z",
-      "score": 83
     }
   ]
 }
