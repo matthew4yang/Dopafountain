@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T03:10:07.695644Z",
-  "count": 25,
-  "auto_count": 61,
+  "updated_at": "2026-12-12T18:50:24.352087Z",
+  "count": 24,
+  "auto_count": 62,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -11,9 +11,19 @@
       "title": "Rubin’s Asteroid Discoveries (as of 8 December 2026)",
       "text": "Rubin’s Asteroid Discoveries (as of 8 December 2026)",
       "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZmp1SVBvVXNvZ3JhZGpmMnlRR3lwcm9kVDhmQ0dqOHhpelhhSy1xUHV5SHQ5TWxhSGNtRXdoVU5YM1NBOTh5bWZDWTk1bTBjSkpQaHhZd0otSlU?oc=5",
-      "published_at": "2026-12-11T22:44:12Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56N1NQUEdUNGRjX0EzZjVtUXZqT29VeGRfci1Nc3ZqNFp6Y19ETEFoT2JxOVJ3LUpscVFjcHRqLWRVXy0yWVdZV2xXMzVhdmRRejl5ZHcwa0swY00?oc=5",
+      "published_at": "2026-12-12T05:02:58Z",
       "score": 89
+    },
+    {
+      "id": "48a833ea9a9c322b",
+      "category": "粒子物理",
+      "title": "Measurement of angular correlations sensitive to gluon polarization inside jets in proton-proton collisions at",
+      "text": "Measurement of angular correlations sensitive to gluon polarization inside jets in proton-proton collisions at",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81N244YjdPSmItUjdPTVBtck15djJfZDVobFd0bzBQN2tqV3hLWXJ5Sk14VlpKM0pSdGdyYndEanUxR0E0endwcEhwUmNxZDM3SUVtVjZLSUtTMkpzeVEzUkFvVHYtQQ?oc=5",
+      "published_at": "2026-12-11T23:49:01Z",
+      "score": 96
     },
     {
       "id": "339851043b6f51ae",
@@ -86,46 +96,6 @@
       "score": 89
     },
     {
-      "id": "31fadf16fd91a970",
-      "category": "宇宙探索",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "text": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
-      "published_at": "2026-12-02T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "24bc24609bac7ee9",
-      "category": "宇宙探索",
-      "title": "Gaia’s new map of our galaxy and its neighbours",
-      "text": "Gaia’s new map of our galaxy and its neighbours",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RkcXcwOWxSSFJKa2xUdWpud1I2ZTZRVGd2Y0FGSTE0dDdqZmg4VkhwNllxeXloVDJ3T1l6Q0tmcmNiNU1keUwwbXlsRUZHdlYwVFlZN2VTSlZDY3FYemtPTFZPRkJVdWJ1SDB6TTIweUNsNThBdk1CLVMwLTg4cGVmQjgtTW1WU3p2N3ZvRVI5alB6R1E5YmNmYzE0ZDFTeG9OVkZCX2RvWWk1?oc=5",
-      "published_at": "2026-12-02T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "64f6f1449a6fe2fd",
-      "category": "粒子物理",
-      "title": "Search for Nonresonant Triple Higgs Boson Production in the Final State with Six Bottom Quarks in Proton-Proton Collisions at $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$",
-      "text": "Search for Nonresonant Triple Higgs Boson Production in the Final State with Six Bottom Quarks in Proton-Proton Collisions at $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83Y2ZkUW1nTC1pa1FkTmFDWUNpX0htMXlvckp5MmpOQUxOb19kaURObFY2aTk1SVNhUWtDaG1UOHBHNWdWZTlUbUZjWS1xYk81YXZvS2J0ZmtucXlHd0RUanpQVC1WQQ?oc=5",
-      "published_at": "2026-12-01T03:22:34Z",
-      "score": 99
-    },
-    {
-      "id": "4c03b2a5ba5ea35c",
-      "category": "粒子物理",
-      "title": "First Measurement of the Decay, Study of Dynamics and Test of Lepton Universality with Decays | Phys. Rev. Lett.",
-      "text": "First Measurement of the Decay, Study of Dynamics and Test of Lepton Universality with Decays | Phys. Rev. Lett.",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT0pBd3lPdGVUWDNvcTFxYzRjWExKeDFIaHR4UXJLd1N4OERkWVhUVTVnWlVaMGFuYTB6X3NTV0JmSlpEcXNMbmpBSlBLYmV6d2REcW5UZ0MwTmljMC01eWt6N0ZZUQ?oc=5",
-      "published_at": "2026-11-25T08:00:00Z",
-      "score": 97
-    },
-    {
       "id": "b248a415fa1ceaf4",
       "category": "粒子物理",
       "title": "Fermilab-led team builds ultrafast ‘stopwatch’ for particle detectors",
@@ -164,6 +134,26 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dVZ5LTIwSVZyYjBrSW5WRFd2aEpSbHpwSnFIUjVKZzk2d3NsOW9vX0xTc2EzbWFHSTE1VGd0VEllNnd1Z1p4azZTdW5rUjFPNFlqbW40aDdSUQ?oc=5",
       "published_at": "2026-11-13T08:00:00Z",
       "score": 83
+    },
+    {
+      "id": "1dc1bfad369dc01c",
+      "category": "粒子物理",
+      "title": "Complementarity between neutrino neutral-current and charged-current events in the search for new physics",
+      "text": "Complementarity between neutrino neutral-current and charged-current events in the search for new physics",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPMU1YVUtpcDhzQXJGUVNpdk5DSGstdV9UQktpV01XYlZKNDJtVHpMMXp1Nm92Qm55NGowUlFzTHg1bWpaeDZFTS1UdE1sbklmTDlBTmNpRFUzcnl3SU5mNTNlV2hwZw?oc=5",
+      "published_at": "2026-11-09T21:06:44Z",
+      "score": 83
+    },
+    {
+      "id": "749e0c11e05e761b",
+      "category": "粒子物理",
+      "title": "LHCb finds evidence of one-in-ten-billion particle decay – Home",
+      "text": "LHCb finds evidence of one-in-ten-billion particle decay – Home",
+      "source": "CERN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNTWmx0TnUwZzdobjloZG10WE5UWkJ4aW5wcXdyY3A0YUt1elU3Sm9YNE1jUkJGc0JaNlVJdWVoRUJ6RWtCZE1aNHBMZlFnbmFVUjYwM1RJNzJjSnJNTVBBQnNjLTl1LV9YcFR2YjhvNU1mRWYwWkd4azhrVHMtUg?oc=5",
+      "published_at": "2026-11-03T08:00:00Z",
+      "score": 90
     },
     {
       "id": "edbfd352ed93d459",
