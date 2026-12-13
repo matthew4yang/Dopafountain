@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T18:50:24.352087Z",
-  "count": 24,
+  "updated_at": "2026-12-13T07:56:30.252159Z",
+  "count": 26,
   "auto_count": 62,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
@@ -14,6 +14,16 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56N1NQUEdUNGRjX0EzZjVtUXZqT29VeGRfci1Nc3ZqNFp6Y19ETEFoT2JxOVJ3LUpscVFjcHRqLWRVXy0yWVdZV2xXMzVhdmRRejl5ZHcwa0swY00?oc=5",
       "published_at": "2026-12-12T05:02:58Z",
       "score": 89
+    },
+    {
+      "id": "ad1d97b8e4d1dfba",
+      "category": "宇宙探索",
+      "title": "Webb finds most distant known galaxy",
+      "text": "Webb finds most distant known galaxy",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91VGkzRWV0ZFJuU1F5RmtGTllILXdFazluWC0xT3N2NnppUk5EelVNYlFwUm8wcmJvcy1VeEdjY1JSTUtQcWU5MnZPSm5HYXRkRmQ0WS1zX0FfRFdRcldhZHEzbWtQUi1GZW1lNEJzUWloQjQ?oc=5",
+      "published_at": "2026-12-12T01:19:37Z",
+      "score": 83
     },
     {
       "id": "48a833ea9a9c322b",
@@ -33,16 +43,6 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtqTmFXelNMTzdYTUgwT3NJVjdkMHF6T3R6dUFOckZiTjV3eWIyUmF3TWpzLW5ueDBKRldWemh5d3IxSkc1UHRpV0dfb1dKcEVOTGJEMGc2RjhJenV5NjZJSnMtQTlJbkFMZi05Ql96UDlZMDVBVU15dWtYUUZDVWFsNUc?oc=5",
       "published_at": "2026-12-11T16:10:21Z",
-      "score": 83
-    },
-    {
-      "id": "c9caedcc97976408",
-      "category": "宇宙探索",
-      "title": "ALMA finds gas around the youngest known “dead” galaxy",
-      "text": "ALMA finds gas around the youngest known “dead” galaxy",
-      "source": "ALMA Observatory",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkJOc05Mc08xYlU3eHVsLUpuYmRDYkZ4MEhBRk9mdDFPai0xVl9WTTA3U0NIRU9KTTRDSEo1NUY2Rmk1UlBqSlpCaE8yMlRDbU1BanVxYTlCNGxzczFtSnZpcG82WVBLRmpTaW9pZUNrTXFGU3FsTm9yVXdBLUlQT2Vfd3FBUTM1aDhNTm5BNHlmODFvdjJqQ1hCdktaX1k?oc=5",
-      "published_at": "2026-12-11T12:53:56Z",
       "score": 83
     },
     {
@@ -76,6 +76,16 @@
       "score": 83
     },
     {
+      "id": "ddcd2977830e76ea",
+      "category": "宇宙探索",
+      "title": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+      "text": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+      "source": "Eso.org",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRmtNOUR0eUdYalk0STJ1ckhPVF9DVnBTYTBYTEl0M3hZeTItdTc5U0UzLTc0OEZFYTM1Z3VSUzk0SGJPcFBHaGhMSlg4MmEwaGc?oc=5",
+      "published_at": "2026-12-10T08:00:46Z",
+      "score": 83
+    },
+    {
       "id": "148a93dcd0e187a1",
       "category": "古生物学",
       "title": "Smithsonian Scientists Discover Earliest Fossil Evidence of Airborne Hearing Among Land Animals in Skull of 270 Million-Year-Old Reptile Ancestor",
@@ -91,8 +101,8 @@
       "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
       "text": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
       "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5",
-      "published_at": "2026-12-09T17:36:02Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRsTjNjdmV1bnNvWG1McGtRT3lxd2d4YmoyNlBfeXVCRUo1UkU5TDR1U2gwcHBPS1VoQS00V1V0anVfUENaTWExR3VQTDFjVWltNWhfbEFueWF6NXg2a29FS1VMako2R2k3RlV4a1BMNXQta0JYSHhPMF90ZjV2QlN4Z1VmdGZUbld5dzZqalNlRk1OWk13TTVHQWhFMjhlb2hyYmFlcm9uTDlHenFjRUlodw?oc=5",
+      "published_at": "2026-12-09T17:33:54Z",
       "score": 89
     },
     {
@@ -244,6 +254,16 @@
       "url": "https://www.esa.int/Enabling_Support/Operations/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success",
       "published_at": "2026-09-03T00:00:00Z",
       "score": 82
+    },
+    {
+      "id": "b050ee82b7767fdd",
+      "category": "粒子物理",
+      "title": "Muon g-2 experiment places new constraints on a forbidden property of muons",
+      "text": "Muon g-2 experiment places new constraints on a forbidden property of muons",
+      "source": "Fermilab",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzB6bDhuWDdJLXh5ZWFmSWkyQkN1Qkc2cVU5S21mQmtrUVNyXzJuWWdLWEg0NFljQU9QZTlUMU5HT0kxMXh1cXI1bXJPMWVva0NlenhIdHJVcHoySi10RzBkT1ZURlh1cURsLWJqQ0RILVN3U1hWTC1OWW9fNWtBNUlwV0xNS1FET2xwcno2NkctU0NfYUh0c3A3c3hHOW5TRlRiZ3BIUDdxZw?oc=5",
+      "published_at": "2026-08-12T07:00:00Z",
+      "score": 83
     }
   ]
 }
