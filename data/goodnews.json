@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-14T13:36:33.733264Z",
-  "count": 28,
-  "auto_count": 60,
+  "updated_at": "2026-12-15T10:59:29.272446Z",
+  "count": 27,
+  "auto_count": 58,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "289b243d72c7a731",
+      "category": "宇宙探索",
+      "title": "Webb delivers deepest infrared image of Universe yet in special briefing",
+      "text": "Webb delivers deepest infrared image of Universe yet in special briefing",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaENWRnJQdnNxTy1Od1cyYi1uZUNsZnJMQU00WDdVZ1ZhVVpmQU8xVFdsbFVJWnBHYmtIMGZJY2ZncXNtVGh6VzNSeHI2RkNJYl9oRU9GdDNVaXFEMkc4ZHZOS2thT1FBYi1uTndVX3h2SFdZV3hYQS1pVGQwRkMtdHlGaGZwbWtLUFFFNXd5ZEE0Rjh6REZPOFZ6Z3NudDZFZUtWbF9VSVhXLXU4MDctTllGcnZ6R05GNU1VczNNS1c2VlhRcDhhX2FyNGdJWS1PV3V6dWl3?oc=5",
+      "published_at": "2026-12-14T01:50:43Z",
+      "score": 83
+    },
     {
       "id": "ad1d97b8e4d1dfba",
       "category": "宇宙探索",
@@ -26,6 +36,16 @@
       "score": 96
     },
     {
+      "id": "197f7d0f7d8900a8",
+      "category": "宇宙探索",
+      "title": "Rubin’s Asteroid Discoveries (as of 8 December 2026)",
+      "text": "Rubin’s Asteroid Discoveries (as of 8 December 2026)",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZmp1SVBvVXNvZ3JhZGpmMnlRR3lwcm9kVDhmQ0dqOHhpelhhSy1xUHV5SHQ5TWxhSGNtRXdoVU5YM1NBOTh5bWZDWTk1bTBjSkpQaHhZd0otSlU?oc=5",
+      "published_at": "2026-12-11T22:44:12Z",
+      "score": 89
+    },
+    {
       "id": "339851043b6f51ae",
       "category": "宇宙探索",
       "title": "Close Black Hole Pair Confirmed by Chandra",
@@ -33,16 +53,6 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtqTmFXelNMTzdYTUgwT3NJVjdkMHF6T3R6dUFOckZiTjV3eWIyUmF3TWpzLW5ueDBKRldWemh5d3IxSkc1UHRpV0dfb1dKcEVOTGJEMGc2RjhJenV5NjZJSnMtQTlJbkFMZi05Ql96UDlZMDVBVU15dWtYUUZDVWFsNUc?oc=5",
       "published_at": "2026-12-11T16:10:21Z",
-      "score": 83
-    },
-    {
-      "id": "6ff1e75be4bc8298",
-      "category": "宇宙探索",
-      "title": "Graphic – All Components in ATP Discovered in Asteroid Bennu Samples",
-      "text": "Graphic – All Components in ATP Discovered in Asteroid Bennu Samples",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmlBaWg0ZW8zdTRHN1RLS0dHMjFlVmZXc1NPdTMzZmpSZmRVYkJ3VmFZNnBlZ0NKcVZVOVpZbk5PU2QtT0ZCZmw1ODdZSHFVQ1V3VU5jVmVJT1cwbFplVTJtOS01NUJFS2tPdlhYb0ptU0lrczYzcHFGYjZBV0VQck9ST2c2TjlHTkVXUE4zbjhKMDNHYS1sbER4ZXY?oc=5",
-      "published_at": "2026-12-11T14:57:41Z",
       "score": 83
     },
     {
@@ -63,16 +73,6 @@
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjJrZVFSQUphWWRzdzRja1NnVFp5M3diR1NLR3hKaG51eTVUN21NUHhGeWg5cEtycFc5Wi1DSlktaUxPZWVSb1RzZ2RhTmxQLXJXclNGOVg0NjBrSEt1WjVtMDNvYVdLM0RFWVQzS25JVzdMa0pvRzFzcWdhamFSNzJUX1NFZWZHUE4xWlJ1RWl3V0Jjd1NEMXNRMVNkOWZmZjI4TFRoUkd3cnRoQ0M2MTNxNjU?oc=5",
       "published_at": "2026-12-10T20:13:15Z",
-      "score": 83
-    },
-    {
-      "id": "c09f685a71f5abb6",
-      "category": "宇宙探索",
-      "title": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
-      "text": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGZHN05NUGVQRUoxZ0Rrd3JIbkQ4QldWMnJsSHhNSFl4QUNPUi04VHY4VHEwTk1xalZnOVladzFFRm9LeTlSRUVTam9NZWVZRnBwM0U3eUVmY0xNemwtdi1FQ2F3cDJIVmF0SDdzNkFOczFNUjB5Z1FvUFEtZC1oY19JWQ?oc=5",
-      "published_at": "2026-12-10T12:38:07Z",
       "score": 83
     },
     {
@@ -112,16 +112,6 @@
       "text": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
-      "published_at": "2026-12-02T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "24bc24609bac7ee9",
-      "category": "宇宙探索",
-      "title": "Gaia’s new map of our galaxy and its neighbours",
-      "text": "Gaia’s new map of our galaxy and its neighbours",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RkcXcwOWxSSFJKa2xUdWpud1I2ZTZRVGd2Y0FGSTE0dDdqZmg4VkhwNllxeXloVDJ3T1l6Q0tmcmNiNU1keUwwbXlsRUZHdlYwVFlZN2VTSlZDY3FYemtPTFZPRkJVdWJ1SDB6TTIweUNsNThBdk1CLVMwLTg4cGVmQjgtTW1WU3p2N3ZvRVI5alB6R1E5YmNmYzE0ZDFTeG9OVkZCX2RvWWk1?oc=5",
       "published_at": "2026-12-02T08:00:00Z",
       "score": 83
     },
