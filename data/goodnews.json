@@ -1,10 +1,30 @@
 {
-  "updated_at": "2026-12-16T15:53:43.922332Z",
-  "count": 56,
-  "auto_count": 57,
+  "updated_at": "2026-12-16T22:58:40.706904Z",
+  "count": 57,
+  "auto_count": 58,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "0a737b6a09c749df",
+      "category": "古生物学",
+      "title": "X. 澳大利亚新南威尔士州更新世沉积物中存在大型灭绝蜥蜴（notiosaurus denatus，Owen）的证据",
+      "text": "X. 澳大利亚新南威尔士州更新世沉积物中存在大型灭绝蜥蜴（notiosaurus denatus，Owen）的证据",
+      "source": "royalsocietypublishing.org",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUJsTmNTNkxRLWNLMVY2S2dnaGdpT3BrbEhfLWdLWjlLYWp5T2lTcmYxRi1NSHg3UThEMjFrejQ2b3FPNzFfUm1KRC1fbmxQUlZqc2NGaFhOaVo2aU9RczZiSllpQ2p5cUlPRlR1cjR4RHh4Q204ZGxocm5BQVhnTEh0eGl2ZjUzMWpDZnI0NFpPc29rUDVvYm8zU2RuMmpCZDR1ZVhkNzQ?oc=5",
+      "published_at": "2026-12-16T16:32:22Z",
+      "score": 89
+    },
+    {
+      "id": "811a2f4a71ecf977",
+      "category": "宇宙探索",
+      "title": "天文学家发现有史以来观察到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观察到的化学成分最原始的星系",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
+      "published_at": "2026-12-16T16:05:07Z",
+      "score": 90
+    },
     {
       "id": "289b243d72c7a731",
       "category": "宇宙探索",
@@ -86,16 +106,6 @@
       "score": 89
     },
     {
-      "id": "bddd7378fa942af5",
-      "category": "宇宙探索",
-      "title": "美国宇航局科学家发现月球上的岩石图案揭示了隐藏的历史",
-      "text": "美国宇航局科学家发现月球上的岩石图案揭示了隐藏的历史",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejRyUlFSQldoTDNZdTVzam5WY3VKYkZuRk5nOU1RTnM3ZW9mWE9HWlNiWnBWamI5Mi0xY05QSFRaWDBrZno5a2tQVTJ0QzM0dzAtMUNBMUVJZWc4ZVprc2JIMjRqT1dOMTBYWkdpaDV1S0pXSzU1U1ZnV0lhRV8yUWVMMVRiei1wYU5JNGJkako5WmlacFhldUp3MUo?oc=5",
-      "published_at": "2026-12-10T21:11:31Z",
-      "score": 90
-    },
-    {
       "id": "012aefa612725806",
       "category": "宇宙探索",
       "title": "韦伯揭示了附近星系中数百万颗恒星",
@@ -171,8 +181,8 @@
       "title": "帕洛马天文台黑尔望远镜发现美国宇航局的欧罗巴快艇",
       "text": "帕洛马天文台黑尔望远镜发现美国宇航局的欧罗巴快艇",
       "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLUxGYVZJNjdCQ0xVRVhaNVVXUVlKckc5RkFES1k5RWZldElUVFdXUHF2SzlQYUNRSlhucWp3UGMzR1JNR1VjN1JFLU10OXpqMlVsNzA2bzF3cDM2OC1qczlyN19rTWkyNjVLMFlwWnNyOHM3SjFLSXRYaGRDQTFNYi1fb0xhbmhVU0Q4Q3dWUUEwanVKZ0ZHbzYwdVMxaXU5a3h6UlVzSmVPcHFwZkVTd0ZRMDQ4bTg?oc=5",
-      "published_at": "2026-12-09T17:30:08Z",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVNHdUI4eUFWLUEtbDRGalF2LVVMMlR6bGNLNGhVQmp2ZDdwaHNmTVpOenFmSm81aGEteXdkZEcxbzRqaXRGbXpFRXBoTUdiVDY4MTZFMjZDWk5yV0JxcmJfeUlJc0pWTFBRWTNybkkxRlUzdGYwR0FIRE9IY05lRFRGSHpNNDRNeG42MDF0aUMtTEJBZUtTREFrNTVhQ0tVbENIMmFUbWhNRmR1?oc=5",
+      "published_at": "2026-12-08T08:00:00Z",
       "score": 83
     },
     {
@@ -216,22 +226,22 @@
       "score": 83
     },
     {
-      "id": "a27cd298d312ea7d",
-      "category": "宇宙探索",
-      "title": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
-      "text": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkxNZ1k2dnljdjRJSmtIbjVBM09uQTh1akJGbER0X3dpRkQtMDZSb0JWQWIxZTdDeDVxdlhjNHllazdvWkwzU3V4c2xtNjg2S05TWTlUVG1md2lxcXo2U096RnB0bFNubTVvZEc5WXNQdVgtcTV4SWU2S21WOTNVeFUydzAyRlpzVDg3dHF1NVBjLXBkV2N0QWlHeUV1endqbTJUdnhiOG5xSVdLMktQSDJ6WnBmRFpCdkdJ?oc=5",
-      "published_at": "2026-12-04T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "3e19ec066a4b605b",
       "category": "宇宙探索",
       "title": "美国宇航局的罗马揭示了撒在遥远星系团中的宇宙五彩纸屑",
       "text": "美国宇航局的罗马揭示了撒在遥远星系团中的宇宙五彩纸屑",
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWJnMTIyd1RNTnA3bC1YWmQyNVo0MC14ZHFsOVJNdDZHSXlhTTN6WEY4c2lMZTZmd05FRlpZVE9QbXNmdGNIaU1DZkhld09xME9JTU5QN181UUlCbmlOSjdIdWswalhtU0pEVUN4cm9WQXZvU1djcm41Y1ZnVkFxUTA0YUJmM0ZIOHJuVUM1QzFiUC1DX1lRVlZDamQ4WmtBZzJXYWl2bzkxTUFKdzdPWGRUZzNXVU9BNHlGR2FIaUlrQkRsRmVn?oc=5",
+      "published_at": "2026-12-04T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "a27cd298d312ea7d",
+      "category": "宇宙探索",
+      "title": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
+      "text": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkxNZ1k2dnljdjRJSmtIbjVBM09uQTh1akJGbER0X3dpRkQtMDZSb0JWQWIxZTdDeDVxdlhjNHllazdvWkwzU3V4c2xtNjg2S05TWTlUVG1md2lxcXo2U096RnB0bFNubTVvZEc5WXNQdVgtcTV4SWU2S21WOTNVeFUydzAyRlpzVDg3dHF1NVBjLXBkV2N0QWlHeUV1endqbTJUdnhiOG5xSVdLMktQSDJ6WnBmRFpCdkdJ?oc=5",
       "published_at": "2026-12-04T08:00:00Z",
       "score": 83
     },
