@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T10:59:29.272446Z",
+  "updated_at": "2026-12-16T05:00:20.245730Z",
   "count": 27,
-  "auto_count": 58,
+  "auto_count": 59,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -126,16 +126,6 @@
       "score": 83
     },
     {
-      "id": "958e8b069bd7adbe",
-      "category": "粒子物理",
-      "title": "Improved direct limit on the muon electric dipole moment",
-      "text": "Improved direct limit on the muon electric dipole moment",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUVA0dDV2c3BxQTJQTW9vTlNqcFZTU3ZWbEhuNGtTVU9yTzYtcEFKbno5SldvOFNUZk9na1NIcWZ5SDktVkNfUVluS1JGMmpOVDZZTFI4Q3ZJM0RxZHBsUG8yeFlxdw?oc=5",
-      "published_at": "2026-11-18T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "f43c654d9a7335f8",
       "category": "粒子物理",
       "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
@@ -146,10 +136,20 @@
       "score": 83
     },
     {
-      "id": "432e6b978bbf7aeb",
+      "id": "958e8b069bd7adbe",
       "category": "粒子物理",
-      "title": "Super Intelligence Method Learns on Its Own to Single Out Jet Signals in Heavy-Ion Collision Data | BNL Newsroom",
-      "text": "Super Intelligence Method Learns on Its Own to Single Out Jet Signals in Heavy-Ion Collision Data | BNL Newsroom",
+      "title": "Improved direct limit on the muon electric dipole moment",
+      "text": "Improved direct limit on the muon electric dipole moment",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUVA0dDV2c3BxQTJQTW9vTlNqcFZTU3ZWbEhuNGtTVU9yTzYtcEFKbno5SldvOFNUZk9na1NIcWZ5SDktVkNfUVluS1JGMmpOVDZZTFI4Q3ZJM0RxZHBsUG8yeFlxdw?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "f7ec92e47ffaeb58",
+      "category": "粒子物理",
+      "title": "Super Intelligence Method Learns on Its Own to Single Out Jet Signals in Heavy-Ion Collision Data",
+      "text": "Super Intelligence Method Learns on Its Own to Single Out Jet Signals in Heavy-Ion Collision Data",
       "source": "Brookhaven National Laboratory",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dVZ5LTIwSVZyYjBrSW5WRFd2aEpSbHpwSnFIUjVKZzk2d3NsOW9vX0xTc2EzbWFHSTE1VGd0VEllNnd1Z1p4azZTdW5rUjFPNFlqbW40aDdSUQ?oc=5",
       "published_at": "2026-11-13T08:00:00Z",
