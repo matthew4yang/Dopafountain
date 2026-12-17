@@ -1,20 +1,10 @@
 {
-  "updated_at": "2026-12-17T03:09:46.698750Z",
-  "count": 27,
-  "auto_count": 60,
+  "updated_at": "2026-12-17T10:25:39.327612Z",
+  "count": 25,
+  "auto_count": 54,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
-    {
-      "id": "811a2f4a71ecf977",
-      "category": "宇宙探索",
-      "title": "Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
-      "text": "Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UMU9kZUpUUGN1dWpDakM3endYY2FmQ3dVZXBUMjNIMmtPTFdMam5PLXVfZVNnbU1FX2FSQW9TeGxTbTB3bC1SSnJFNWwxM2ktd0poczJNLWkzVkhDV3BmamVNaXFzVzV2ZjQ3YXhR?oc=5",
-      "published_at": "2026-12-16T23:25:09Z",
-      "score": 90
-    },
     {
       "id": "1ce8bcf343fb7776",
       "category": "宇宙探索",
@@ -26,6 +16,16 @@
       "score": 83
     },
     {
+      "id": "012aefa612725806",
+      "category": "宇宙探索",
+      "title": "Webb reveals millions of stars in nearby galaxy",
+      "text": "Webb reveals millions of stars in nearby galaxy",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzd0OHYyeXpJaFEzcGhKRVVRdlZrY2RqMUQ4b1VleDJ0Mzl6QS00U3ZqUVpYbnJ0UFp5WUc3d2ktWV83WnpXdHJXM1BQLWRJaU93a2VLdVZ0aEp3OHdFb1VCbFdpLXdFYVBUQnFucFVGV25rcEVETjBVaG5ycXptMUFqeHNnMnVHdExpQ3QyRjJZQ2duRHpra1ZQdFN0WFEyQmxoZWtzV3Ytek1BZlRxc2lodGs?oc=5",
+      "published_at": "2026-12-16T20:26:16Z",
+      "score": 83
+    },
+    {
       "id": "0a737b6a09c749df",
       "category": "古生物学",
       "title": "X. Evidence of a large extinct lizard (notiosaurus dentatus, Owen) from pleistocene deposit, new south wales, Australia",
@@ -34,6 +34,16 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUJsTmNTNkxRLWNLMVY2S2dnaGdpT3BrbEhfLWdLWjlLYWp5T2lTcmYxRi1NSHg3UThEMjFrejQ2b3FPNzFfUm1KRC1fbmxQUlZqc2NGaFhOaVo2aU9RczZiSllpQ2p5cUlPRlR1cjR4RHh4Q204ZGxocm5BQVhnTEh0eGl2ZjUzMWpDZnI0NFpPc29rUDVvYm8zU2RuMmpCZDR1ZVhkNzQ?oc=5",
       "published_at": "2026-12-16T16:32:22Z",
       "score": 89
+    },
+    {
+      "id": "811a2f4a71ecf977",
+      "category": "宇宙探索",
+      "title": "Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
+      "text": "Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
+      "published_at": "2026-12-16T16:05:07Z",
+      "score": 90
     },
     {
       "id": "289b243d72c7a731",
@@ -83,16 +93,6 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLUxGYVZJNjdCQ0xVRVhaNVVXUVlKckc5RkFES1k5RWZldElUVFdXUHF2SzlQYUNRSlhucWp3UGMzR1JNR1VjN1JFLU10OXpqMlVsNzA2bzF3cDM2OC1qczlyN19rTWkyNjVLMFlwWnNyOHM3SjFLSXRYaGRDQTFNYi1fb0xhbmhVU0Q4Q3dWUUEwanVKZ0ZHbzYwdVMxaXU5a3h6UlVzSmVPcHFwZkVTd0ZRMDQ4bTg?oc=5",
       "published_at": "2026-12-11T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "012aefa612725806",
-      "category": "宇宙探索",
-      "title": "Webb reveals millions of stars in nearby galaxy",
-      "text": "Webb reveals millions of stars in nearby galaxy",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjJrZVFSQUphWWRzdzRja1NnVFp5M3diR1NLR3hKaG51eTVUN21NUHhGeWg5cEtycFc5Wi1DSlktaUxPZWVSb1RzZ2RhTmxQLXJXclNGOVg0NjBrSEt1WjVtMDNvYVdLM0RFWVQzS25JVzdMa0pvRzFzcWdhamFSNzJUX1NFZWZHUE4xWlJ1RWl3V0Jjd1NEMXNRMVNkOWZmZjI4TFRoUkd3cnRoQ0M2MTNxNjU?oc=5",
-      "published_at": "2026-12-10T20:13:15Z",
       "score": 83
     },
     {
@@ -156,16 +156,6 @@
       "score": 83
     },
     {
-      "id": "f7ec92e47ffaeb58",
-      "category": "粒子物理",
-      "title": "Super Intelligence Method Learns on Its Own to Single Out Jet Signals in Heavy-Ion Collision Data",
-      "text": "Super Intelligence Method Learns on Its Own to Single Out Jet Signals in Heavy-Ion Collision Data",
-      "source": "Brookhaven National Laboratory",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dVZ5LTIwSVZyYjBrSW5WRFd2aEpSbHpwSnFIUjVKZzk2d3NsOW9vX0xTc2EzbWFHSTE1VGd0VEllNnd1Z1p4azZTdW5rUjFPNFlqbW40aDdSUQ?oc=5",
-      "published_at": "2026-11-13T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "1dc1bfad369dc01c",
       "category": "粒子物理",
       "title": "Complementarity between neutrino neutral-current and charged-current events in the search for new physics",
@@ -176,12 +166,12 @@
       "score": 83
     },
     {
-      "id": "749e0c11e05e761b",
+      "id": "5db2d32cf6ffadb1",
       "category": "粒子物理",
-      "title": "LHCb finds evidence of one-in-ten-billion particle decay – Home",
-      "text": "LHCb finds evidence of one-in-ten-billion particle decay – Home",
-      "source": "CERN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNTWmx0TnUwZzdobjloZG10WE5UWkJ4aW5wcXdyY3A0YUt1elU3Sm9YNE1jUkJGc0JaNlVJdWVoRUJ6RWtCZE1aNHBMZlFnbmFVUjYwM1RJNzJjSnJNTVBBQnNjLTl1LV9YcFR2YjhvNU1mRWYwWkd4azhrVHMtUg?oc=5",
+      "title": "LHCb finds evidence of one-in-ten-billion particle decay",
+      "text": "LHCb finds evidence of one-in-ten-billion particle decay",
+      "source": "INFN - Istituto Nazionale di Fisica Nucleare",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnk0M2NEdldYNUUwR21tbFNSQnBwcklaekNzZGd5U20wWDNneW01ZW55RFVUODduWUlGUVpiMndZc2lhYmY5V0RlX3VyaW1ISzVVVHlmS0tNLTJrTUxEWTlCU24wejc0cU05YjdUbEhDalNLVnRJOFl2NGM3ejR1Qm9iSWVZWGc?oc=5",
       "published_at": "2026-11-03T08:00:00Z",
       "score": 90
     },
@@ -214,16 +204,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
       "published_at": "2026-10-23T18:29:53Z",
       "score": 90
-    },
-    {
-      "id": "65e8a1146a356eb2",
-      "category": "粒子物理",
-      "title": "Beam tests boost progress on detector technologies for the Future Circular Collider – Home",
-      "text": "Beam tests boost progress on detector technologies for the Future Circular Collider – Home",
-      "source": "CERN",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3UwZmZLai0xb2I1S0dhZkU0SWhIcVNzV2l0QVRrclM1N0w5NmdPRnJKQ2FLUGVPYWYyYXlvN0hIdV92UzA0OTFIdHltLUo5Q1A1cDEyZ2ZHQklNTnc2azRTaVU0anpzTmM3RmVIS0hmcUNXYTJhNUZNa1ZGQjdlSWtJcDVzQUJTSXlRc2l1bmlaQXBVd19rekZpTkZfNEV2Yl9sRQ?oc=5",
-      "published_at": "2026-10-07T07:00:00Z",
-      "score": 83
     },
     {
       "id": "4a986067bda1f3f9",
