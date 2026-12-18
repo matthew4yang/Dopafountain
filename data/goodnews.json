@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:48:34.655128Z",
-  "count": 53,
-  "auto_count": 54,
+  "updated_at": "2026-12-18T12:23:49.994504Z",
+  "count": 55,
+  "auto_count": 56,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -171,7 +171,7 @@
       "title": "美国宇航局的欧罗巴快艇在前往木星冰冷卫星的途中拍摄地球图像",
       "text": "美国宇航局的欧罗巴快艇在前往木星冰冷卫星的途中拍摄地球图像",
       "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRsTjNjdmV1bnNvWG1McGtRT3lxd2d4YmoyNlBfeXVCRUo1UkU5TDR1U2gwcHBPS1VoQS00V1V0anVfUENaTWExR3VQTDFjVWltNWhfbEFueWF6NXg2a29FS1VMako2R2k3RlV4a1BMNXQta0JYSHhPMF90ZjV2QlN4Z1VmdGZUbld5dzZqalNlRk1OWk13TTVHQWhFMjhlb2hyYmFlcm9uTDlHenFjRUlodw?oc=5",
       "published_at": "2026-12-09T08:00:00Z",
       "score": 89
     },
@@ -192,7 +192,7 @@
       "text": "罗马太空望远镜的第一批图像揭晓",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2hyTmVfYmlaYnpxLWQtejJici14REpZSC1BeG1nY0lIWnR0RWdwLTUzRGl5N0tybkVBb0ZLUmE1TlJLQVB5MlJpaUdNeHl0SFJydWVjckVFdEJ0eWNIV0xkMzV0azdTQ0FoVHRPQ0JwcXZYRm4xczJwRnctZG5xSDBLazZPWTA0WFRackczMFd1TVhfYjQ3MnkzVWdYNmRUMnl5SEM2bW5RMXc?oc=5",
-      "published_at": "2026-12-08T07:56:00Z",
+      "published_at": "2026-12-08T08:00:00Z",
       "score": 83
     },
     {
@@ -213,16 +213,6 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3FuZC1XakJ1XzB4SERMeUtqakZVS2FVblZfaGVQYnBUSWZHNVZvdkVsRS0zVFloY25BSnJ1bVZ3OWZNNVYzTTdrVWZoLVJsN0RXcDVsZEU0aFZhcG9fM19ndEJ1TnZIUDNlM0dlX2hNSW82RGZNVWV1MFl2NDhFb0NUOFF5Q2x2cThtSkx3WWF0WXdPX0t4ZXdXb1o4V0o3Vnc?oc=5",
       "published_at": "2026-12-07T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "a27cd298d312ea7d",
-      "category": "宇宙探索",
-      "title": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
-      "text": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkxNZ1k2dnljdjRJSmtIbjVBM09uQTh1akJGbER0X3dpRkQtMDZSb0JWQWIxZTdDeDVxdlhjNHllazdvWkwzU3V4c2xtNjg2S05TWTlUVG1md2lxcXo2U096RnB0bFNubTVvZEc5WXNQdVgtcTV4SWU2S21WOTNVeFUydzAyRlpzVDg3dHF1NVBjLXBkV2N0QWlHeUV1endqbTJUdnhiOG5xSVdLMktQSDJ6WnBmRFpCdkdJ?oc=5",
-      "published_at": "2026-12-04T08:00:00Z",
       "score": 83
     },
     {
@@ -313,6 +303,16 @@
       "source": "Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWWVUVzRFQmMzWEJrdVNMTklnaVJfU2NtU3J1LWxIUDU2Z3ZVZWlQNGFMb0tCU1RjcUVoZTZYZ0pFd3gyTlJBZ2hFbFI2am9laExRUUtaelJESld4T2Rr?oc=5",
       "published_at": "2026-11-18T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "d08ddc4d518df1ad",
+      "category": "粒子物理",
+      "title": "将粒子探测器带入教室 – 主页",
+      "text": "将粒子探测器带入教室 – 主页",
+      "source": "CERN",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HZnJjekVXbjRGcVJwSXRVNHJLdTlqOF9VV1lsNUtNTU1GcFlMLVZPYkxEa1ZCWEFZQUNIcjNhc21wYU9WdDgwTVNNRFE3UUFzYXhNdWI1ekpwSFRjc2dTRnpCVDVmalg2NElpM1oyWXBmM3c?oc=5",
+      "published_at": "2026-11-16T08:00:00Z",
       "score": 83
     },
     {
@@ -416,6 +416,16 @@
       "score": 89
     },
     {
+      "id": "ada703b5149ce406",
+      "category": "宇宙探索",
+      "title": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
+      "text": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEs0UzdnZHp1cHhudDNsa1BwX3p4eTc4REM4dzJ4ZnMwOWtTX3BubGdWSEdFMXVEeUFYU3AwNEJpRnFqdS1PMVcxbnBGR29yZWk5R2lhZ3h4cUhKemVvLWlfQ0RQakdZV28xUjdFa2tyclN1a2RwRjJKMDFuY19MUVpZa1UteWdjV1kwQkItdWFhU1VGdHRETkYwUjYyZw?oc=5",
+      "published_at": "2026-10-29T07:00:00Z",
+      "score": 83
+    },
+    {
       "id": "dfe5b9c855704f7d",
       "category": "古生物学",
       "title": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
@@ -424,6 +434,16 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
       "published_at": "2026-10-23T18:29:53Z",
       "score": 90
+    },
+    {
+      "id": "abff581823346a3c",
+      "category": "粒子物理",
+      "title": "质子中横向动量相关和共线帕子分布的首次同步分析",
+      "text": "质子中横向动量相关和共线帕子分布的首次同步分析",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14b2dlZ19IYnRtZ3YyLTg4RGVHU0dESmc4Vk9lb1JHZWxIOEZtZjFRcmdRNFltUi1rNHZEdVQ1cEtsS1h3MEhRMm4tX2R5Nm96WlZpRTVHVFdhMDRfU2FtSi1TU3NiQQ?oc=5",
+      "published_at": "2026-10-22T03:51:18Z",
+      "score": 83
     },
     {
       "id": "65e8a1146a356eb2",
