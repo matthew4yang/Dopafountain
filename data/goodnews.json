@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:10:24.299465Z",
+  "updated_at": "2026-12-19T23:21:41.757766Z",
   "count": 55,
   "auto_count": 57,
   "verified_seed_count": 2,
@@ -58,8 +58,8 @@
     {
       "id": "811a2f4a71ecf977",
       "category": "宇宙探索",
-      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
-      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "title": "天文学家发现有史以来观察到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观察到的化学成分最原始的星系",
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
       "published_at": "2026-12-16T16:05:07Z",
@@ -84,6 +84,16 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56N1NQUEdUNGRjX0EzZjVtUXZqT29VeGRfci1Nc3ZqNFp6Y19ETEFoT2JxOVJ3LUpscVFjcHRqLWRVXy0yWVdZV2xXMzVhdmRRejl5ZHcwa0swY00?oc=5",
       "published_at": "2026-12-12T05:02:58Z",
       "score": 89
+    },
+    {
+      "id": "48a833ea9a9c322b",
+      "category": "粒子物理",
+      "title": "测量质子-质子碰撞中对射流内部胶子极化敏感的角相关性",
+      "text": "测量质子-质子碰撞中对射流内部胶子极化敏感的角相关性",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81N244YjdPSmItUjdPTVBtck15djJfZDVobFd0bzBQN2tqV3hLWXJ5Sk14VlpKM0pSdGdyYndEanUxR0E0endwcEhwUmNxZDM3SUVtVjZLSUtTMkpzeVEzUkFvVHYtQQ?oc=5",
+      "published_at": "2026-12-11T23:49:01Z",
+      "score": 96
     },
     {
       "id": "339851043b6f51ae",
@@ -266,6 +276,16 @@
       "score": 89
     },
     {
+      "id": "467590ae743706d5",
+      "category": "宇宙探索",
+      "title": "银河系全天紫外线图",
+      "text": "银河系全天紫外线图",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tS1Jvdlc5bVhHLXU3a0NYcEd0YWE3bjNfYklRZ3RMWU9WazJXUkFmR3FUYzA3VDB5QmxqTXUwdi0wU3ZNYnJMLW1OZXA2QXNORkVlZTQ0YzRmd1M1anJwXzFCalNzd2hmZWR1cjZlSkIxXzZISTluNkVDaw?oc=5",
+      "published_at": "2026-11-24T08:00:00Z",
+      "score": 83
+    },
+    {
       "id": "b248a415fa1ceaf4",
       "category": "粒子物理",
       "title": "费米实验室领导的团队为粒子探测器打造超快“秒表”",
@@ -406,16 +426,6 @@
       "score": 83
     },
     {
-      "id": "ada703b5149ce406",
-      "category": "宇宙探索",
-      "title": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
-      "text": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEs0UzdnZHp1cHhudDNsa1BwX3p4eTc4REM4dzJ4ZnMwOWtTX3BubGdWSEdFMXVEeUFYU3AwNEJpRnFqdS1PMVcxbnBGR29yZWk5R2lhZ3h4cUhKemVvLWlfQ0RQakdZV28xUjdFa2tyclN1a2RwRjJKMDFuY19MUVpZa1UteWdjV1kwQkItdWFhU1VGdHRETkYwUjYyZw?oc=5",
-      "published_at": "2026-10-29T07:00:00Z",
-      "score": 83
-    },
-    {
       "id": "dfe5b9c855704f7d",
       "category": "古生物学",
       "title": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
@@ -534,16 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRFZsRG1hejlQUDlyck1BYTZ1eUVydTZiRkdlVTRLZk5uU1B3MWU1OTNPN19oSGZINnZJUWhpV1piY0h3VUhwT3lub21wRGozUDVNZlNERWUzYWd1?oc=5",
       "published_at": "2026-08-25T17:33:06Z",
       "score": 99
-    },
-    {
-      "id": "00697891cba65b5a",
-      "category": "粒子物理",
-      "title": "Borexino 扩展数据集对非标准中微子相互作用的约束",
-      "text": "Borexino 扩展数据集对非标准中微子相互作用的约束",
-      "source": "INFN - Istituto Nazionale di Fisica Nucleare",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0xNc1NubXB3ejR0LW1YN01sa2pxQU0wWENTX2dxeUFIX0NIdXdxZG9BV0RzQ0JwbGllYUJLa3hSRUxDeDVjSmRJeFlicXNsVFBVNlpXb21KSUdCa19YUUJVNEJQd3JrTFc4eFRzbEMwY1I1OC01ajNpcnNsak8tN1Q0QnlfOVBKajZr?oc=5",
-      "published_at": "2026-08-24T07:00:00Z",
-      "score": 83
     },
     {
       "id": "dd83e4094d538222",
