@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-19T16:51:30.773225Z",
-  "count": 46,
-  "auto_count": 47,
+  "updated_at": "2026-12-19T20:10:24.299465Z",
+  "count": 55,
+  "auto_count": 57,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "25c4b4fd051dccb8",
+      "category": "粒子物理",
+      "title": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
+      "text": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBQZ0xHRlhtc0d1ZlJIODZ2S0U1UkRSczNPbmxORGs4UkxuWWV0NzlBUTZ6Ry16YjFwZmN3d3VLZW1ObFlERGZBTnVYZ3c3bW5DOW53Tndjb3hpWmszRmFNMk1rNTFWSmlMV2o3M0NFalM3SEVITGNhdXNLOGptQlhCZ1hUZGhWdWhXVktzX0NGeW9HX2RuUkVqRQ?oc=5",
+      "published_at": "2026-12-19T10:07:57Z",
+      "score": 83
+    },
     {
       "id": "c09f685a71f5abb6",
       "category": "宇宙探索",
@@ -46,6 +56,16 @@
       "score": 89
     },
     {
+      "id": "811a2f4a71ecf977",
+      "category": "宇宙探索",
+      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
+      "published_at": "2026-12-16T16:05:07Z",
+      "score": 90
+    },
+    {
       "id": "289b243d72c7a731",
       "category": "宇宙探索",
       "title": "韦伯在特别简报中提供了迄今为止最深的宇宙红外图像",
@@ -54,6 +74,16 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaENWRnJQdnNxTy1Od1cyYi1uZUNsZnJMQU00WDdVZ1ZhVVpmQU8xVFdsbFVJWnBHYmtIMGZJY2ZncXNtVGh6VzNSeHI2RkNJYl9oRU9GdDNVaXFEMkc4ZHZOS2thT1FBYi1uTndVX3h2SFdZV3hYQS1pVGQwRkMtdHlGaGZwbWtLUFFFNXd5ZEE0Rjh6REZPOFZ6Z3NudDZFZUtWbF9VSVhXLXU4MDctTllGcnZ6R05GNU1VczNNS1c2VlhRcDhhX2FyNGdJWS1PV3V6dWl3?oc=5",
       "published_at": "2026-12-14T01:50:43Z",
       "score": 83
+    },
+    {
+      "id": "197f7d0f7d8900a8",
+      "category": "宇宙探索",
+      "title": "鲁宾的小行星发现（截至 2026 年 12 月 8 日）",
+      "text": "鲁宾的小行星发现（截至 2026 年 12 月 8 日）",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56N1NQUEdUNGRjX0EzZjVtUXZqT29VeGRfci1Nc3ZqNFp6Y19ETEFoT2JxOVJ3LUpscVFjcHRqLWRVXy0yWVdZV2xXMzVhdmRRejl5ZHcwa0swY00?oc=5",
+      "published_at": "2026-12-12T05:02:58Z",
+      "score": 89
     },
     {
       "id": "339851043b6f51ae",
@@ -104,6 +134,16 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGZtZGl5UXpLeWdHS3c4NUhEcnRLcEJjb3Z0dnkwNUlmUVl1NDFqTmFPLU13S2VlbWpwX2kxU1l6R19qbGYzZ1Nfa0NVVlBqLW5Ccy1pblZLTFMwRVlCVW53ZFJRdGkzbEp3cG4xeTlxLXNtSDY3cFlvUmdpbG9NTnp1MTM5Y2xxYXkxWkwybHpJNWNWeWs5bllURHA3ZnZfQmZVN0xyWGdwaW9hOV9xSlBwcWZxdmhxQUZhQzA2azA?oc=5",
       "published_at": "2026-12-10T18:15:15Z",
       "score": 83
+    },
+    {
+      "id": "c2e38a832e60ee0e",
+      "category": "粒子物理",
+      "title": "质子电磁形状因数的观测和测量 |物理。莱特牧师。",
+      "text": "质子电磁形状因数的观测和测量 |物理。莱特牧师。",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aQUFOVC1UY1lsTXZ5UWxMZ3VoLTVLVHl6blpQUXQ5emdUaHE4eWRpMThIWnJ5X2R0M2xWeDZjNmZTNjV0U0l4akNpa3hGTmg0TWhWM3BuaG1GQ1FmMU9oeTZobEdEZw?oc=5",
+      "published_at": "2026-12-10T12:51:26Z",
+      "score": 90
     },
     {
       "id": "ddcd2977830e76ea",
@@ -186,6 +226,26 @@
       "score": 83
     },
     {
+      "id": "503f47a424b1d3d3",
+      "category": "粒子物理",
+      "title": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
+      "text": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnMGU5SFdHdC1sR0tBWVJFeHkycVVNUWJoNEZhR3J3c3dndE5RQXZpdGsyZmxoX05OWm52UDhzeHNaOVpSSjdnNkktbW5EUDZOQndZanU5b0tkb2JDZkxSS0xxWThkQQ?oc=5",
+      "published_at": "2026-12-01T08:00:00Z",
+      "score": 89
+    },
+    {
+      "id": "4c03b2a5ba5ea35c",
+      "category": "粒子物理",
+      "title": "衰变的首次测量、动力学研究和轻子衰变普适性测试| 博士论文物理。莱特牧师。",
+      "text": "衰变的首次测量、动力学研究和轻子衰变普适性测试| 博士论文物理。莱特牧师。",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT0pBd3lPdGVUWDNvcTFxYzRjWExKeDFIaHR4UXJLd1N4OERkWVhUVTVnWlVaMGFuYTB6X3NTV0JmSlpEcXNMbmpBSlBLYmV6d2REcW5UZ0MwTmljMC01eWt6N0ZZUQ?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 97
+    },
+    {
       "id": "b761f607b46b58ea",
       "category": "宇宙探索",
       "title": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
@@ -213,6 +273,26 @@
       "source": "Fermilab",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
       "published_at": "2026-11-24T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "f43c654d9a7335f8",
+      "category": "粒子物理",
+      "title": "PandaX-4T Run 2 数据首次表明低能太阳中微子电子散射",
+      "text": "PandaX-4T Run 2 数据首次表明低能太阳中微子电子散射",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVkplWmlTTnJFZGNtSWFXaEEtYkotQUJoOVM5Mlduc2JVVVdVRVdBQmZOV0FlaUZSOFVaVFhjd0p3N3pMY1FnNkdNcmtxaGstTE1YME80aHllTVJxUGdKNGNjN0ViUQ?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "958e8b069bd7adbe",
+      "category": "粒子物理",
+      "title": "改进对μ子电偶极矩的直接限制",
+      "text": "改进对μ子电偶极矩的直接限制",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUVA0dDV2c3BxQTJQTW9vTlNqcFZTU3ZWbEhuNGtTVU9yTzYtcEFKbno5SldvOFNUZk9na1NIcWZ5SDktVkNfUVluS1JGMmpOVDZZTFI4Q3ZJM0RxZHBsUG8yeFlxdw?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
       "score": 83
     },
     {
@@ -266,6 +346,26 @@
       "score": 89
     },
     {
+      "id": "6f17505fc480d1fc",
+      "category": "宇宙探索",
+      "title": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
+      "text": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
+      "published_at": "2026-11-10T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "90e82e6ebd9328e3",
+      "category": "宇宙探索",
+      "title": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
+      "text": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
+      "published_at": "2026-11-05T08:00:00Z",
+      "score": 83
+    },
+    {
       "id": "749e0c11e05e761b",
       "category": "粒子物理",
       "title": "LHCb 发现了百亿分之一粒子衰变的证据 – 家",
@@ -274,6 +374,16 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNTWmx0TnUwZzdobjloZG10WE5UWkJ4aW5wcXdyY3A0YUt1elU3Sm9YNE1jUkJGc0JaNlVJdWVoRUJ6RWtCZE1aNHBMZlFnbmFVUjYwM1RJNzJjSnJNTVBBQnNjLTl1LV9YcFR2YjhvNU1mRWYwWkd4azhrVHMtUg?oc=5",
       "published_at": "2026-11-03T08:00:00Z",
       "score": 90
+    },
+    {
+      "id": "edbfd352ed93d459",
+      "category": "粒子物理",
+      "title": "使用 ALPSII 进行任意光粒子搜索：第一个科学结果",
+      "text": "使用 ALPSII 进行任意光粒子搜索：第一个科学结果",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tVTBLMzZzNG5hVTJvU1QxSzRTSDJfbmRodi1QUzFzR0tnZFZCaVZaSjBXdG9ib3lILUhOOVJ0TWFzVkJhTi1BaldmNXZ5M3hKVEVlQTFWcnlfNHU5bUtpVGZYc1gtQQ?oc=5",
+      "published_at": "2026-11-02T08:00:00Z",
+      "score": 97
     },
     {
       "id": "05ce6c30dde0f3ef",
@@ -316,26 +426,6 @@
       "score": 90
     },
     {
-      "id": "fdc9823de901a7e8",
-      "category": "宇宙探索",
-      "title": "研究发现银河系中心黑洞周围的气体富含金属",
-      "text": "研究发现银河系中心黑洞周围的气体富含金属",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3RScWx4MUdCdEdaNFc4eFZiUElCdHZMaXg3dnpCTUVjOFpvaVVKd21VdmU4WmNrSkRJaUxpSmJ6dzhERk5MWTdaZ3BtRmZ3Rk9PX3B6Mm5pb3d0bUNENlNfMlNOZkJqWmdRZnpvVEdKeXk4d0ZzVmU2ZkxSWl9GU0xXR1pXaW53d255R3NIa3ZsakI1QTlEOW9WaV9uUQ?oc=5",
-      "published_at": "2026-10-20T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "c172283fa26f4b8b",
-      "category": "宇宙探索",
-      "title": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
-      "text": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
-      "source": "ALMA Observatory",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXBmellaaUh0MWxaSHhzRTIxanFFVU13XzFtTmVvOVNKZFEwNU9TTWNGaktZTWtWdmFyMlVjSjBncDVFVmsybU52UDZIYWI1TWdfUHBCSldkcjZTX200U3lZQkdSWkNLMVh0b2MtaTBTcnJDNURCenlTRGtyXzBkNXd2LVl4Z1hUM1RjSW1kcjAweTBVTDNTa3RFZ25tc0luSzRnUW5uS3BEeWZmZVZRWHdUT3ZSNGhkeGc?oc=5",
-      "published_at": "2026-10-14T07:00:00Z",
-      "score": 83
-    },
-    {
       "id": "65e8a1146a356eb2",
       "category": "粒子物理",
       "title": "光束测试推动了未来圆形对撞机探测器技术的进步 – 主页",
@@ -366,24 +456,14 @@
       "score": 83
     },
     {
-      "id": "3dca4b13fa57060f",
-      "category": "宇宙探索",
-      "title": "科学月期间：ALMA 敞开大门庆祝观测宇宙 15 周年",
-      "text": "科学月期间：ALMA 敞开大门庆祝观测宇宙 15 周年",
-      "source": "ALMA Observatory",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZEFRRkg1SE1mQmhSTVF3YWdXTlRJcjVXeTBCVkxON3YzSGN1OThFRkI4QlVjN3VSUUROcG9nR1BuUnFUMjI1LXZqWDZ0bE5waXM5TEhmbENlTzd4UEw3ZFJDdUgxaVItYVRpNlNzODFLTVRiVEJWNmk3eEdqbVd5dXd4RmlJNjREXzBycjlWQW02MzEzZFV3eVFyUm85MTVkTWJzaWh4QUJQMjduRVotX0dRYzlJOWllT2MtYU85QmI2UWtqTGlHelYtRWRlTUNhRmRSQVRR?oc=5",
-      "published_at": "2026-10-02T07:00:00Z",
-      "score": 89
-    },
-    {
-      "id": "31c5893fd9d18739",
-      "category": "宇宙探索",
-      "title": "成功飞越地球改善了 Juice 飞往木星的航线",
-      "text": "成功飞越地球改善了 Juice 飞往木星的航线",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDBWMjM3alBkZGJ0aDdVa2NReEpMWTVZV3ZxcUdtaTFma003ZG1yNV9oeUQwelZaa0ZFNnN4VzlHQW1mMHV6ei01V2ZvYUxibzd3NGJGYzdJRWpoQXczb20zWmxEUDJxT1BrdkEtSVlvMmV3aFJLSlY0MjhTMXZEVGxhYmtGZ1BRVnpjaVZtT3hEYlh4U2Vta3hWcjhEWUZfUkpNVmQxUkQ2VUhLR2JHY3QwSEVteFJlaW5Kc2NXZw?oc=5",
-      "published_at": "2026-09-28T07:00:00Z",
-      "score": 83
+      "id": "6187325b6e1eaaa7",
+      "category": "粒子物理",
+      "title": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
+      "text": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBad1diZ25MNVNKMHp4WklQekxLU25EMjZIbHVxYzhMd1FVTVJITFc2cVZWb0Y3Wk9yU2ZuWTRrRlRqSDRnYllPZHFub2Q3QnpuVW9pbWNFcGtHZ3lRVTB5QkVqUkJsUQ?oc=5",
+      "published_at": "2026-09-24T06:59:52Z",
+      "score": 96
     },
     {
       "id": "seed-nasa-prima-20260923",
@@ -394,6 +474,16 @@
       "url": "https://www.jpl.nasa.gov/news/nasa-selects-far-infrared-telescope-as-first-in-new-mission-class/",
       "published_at": "2026-09-23T00:00:00Z",
       "score": 78
+    },
+    {
+      "id": "ba83eaa321aa8de2",
+      "category": "粒子物理",
+      "title": "具有胶子辐射效应的强子碰撞中完全魅力四夸克的产生",
+      "text": "具有胶子辐射效应的强子碰撞中完全魅力四夸克的产生",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ndDJQVlo5d3ZUUjJpR1BRSkVBYlBfQUlibS0ycDV2WUI5Z0RBVFBxeUFPT2lROFNCcVhLRktJR0Q0VTF4VlBNb2Yxb0dzeElidEdGRHhGVjdCRXkyODBtRDd1MFpBZw?oc=5",
+      "published_at": "2026-09-21T17:05:34Z",
+      "score": 89
     },
     {
       "id": "4165efc49ab77da0",
