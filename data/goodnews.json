@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T01:08:05.558726Z",
-  "count": 52,
-  "auto_count": 53,
+  "updated_at": "2026-12-19T06:05:54.720447Z",
+  "count": 54,
+  "auto_count": 55,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -36,6 +36,16 @@
       "score": 83
     },
     {
+      "id": "811a2f4a71ecf977",
+      "category": "宇宙探索",
+      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
+      "published_at": "2026-12-16T16:05:07Z",
+      "score": 90
+    },
+    {
       "id": "289b243d72c7a731",
       "category": "宇宙探索",
       "title": "韦伯在特别简报中提供了迄今为止最深的宇宙红外图像",
@@ -44,6 +54,16 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaENWRnJQdnNxTy1Od1cyYi1uZUNsZnJMQU00WDdVZ1ZhVVpmQU8xVFdsbFVJWnBHYmtIMGZJY2ZncXNtVGh6VzNSeHI2RkNJYl9oRU9GdDNVaXFEMkc4ZHZOS2thT1FBYi1uTndVX3h2SFdZV3hYQS1pVGQwRkMtdHlGaGZwbWtLUFFFNXd5ZEE0Rjh6REZPOFZ6Z3NudDZFZUtWbF9VSVhXLXU4MDctTllGcnZ6R05GNU1VczNNS1c2VlhRcDhhX2FyNGdJWS1PV3V6dWl3?oc=5",
       "published_at": "2026-12-14T01:50:43Z",
       "score": 83
+    },
+    {
+      "id": "f6a754ceff449229",
+      "category": "宇宙探索",
+      "title": "鲁宾的小行星发现（全视频，截至 2026 年 12 月 8 日）",
+      "text": "鲁宾的小行星发现（全视频，截至 2026 年 12 月 8 日）",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabUlLc0VyU3U3Qm5GQmpsdkluN3JZd3ZFeC1yNTdiWGV4dlBSeXNSak1HZEZvLXRoYWFrNGlkTFotZExFTmNmZm00NEpMTHRtTlozb2dRdVM4b3c?oc=5",
+      "published_at": "2026-12-12T04:28:29Z",
+      "score": 89
     },
     {
       "id": "339851043b6f51ae",
@@ -56,13 +76,13 @@
       "score": 83
     },
     {
-      "id": "6ff1e75be4bc8298",
+      "id": "c9caedcc97976408",
       "category": "宇宙探索",
-      "title": "图 – 在小行星 Bennu 样本中发现的 ATP 中的所有成分",
-      "text": "图 – 在小行星 Bennu 样本中发现的 ATP 中的所有成分",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmlBaWg0ZW8zdTRHN1RLS0dHMjFlVmZXc1NPdTMzZmpSZmRVYkJ3VmFZNnBlZ0NKcVZVOVpZbk5PU2QtT0ZCZmw1ODdZSHFVQ1V3VU5jVmVJT1cwbFplVTJtOS01NUJFS2tPdlhYb0ptU0lrczYzcHFGYjZBV0VQck9ST2c2TjlHTkVXUE4zbjhKMDNHYS1sbER4ZXY?oc=5",
-      "published_at": "2026-12-11T14:57:41Z",
+      "title": "ALMA 在已知最年轻的“死亡”星系周围发现了气体",
+      "text": "ALMA 在已知最年轻的“死亡”星系周围发现了气体",
+      "source": "ALMA Observatory",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkJOc05Mc08xYlU3eHVsLUpuYmRDYkZ4MEhBRk9mdDFPai0xVl9WTTA3U0NIRU9KTTRDSEo1NUY2Rmk1UlBqSlpCaE8yMlRDbU1BanVxYTlCNGxzczFtSnZpcG82WVBLRmpTaW9pZUNrTXFGU3FsTm9yVXdBLUlQT2Vfd3FBUTM1aDhNTm5BNHlmODFvdjJqQ1hCdktaX1k?oc=5",
+      "published_at": "2026-12-11T12:53:56Z",
       "score": 83
     },
     {
@@ -84,16 +104,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODV5ZWtrZ1MxVUp3WDY0YmpXYUQxWGQ2OGxCTDFmLXAxMzRWRDBXTHg0bm9va01EbHl0NVdhM1V2aTlmanp3QkhVTllMaEszSFBQQzJjN3hoMlNDbEJrWGdNN0lDQU5fcHI3dk4yYlpzUFdtQWNTVlpnUEJOMDh1eWxQenZkTFZiemhoeUQteW1vSENOZGg0ZkFQMHRLZjZtV2NJVTgtN2k0VGdwSkRpcnFHeHpubzFYcW1GZA?oc=5",
       "published_at": "2026-12-10T23:13:48Z",
       "score": 89
-    },
-    {
-      "id": "bddd7378fa942af5",
-      "category": "宇宙探索",
-      "title": "美国宇航局科学家发现月球上的岩石图案揭示了隐藏的历史",
-      "text": "美国宇航局科学家发现月球上的岩石图案揭示了隐藏的历史",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejRyUlFSQldoTDNZdTVzam5WY3VKYkZuRk5nOU1RTnM3ZW9mWE9HWlNiWnBWamI5Mi0xY05QSFRaWDBrZno5a2tQVTJ0QzM0dzAtMUNBMUVJZWc4ZVprc2JIMjRqT1dOMTBYWkdpaDV1S0pXSzU1U1ZnV0lhRV8yUWVMMVRiei1wYU5JNGJkako5WmlacFhldUp3MUo?oc=5",
-      "published_at": "2026-12-10T21:11:31Z",
-      "score": 90
     },
     {
       "id": "8a82d40d17f3be20",
@@ -186,6 +196,16 @@
       "score": 83
     },
     {
+      "id": "d431c158330ed975",
+      "category": "宇宙探索",
+      "title": "韦伯发现了最近的太阳双胞胎周围行星的新线索",
+      "text": "韦伯发现了最近的太阳双胞胎周围行星的新线索",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaEhtWjBDMHhLSGlnMnVLRDkyUTVjay03SFZ0YTR0amtpWlZQS29rVGhCclJudFlETkxZWm5RZ0VOTFJrR0RnOWEyLVJFZ0ZOaWZIMkphUEEyUXhTY1lnNHkwYkR0MVhWblZfWkRwc19aNXhsREJhNUFjWXhJbXNJbW84UFlJX1VoVUlqcWYzRnJZSU1zQ2hfZjlkRW9UMkN5MkFWcDJ4RTk4ejlFbzIybUFmOTNoaUIzSklWUGhfLUNTUQ?oc=5",
+      "published_at": "2026-12-06T05:52:16Z",
+      "score": 83
+    },
+    {
       "id": "31fadf16fd91a970",
       "category": "宇宙探索",
       "title": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
@@ -222,6 +242,16 @@
       "text": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRGMnFiSWJWY0xTTFl2cjBLSmE2QkJCU3VNdHl6TnVSMWplV3l1TnFqZTdKZ0RlQ0xHWnZ3QU0zMF9jdzJwRGxTOWgxR1c5Y2RGTmJDNmk0ZXhFYlV2bHJuSFY3S1IxVVBKSDBVYm8wRVNXNzZsZ2tJemFvUEZzQnNsM09iMkstRzM1YmhaMk5ha3NnODYxQkRYU2trSGJlNEVQLTdheHllUjRvT3BNMUFqTjNPLXRRRkxUczhkSi1wVzcycUQxMWl1LXo3WFhQV00wc1BmQmVjaTZwLU5qeTV0TDJFUQ?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 89
+    },
+    {
+      "id": "4e75a653631cf247",
+      "category": "宇宙探索",
+      "title": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
+      "text": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
+      "source": "STScI",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90cDNTd1kzcHdiclBKcXRxQmZ1UWpSN2l0QlVuZ2NVek9zS3V4YmpWb1owVFBpV05zam9xcnNOdUUzbmxIQXBfM0h5SU15TFhLVGVXbC1pZGZzenJHdjQ3WlpJTEtTT0JYZzRKMlpGSEk?oc=5",
       "published_at": "2026-11-25T08:00:00Z",
       "score": 89
     },
@@ -274,6 +304,16 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWWVUVzRFQmMzWEJrdVNMTklnaVJfU2NtU3J1LWxIUDU2Z3ZVZWlQNGFMb0tCU1RjcUVoZTZYZ0pFd3gyTlJBZ2hFbFI2am9laExRUUtaelJESld4T2Rr?oc=5",
       "published_at": "2026-11-18T08:00:00Z",
       "score": 83
+    },
+    {
+      "id": "51677b459d01cc6d",
+      "category": "粒子物理",
+      "title": "电子离子对撞机 (EIC) |时事通讯 |新型 EIC 探测器的第一份采购合同完成",
+      "text": "电子离子对撞机 (EIC) |时事通讯 |新型 EIC 探测器的第一份采购合同完成",
+      "source": "Brookhaven National Laboratory",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnN1MxWXBNUEZPcXNCS0twZGtFeTdISzR5RHpHM3VXdnF3U0V6VVIzZzVLVjJkYkhnZFZmQUNQZjFwVzhZR0VoejhGUE9HREhHR1Vabkd2Y1d0M09md1hhTkFn?oc=5",
+      "published_at": "2026-11-15T16:23:56Z",
+      "score": 96
     },
     {
       "id": "f7ec92e47ffaeb58",
@@ -356,26 +396,6 @@
       "score": 83
     },
     {
-      "id": "20d23446e0200450",
-      "category": "古生物学",
-      "title": "自然历史博物馆化石显示，飞虫比最初想象的要年轻8000万年",
-      "text": "自然历史博物馆化石显示，飞虫比最初想象的要年轻8000万年",
-      "source": "Natural History Museum",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObU1ON2Vubng1Y2puTnJQQ3Nxb1FwdEFBOU94REdmT21pMjRjWEMxSXI2RHVRaEM3Rm9mVUMxMmZ6VVpCRldiVzc1TmMwU0Z2UTJ6Wk9FMnB5THNwOGw5WkJhYmMwcy0xNU5WVTB1Uk1lbE1FcnpGUHloWTh0MnltZ1l0UTNVV2p5aFN0eDBCVEJnY216OGdINjI3NF83eXc0X0tISXJabVctS3VjakthY2lqSVRVX1Fz?oc=5",
-      "published_at": "2026-10-29T07:00:00Z",
-      "score": 89
-    },
-    {
-      "id": "ada703b5149ce406",
-      "category": "宇宙探索",
-      "title": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
-      "text": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEs0UzdnZHp1cHhudDNsa1BwX3p4eTc4REM4dzJ4ZnMwOWtTX3BubGdWSEdFMXVEeUFYU3AwNEJpRnFqdS1PMVcxbnBGR29yZWk5R2lhZ3h4cUhKemVvLWlfQ0RQakdZV28xUjdFa2tyclN1a2RwRjJKMDFuY19MUVpZa1UteWdjV1kwQkItdWFhU1VGdHRETkYwUjYyZw?oc=5",
-      "published_at": "2026-10-29T07:00:00Z",
-      "score": 83
-    },
-    {
       "id": "dfe5b9c855704f7d",
       "category": "古生物学",
       "title": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
@@ -384,16 +404,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
       "published_at": "2026-10-23T18:29:53Z",
       "score": 90
-    },
-    {
-      "id": "fdc9823de901a7e8",
-      "category": "宇宙探索",
-      "title": "研究发现银河系中心黑洞周围的气体富含金属",
-      "text": "研究发现银河系中心黑洞周围的气体富含金属",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3RScWx4MUdCdEdaNFc4eFZiUElCdHZMaXg3dnpCTUVjOFpvaVVKd21VdmU4WmNrSkRJaUxpSmJ6dzhERk5MWTdaZ3BtRmZ3Rk9PX3B6Mm5pb3d0bUNENlNfMlNOZkJqWmdRZnpvVEdKeXk4d0ZzVmU2ZkxSWl9GU0xXR1pXaW53d255R3NIa3ZsakI1QTlEOW9WaV9uUQ?oc=5",
-      "published_at": "2026-10-20T07:00:00Z",
-      "score": 83
     },
     {
       "id": "65e8a1146a356eb2",
@@ -416,13 +426,13 @@
       "score": 83
     },
     {
-      "id": "31c5893fd9d18739",
-      "category": "宇宙探索",
-      "title": "成功飞越地球改善了 Juice 飞往木星的航线",
-      "text": "成功飞越地球改善了 Juice 飞往木星的航线",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDBWMjM3alBkZGJ0aDdVa2NReEpMWTVZV3ZxcUdtaTFma003ZG1yNV9oeUQwelZaa0ZFNnN4VzlHQW1mMHV6ei01V2ZvYUxibzd3NGJGYzdJRWpoQXczb20zWmxEUDJxT1BrdkEtSVlvMmV3aFJLSlY0MjhTMXZEVGxhYmtGZ1BRVnpjaVZtT3hEYlh4U2Vta3hWcjhEWUZfUkpNVmQxUkQ2VUhLR2JHY3QwSEVteFJlaW5Kc2NXZw?oc=5",
-      "published_at": "2026-09-28T07:00:00Z",
+      "id": "691aa25415ad83d2",
+      "category": "古生物学",
+      "title": "古代基因组揭示了亚洲中纬度地区一种已灭绝的牛物种：当代生物学",
+      "text": "古代基因组揭示了亚洲中纬度地区一种已灭绝的牛物种：当代生物学",
+      "source": "Cell Press",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVUgtNHYyQTBLMThtMW5FanlVdkdGTlJHcDR1LWw3VFRIMXNiVkV5SXpMZ0ItZlI2bi0yUC1xZXQyOTdqT2JyelctN2RqYVJaRUJNVVdVMGdpRXU4Q3UxaWVLSkpiMXhSVllic2RJYURXci1KMFE?oc=5",
+      "published_at": "2026-10-05T07:00:00Z",
       "score": 83
     },
     {
@@ -456,16 +466,6 @@
       "score": 89
     },
     {
-      "id": "f009c63eb97a5bdd",
-      "category": "宇宙探索",
-      "title": "美国宇航局的发现揭示了早期火星上复杂的水系统",
-      "text": "美国宇航局的发现揭示了早期火星上复杂的水系统",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMU41UlFuRnRUWjBYWXVzYWdBdEdiWXYxNWNSRFpQZEJPMnBLZWdkd0hKdjRnY2NhQUZGMlExSjkyNkxWUVRQTUJDaFVSY0tTVVNZSjZQVUVTUWl4WU1wZ0JIcXBCSDFtN1k3WFJscm9QR2NsdFA2MTFFRjBlSFpha0JjbG1ZbDBmUjRWRE53T25pRXM?oc=5",
-      "published_at": "2026-09-21T07:00:00Z",
-      "score": 90
-    },
-    {
       "id": "4165efc49ab77da0",
       "category": "粒子物理",
       "title": "使用 IceCube DeepCore 搜索稳态中微子发射",
@@ -476,6 +476,16 @@
       "score": 83
     },
     {
+      "id": "fa606acd3c8de1b5",
+      "category": "古生物学",
+      "title": "蜥脚类恐龙皮肤的颜色。评论：“化石黑素体揭示了蜥脚类恐龙的颜色图案”（2025 年），作者：Gallagher 等人。",
+      "text": "蜥脚类恐龙皮肤的颜色。评论：“化石黑素体揭示了蜥脚类恐龙的颜色图案”（2025 年），作者：Gallagher 等人。",
+      "source": "royalsocietypublishing.org",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0ptc1BnTzVuMVQ4SDZKRGp3eFFIb0xfMXdfZGNTYWJKVFAwWDgyYmV0amdVeXViYWFvM19IMXFYZGJXdTJTNS1BYkM3eXY4ajZUWUFLd2dsVXBlOGdzeGFRdVJQNjFyREUyVkxRWExTT1hqOWhMT3hZSGVURE95QTJ4aW10UGZGaHZlMjVkVTJWNzJ0RmI0LXZKdWZzNXN5SGpES2JQYkJUY0ZmRDNlRA?oc=5",
+      "published_at": "2026-09-09T07:00:00Z",
+      "score": 95
+    },
+    {
       "id": "703c0b563fef4786",
       "category": "粒子物理",
       "title": "寻找潮汐破坏事件中的中微子排放",
@@ -484,6 +494,16 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVpKeTZCZWlfY1RMRGVRTENFbFYxaGJHTlZibU45VElrTnVoeWtVQS0ycnF1RlpLUWtqN3NtbXRhb3RlVDNWenlMQTlidy1KR0x1Skl6ckl5YUFqMG9YdlJ6NnpFQ1R3OFFxYTlMWFVDMWJ1QWlCU1RTU3JkaXhtS0xBVVFuY0xhOHJyS29aLVdVdm5RSUozam8xS2lwdGJldkFYTVdJUm0?oc=5",
       "published_at": "2026-09-09T07:00:00Z",
       "score": 83
+    },
+    {
+      "id": "seed-esa-bepicolombo-20260903",
+      "category": "宇宙探索",
+      "title": "BepiColombo完成推进模块分离，进入水星抵达阶段",
+      "text": "ESA确认BepiColombo水星转移模块已于2026年9月3日成功分离；任务计划在2026年12月把两艘探测器送入水星轨道。",
+      "source": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Operations/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success",
+      "published_at": "2026-09-03T00:00:00Z",
+      "score": 82
     },
     {
       "id": "e4ce3638e64a8e15",
