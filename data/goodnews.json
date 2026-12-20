@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-19T23:21:41.757766Z",
-  "count": 55,
-  "auto_count": 57,
+  "updated_at": "2026-12-20T08:40:27.899239Z",
+  "count": 56,
+  "auto_count": 58,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "13358c8ae805d88b",
+      "category": "粒子物理",
+      "title": "D+ → K*(892)0μ+νμ 衰变首次测量的补充材料、轻子宇宙动力学研究和测试",
+      "text": "D+ → K*(892)0μ+νμ 衰变首次测量的补充材料、轻子宇宙动力学研究和测试",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9STE1vX1FCQWNZcFFlSmtsWXlSVHlKTDREaTlSMmw5M2h2QVF5MnRVRkJHVk1LTEdueUVPSzlSbFVlcDl4QmZvblZUX3UwSnhKRVZvLVk4b1JEbkF4Zy1NcldpSDFQWEJyNC1FdUVJRjZCbXhvWHJVTA?oc=5",
+      "published_at": "2026-12-20T01:37:41Z",
+      "score": 99
+    },
     {
       "id": "25c4b4fd051dccb8",
       "category": "粒子物理",
@@ -58,8 +68,8 @@
     {
       "id": "811a2f4a71ecf977",
       "category": "宇宙探索",
-      "title": "天文学家发现有史以来观察到的化学成分最原始的星系",
-      "text": "天文学家发现有史以来观察到的化学成分最原始的星系",
+      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
       "published_at": "2026-12-16T16:05:07Z",
@@ -162,7 +172,7 @@
       "text": "在最年轻的“死亡”星系中发现的气体加深了宇宙之谜",
       "source": "Eso.org",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRmtNOUR0eUdYalk0STJ1ckhPVF9DVnBTYTBYTEl0M3hZeTItdTc5U0UzLTc0OEZFYTM1Z3VSUzk0SGJPcFBHaGhMSlg4MmEwaGc?oc=5",
-      "published_at": "2026-12-10T08:00:46Z",
+      "published_at": "2026-12-10T08:00:00Z",
       "score": 83
     },
     {
@@ -246,6 +256,16 @@
       "score": 89
     },
     {
+      "id": "18990d79e047cd49",
+      "category": "宇宙探索",
+      "title": "揭开美国宇航局罗马太空望远镜第一张图像的科学面纱",
+      "text": "揭开美国宇航局罗马太空望远镜第一张图像的科学面纱",
+      "source": "STScI",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWDF4QzhJSTFieHI1RjRQSFNTNTg0R1NYSkFvSzc0V2lzYkZkaWs0UlFGUjk2ZnFua2kydVgzOVRrNWlXQzZxQ1JNQ25oVVdCZUxMMEQ3Z01iWTZ2bzR4aFJuMHZqVmxmdHBuQktwYi0yd2JueVRFck1fVU14M0hpeFdfSFF2ZmNoLUM2THdreVZpR3ExOG9RejFRel9Cb0d0a3A1VE8yOVNiQzZySmtYNVMtUEtSRFYteWU5STgteW5qODdfbWRaM1o2QTlHVTRaNE5lSmk1MjdBVEhiYUI3UGxTd2x5MlZ6ak9WTHdvR2lTdVJPd2hoc1NaVlJCN3hhdmRqbmo2VDZaZEdiazRxYjR1NVYzdw?oc=5",
+      "published_at": "2026-12-01T01:17:55Z",
+      "score": 83
+    },
+    {
       "id": "4c03b2a5ba5ea35c",
       "category": "粒子物理",
       "title": "衰变的首次测量、动力学研究和轻子衰变普适性测试| 博士论文物理。莱特牧师。",
@@ -262,16 +282,6 @@
       "text": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRGMnFiSWJWY0xTTFl2cjBLSmE2QkJCU3VNdHl6TnVSMWplV3l1TnFqZTdKZ0RlQ0xHWnZ3QU0zMF9jdzJwRGxTOWgxR1c5Y2RGTmJDNmk0ZXhFYlV2bHJuSFY3S1IxVVBKSDBVYm8wRVNXNzZsZ2tJemFvUEZzQnNsM09iMkstRzM1YmhaMk5ha3NnODYxQkRYU2trSGJlNEVQLTdheHllUjRvT3BNMUFqTjNPLXRRRkxUczhkSi1wVzcycUQxMWl1LXo3WFhQV00wc1BmQmVjaTZwLU5qeTV0TDJFUQ?oc=5",
-      "published_at": "2026-11-25T08:00:00Z",
-      "score": 89
-    },
-    {
-      "id": "4e75a653631cf247",
-      "category": "宇宙探索",
-      "title": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
-      "text": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
-      "source": "STScI",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90cDNTd1kzcHdiclBKcXRxQmZ1UWpSN2l0QlVuZ2NVek9zS3V4YmpWb1owVFBpV05zam9xcnNOdUUzbmxIQXBfM0h5SU15TFhLVGVXbC1pZGZzenJHdjQ3WlpJTEtTT0JYZzRKMlpGSEk?oc=5",
       "published_at": "2026-11-25T08:00:00Z",
       "score": 89
     },
@@ -348,8 +358,8 @@
     {
       "id": "41bc743354d9be8f",
       "category": "古生物学",
-      "title": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
-      "text": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
+      "title": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
+      "text": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
       "source": "PLOS",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BZ3pmS1RLYlF4NVdRMmNkdkM2dUZpS0hDb2tQaktkV3FGeG5UWnVuMU9hS1FWSGtqWHZvb29Ea3FudWNDOGdXU0FaTm5VN0RzakNGRS1wX2tXWXdBRi1nOThaZk5qQk5wSC1hak96ZXVvUDdERzJRV0xPdUdiUQ?oc=5",
       "published_at": "2026-11-12T19:05:16Z",
@@ -358,8 +368,8 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
-      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
+      "text": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
