@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T08:40:27.899239Z",
-  "count": 56,
-  "auto_count": 58,
+  "updated_at": "2026-12-20T15:10:36.597535Z",
+  "count": 57,
+  "auto_count": 59,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -16,6 +16,16 @@
       "score": 99
     },
     {
+      "id": "c02b65a12255b4fd",
+      "category": "宇宙探索",
+      "title": "韦伯探测到迄今为止最远的黑洞合并",
+      "text": "韦伯探测到迄今为止最远的黑洞合并",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjVrVnpYb0R6YjJ2U1A2OXlJclBiOGlJbmdZRGNJRDNvODE5UFBuQ0Q4RDRPeDVDR0wyY1UwRkstQmZGOEYxaHJyUExhTlV3dVFDMW9qNUhoRThOeUFUZ3pYTGtQZGxsUVM5Yy00T2FhZno0cExUSi0tRXY4aS15Mjlza2QxblhtWTlYaEp2clRWWlByay1CUlFlVEdPNmxNUXFjcUl0MVV3UmxZaklMTXU1NXJHYjZUOEE?oc=5",
+      "published_at": "2026-12-19T18:52:04Z",
+      "score": 83
+    },
+    {
       "id": "25c4b4fd051dccb8",
       "category": "粒子物理",
       "title": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
@@ -23,6 +33,16 @@
       "source": "APS Journals",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBQZ0xHRlhtc0d1ZlJIODZ2S0U1UkRSczNPbmxORGs4UkxuWWV0NzlBUTZ6Ry16YjFwZmN3d3VLZW1ObFlERGZBTnVYZ3c3bW5DOW53Tndjb3hpWmszRmFNMk1rNTFWSmlMV2o3M0NFalM3SEVITGNhdXNLOGptQlhCZ1hUZGhWdWhXVktzX0NGeW9HX2RuUkVqRQ?oc=5",
       "published_at": "2026-12-19T10:07:57Z",
+      "score": 83
+    },
+    {
+      "id": "49ad70e401afefc6",
+      "category": "古生物学",
+      "title": "独家：紫外线揭示了化石叶子中隐藏的发光世界",
+      "text": "独家：紫外线揭示了化石叶子中隐藏的发光世界",
+      "source": "Science",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVzluaW0xN1ZMa25mZlhRYlNUbzlEdlRqclQzNXFiOVVqcXE4OVJ3RnNpV1Z4X0NnUDNoc29hbExKZG9DZGdwTFRsdEpVcjFvR2VHakU3NDd5Y1owLUFWUFpiUXNHUE1mczhCNWhqa2U3QUFoZWdmM1I2RGU0QUFtMjM5b04tX1pjcDNYUDdfSGl3REI1LXc?oc=5",
+      "published_at": "2026-12-18T22:55:00Z",
       "score": 83
     },
     {
@@ -106,16 +126,6 @@
       "score": 96
     },
     {
-      "id": "339851043b6f51ae",
-      "category": "宇宙探索",
-      "title": "钱德拉确认了闭合黑洞对",
-      "text": "钱德拉确认了闭合黑洞对",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtqTmFXelNMTzdYTUgwT3NJVjdkMHF6T3R6dUFOckZiTjV3eWIyUmF3TWpzLW5ueDBKRldWemh5d3IxSkc1UHRpV0dfb1dKcEVOTGJEMGc2RjhJenV5NjZJSnMtQTlJbkFMZi05Ql96UDlZMDVBVU15dWtYUUZDVWFsNUc?oc=5",
-      "published_at": "2026-12-11T16:10:21Z",
-      "score": 83
-    },
-    {
       "id": "c9caedcc97976408",
       "category": "宇宙探索",
       "title": "ALMA 在已知最年轻的“死亡”星系周围发现了气体",
@@ -123,6 +133,16 @@
       "source": "ALMA Observatory",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkJOc05Mc08xYlU3eHVsLUpuYmRDYkZ4MEhBRk9mdDFPai0xVl9WTTA3U0NIRU9KTTRDSEo1NUY2Rmk1UlBqSlpCaE8yMlRDbU1BanVxYTlCNGxzczFtSnZpcG82WVBLRmpTaW9pZUNrTXFGU3FsTm9yVXdBLUlQT2Vfd3FBUTM1aDhNTm5BNHlmODFvdjJqQ1hCdktaX1k?oc=5",
       "published_at": "2026-12-11T12:53:56Z",
+      "score": 83
+    },
+    {
+      "id": "339851043b6f51ae",
+      "category": "宇宙探索",
+      "title": "钱德拉确认了闭合黑洞对",
+      "text": "钱德拉确认了闭合黑洞对",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtqTmFXelNMTzdYTUgwT3NJVjdkMHF6T3R6dUFOckZiTjV3eWIyUmF3TWpzLW5ueDBKRldWemh5d3IxSkc1UHRpV0dfb1dKcEVOTGJEMGc2RjhJenV5NjZJSnMtQTlJbkFMZi05Ql96UDlZMDVBVU15dWtYUUZDVWFsNUc?oc=5",
+      "published_at": "2026-12-11T08:00:00Z",
       "score": 83
     },
     {
@@ -286,6 +306,16 @@
       "score": 89
     },
     {
+      "id": "4e75a653631cf247",
+      "category": "宇宙探索",
+      "title": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
+      "text": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
+      "source": "STScI",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90cDNTd1kzcHdiclBKcXRxQmZ1UWpSN2l0QlVuZ2NVek9zS3V4YmpWb1owVFBpV05zam9xcnNOdUUzbmxIQXBfM0h5SU15TFhLVGVXbC1pZGZzenJHdjQ3WlpJTEtTT0JYZzRKMlpGSEk?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 89
+    },
+    {
       "id": "467590ae743706d5",
       "category": "宇宙探索",
       "title": "银河系全天紫外线图",
@@ -368,32 +398,12 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
-      "text": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
+      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
       "score": 89
-    },
-    {
-      "id": "6f17505fc480d1fc",
-      "category": "宇宙探索",
-      "title": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
-      "text": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
-      "published_at": "2026-11-10T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "90e82e6ebd9328e3",
-      "category": "宇宙探索",
-      "title": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
-      "text": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
-      "published_at": "2026-11-05T08:00:00Z",
-      "score": 83
     },
     {
       "id": "749e0c11e05e761b",
@@ -556,13 +566,13 @@
       "score": 99
     },
     {
-      "id": "dd83e4094d538222",
+      "id": "00697891cba65b5a",
       "category": "粒子物理",
-      "title": "Muon g-2 实验对 Mu 子的禁忌性质提出了新的限制",
-      "text": "Muon g-2 实验对 Mu 子的禁忌性质提出了新的限制",
-      "source": "Brookhaven National Laboratory",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95SDdySE9FczFYT0lSN1V4Rk5hdURWckJsUi1LQXc1U01lVVk4NVpsckhZc3M3ZlRsdVI3aWRzSHpPX3czZmwzcm15Z19kS3V2ak1pR2ZsdWZVQQ?oc=5",
-      "published_at": "2026-08-19T09:01:29Z",
+      "title": "Borexino 扩展数据集对非标准中微子相互作用的约束",
+      "text": "Borexino 扩展数据集对非标准中微子相互作用的约束",
+      "source": "INFN - Istituto Nazionale di Fisica Nucleare",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0xNc1NubXB3ejR0LW1YN01sa2pxQU0wWENTX2dxeUFIX0NIdXdxZG9BV0RzQ0JwbGllYUJLa3hSRUxDeDVjSmRJeFlicXNsVFBVNlpXb21KSUdCa19YUUJVNEJQd3JrTFc4eFRzbEMwY1I1OC01ajNpcnNsak8tN1Q0QnlfOVBKajZr?oc=5",
+      "published_at": "2026-08-24T07:00:00Z",
       "score": 83
     }
   ]
