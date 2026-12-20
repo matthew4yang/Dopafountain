@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T15:10:36.597535Z",
-  "count": 57,
-  "auto_count": 59,
+  "updated_at": "2026-12-20T19:31:01.773288Z",
+  "count": 56,
+  "auto_count": 58,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -76,20 +76,10 @@
       "score": 83
     },
     {
-      "id": "0a737b6a09c749df",
-      "category": "古生物学",
-      "title": "X. 澳大利亚新南威尔士州更新世沉积物中存在大型灭绝蜥蜴（notiosaurus denatus，Owen）的证据",
-      "text": "X. 澳大利亚新南威尔士州更新世沉积物中存在大型灭绝蜥蜴（notiosaurus denatus，Owen）的证据",
-      "source": "royalsocietypublishing.org",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUJsTmNTNkxRLWNLMVY2S2dnaGdpT3BrbEhfLWdLWjlLYWp5T2lTcmYxRi1NSHg3UThEMjFrejQ2b3FPNzFfUm1KRC1fbmxQUlZqc2NGaFhOaVo2aU9RczZiSllpQ2p5cUlPRlR1cjR4RHh4Q204ZGxocm5BQVhnTEh0eGl2ZjUzMWpDZnI0NFpPc29rUDVvYm8zU2RuMmpCZDR1ZVhkNzQ?oc=5",
-      "published_at": "2026-12-16T16:32:22Z",
-      "score": 89
-    },
-    {
       "id": "811a2f4a71ecf977",
       "category": "宇宙探索",
-      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
-      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "title": "天文学家发现有史以来观察到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观察到的化学成分最原始的星系",
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
       "published_at": "2026-12-16T16:05:07Z",
@@ -316,16 +306,6 @@
       "score": 89
     },
     {
-      "id": "467590ae743706d5",
-      "category": "宇宙探索",
-      "title": "银河系全天紫外线图",
-      "text": "银河系全天紫外线图",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tS1Jvdlc5bVhHLXU3a0NYcEd0YWE3bjNfYklRZ3RMWU9WazJXUkFmR3FUYzA3VDB5QmxqTXUwdi0wU3ZNYnJMLW1OZXA2QXNORkVlZTQ0YzRmd1M1anJwXzFCalNzd2hmZWR1cjZlSkIxXzZISTluNkVDaw?oc=5",
-      "published_at": "2026-11-24T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "b248a415fa1ceaf4",
       "category": "粒子物理",
       "title": "费米实验室领导的团队为粒子探测器打造超快“秒表”",
@@ -404,6 +384,16 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
       "score": 89
+    },
+    {
+      "id": "6f17505fc480d1fc",
+      "category": "宇宙探索",
+      "title": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
+      "text": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
+      "published_at": "2026-11-10T08:00:00Z",
+      "score": 83
     },
     {
       "id": "749e0c11e05e761b",
@@ -566,13 +556,13 @@
       "score": 99
     },
     {
-      "id": "00697891cba65b5a",
+      "id": "dd83e4094d538222",
       "category": "粒子物理",
-      "title": "Borexino 扩展数据集对非标准中微子相互作用的约束",
-      "text": "Borexino 扩展数据集对非标准中微子相互作用的约束",
-      "source": "INFN - Istituto Nazionale di Fisica Nucleare",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0xNc1NubXB3ejR0LW1YN01sa2pxQU0wWENTX2dxeUFIX0NIdXdxZG9BV0RzQ0JwbGllYUJLa3hSRUxDeDVjSmRJeFlicXNsVFBVNlpXb21KSUdCa19YUUJVNEJQd3JrTFc4eFRzbEMwY1I1OC01ajNpcnNsak8tN1Q0QnlfOVBKajZr?oc=5",
-      "published_at": "2026-08-24T07:00:00Z",
+      "title": "Muon g-2 实验对 Mu 子的禁忌性质提出了新的限制",
+      "text": "Muon g-2 实验对 Mu 子的禁忌性质提出了新的限制",
+      "source": "Brookhaven National Laboratory",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95SDdySE9FczFYT0lSN1V4Rk5hdURWckJsUi1LQXc1U01lVVk4NVpsckhZc3M3ZlRsdVI3aWRzSHpPX3czZmwzcm15Z19kS3V2ak1pR2ZsdWZVQQ?oc=5",
+      "published_at": "2026-08-19T09:01:29Z",
       "score": 83
     }
   ]
