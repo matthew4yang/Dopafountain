@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-21T08:41:16.774905Z",
-  "count": 44,
-  "auto_count": 45,
+  "updated_at": "2026-12-21T18:47:59.104389Z",
+  "count": 56,
+  "auto_count": 58,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "d42d7ab72f044f34",
+      "category": "宇宙探索",
+      "title": "美国宇航局奥德赛号的火星最终图像显示了陨石坑景观",
+      "text": "美国宇航局奥德赛号的火星最终图像显示了陨石坑景观",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjFhUmZ4MmhMUHZ5eHlsSi11eTREVjJ2bm8tdEM5RlpJdWNOelVaZlQ1bUVMZnNZb0ZnOTBNVU5MNFRDVVpzM0hHTUhIZ3RVU2RzMUZvV3pWeUlGU1FFZmZtenV2OUZRWVd4Rmt1aDM1VzQ5WlNHWlIzWDFJTmR3VHd1V2FDYTBMdjZvcm5TeE9UQ28?oc=5",
+      "published_at": "2026-12-21T16:38:13Z",
+      "score": 83
+    },
     {
       "id": "13358c8ae805d88b",
       "category": "粒子物理",
@@ -14,6 +24,16 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9STE1vX1FCQWNZcFFlSmtsWXlSVHlKTDREaTlSMmw5M2h2QVF5MnRVRkJHVk1LTEdueUVPSzlSbFVlcDl4QmZvblZUX3UwSnhKRVZvLVk4b1JEbkF4Zy1NcldpSDFQWEJyNC1FdUVJRjZCbXhvWHJVTA?oc=5",
       "published_at": "2026-12-20T01:37:41Z",
       "score": 99
+    },
+    {
+      "id": "c02b65a12255b4fd",
+      "category": "宇宙探索",
+      "title": "韦伯探测到迄今为止最远的黑洞合并",
+      "text": "韦伯探测到迄今为止最远的黑洞合并",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjVrVnpYb0R6YjJ2U1A2OXlJclBiOGlJbmdZRGNJRDNvODE5UFBuQ0Q4RDRPeDVDR0wyY1UwRkstQmZGOEYxaHJyUExhTlV3dVFDMW9qNUhoRThOeUFUZ3pYTGtQZGxsUVM5Yy00T2FhZno0cExUSi0tRXY4aS15Mjlza2QxblhtWTlYaEp2clRWWlByay1CUlFlVEdPNmxNUXFjcUl0MVV3UmxZaklMTXU1NXJHYjZUOEE?oc=5",
+      "published_at": "2026-12-19T18:52:04Z",
+      "score": 83
     },
     {
       "id": "25c4b4fd051dccb8",
@@ -26,6 +46,26 @@
       "score": 83
     },
     {
+      "id": "49ad70e401afefc6",
+      "category": "古生物学",
+      "title": "独家：紫外线揭示了化石叶子中隐藏的发光世界",
+      "text": "独家：紫外线揭示了化石叶子中隐藏的发光世界",
+      "source": "Science",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVzluaW0xN1ZMa25mZlhRYlNUbzlEdlRqclQzNXFiOVVqcXE4OVJ3RnNpV1Z4X0NnUDNoc29hbExKZG9DZGdwTFRsdEpVcjFvR2VHakU3NDd5Y1owLUFWUFpiUXNHUE1mczhCNWhqa2U3QUFoZWdmM1I2RGU0QUFtMjM5b04tX1pjcDNYUDdfSGl3REI1LXc?oc=5",
+      "published_at": "2026-12-18T22:55:00Z",
+      "score": 83
+    },
+    {
+      "id": "c09f685a71f5abb6",
+      "category": "宇宙探索",
+      "title": "COSMOS Field MoM-z14 Galaxy（NIIRCam 拉出图像）",
+      "text": "COSMOS Field MoM-z14 Galaxy（NIIRCam 拉出图像）",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0dCSmIwZGRrZVZEaTZQNVAzSWtJT0Zqdzh6MUl6UHdWYmVrd1picnFsaGpKQWRralZfeVAwUG12dXVwUXk0a1ZNVk5FRGJrTTQ3czNhaVc2ejk5T1BHeThZRmJETTAwWFIzY3RyUkFZUkdRbFlHal9mVHczUHBxS2MxOA?oc=5",
+      "published_at": "2026-12-17T06:27:51Z",
+      "score": 83
+    },
+    {
       "id": "1ce8bcf343fb7776",
       "category": "宇宙探索",
       "title": "美国国家航空航天局 (NASA) 的罗马太空望远镜下周将发布第一张图像——您可以领取像素！",
@@ -34,6 +74,46 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUhhcENmaFhUMFlVcHlnd3RBMi0tZUZxbVRaX2ZqU1JQOHR5QlU1YnZVVlRQWXplUjBnc1RRUXV6MGNCTDI1UldRSHRsc1RSUmZvbldSWWNZWXJBaTV4UUJqc2hkZTRUOXhVV3EyN1YwNXpRcHJDcUx6N3huaUZhd0tyTlhKbXpFaXBHRlJ2Rko2ZzZJaXJJaVp5YmI2S3VMOFl1cldfTUlkVDhlRTJCRFpFUk1fandpSEE?oc=5",
       "published_at": "2026-12-16T21:08:26Z",
       "score": 83
+    },
+    {
+      "id": "012aefa612725806",
+      "category": "宇宙探索",
+      "title": "韦伯揭示了附近星系中数百万颗恒星",
+      "text": "韦伯揭示了附近星系中数百万颗恒星",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzd0OHYyeXpJaFEzcGhKRVVRdlZrY2RqMUQ4b1VleDJ0Mzl6QS00U3ZqUVpYbnJ0UFp5WUc3d2ktWV83WnpXdHJXM1BQLWRJaU93a2VLdVZ0aEp3OHdFb1VCbFdpLXdFYVBUQnFucFVGV25rcEVETjBVaG5ycXptMUFqeHNnMnVHdExpQ3QyRjJZQ2duRHpra1ZQdFN0WFEyQmxoZWtzV3Ytek1BZlRxc2lodGs?oc=5",
+      "published_at": "2026-12-16T20:26:16Z",
+      "score": 83
+    },
+    {
+      "id": "811a2f4a71ecf977",
+      "category": "宇宙探索",
+      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
+      "published_at": "2026-12-16T16:05:07Z",
+      "score": 90
+    },
+    {
+      "id": "289b243d72c7a731",
+      "category": "宇宙探索",
+      "title": "韦伯在特别简报中提供了迄今为止最深的宇宙红外图像",
+      "text": "韦伯在特别简报中提供了迄今为止最深的宇宙红外图像",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaENWRnJQdnNxTy1Od1cyYi1uZUNsZnJMQU00WDdVZ1ZhVVpmQU8xVFdsbFVJWnBHYmtIMGZJY2ZncXNtVGh6VzNSeHI2RkNJYl9oRU9GdDNVaXFEMkc4ZHZOS2thT1FBYi1uTndVX3h2SFdZV3hYQS1pVGQwRkMtdHlGaGZwbWtLUFFFNXd5ZEE0Rjh6REZPOFZ6Z3NudDZFZUtWbF9VSVhXLXU4MDctTllGcnZ6R05GNU1VczNNS1c2VlhRcDhhX2FyNGdJWS1PV3V6dWl3?oc=5",
+      "published_at": "2026-12-14T01:50:43Z",
+      "score": 83
+    },
+    {
+      "id": "197f7d0f7d8900a8",
+      "category": "宇宙探索",
+      "title": "鲁宾的小行星发现（截至 2026 年 12 月 8 日）",
+      "text": "鲁宾的小行星发现（截至 2026 年 12 月 8 日）",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56N1NQUEdUNGRjX0EzZjVtUXZqT29VeGRfci1Nc3ZqNFp6Y19ETEFoT2JxOVJ3LUpscVFjcHRqLWRVXy0yWVdZV2xXMzVhdmRRejl5ZHcwa0swY00?oc=5",
+      "published_at": "2026-12-12T05:02:58Z",
+      "score": 89
     },
     {
       "id": "48a833ea9a9c322b",
@@ -56,14 +136,24 @@
       "score": 83
     },
     {
-      "id": "c2e38a832e60ee0e",
-      "category": "粒子物理",
-      "title": "质子电磁形状因数的观测和测量 |物理。莱特牧师。",
-      "text": "质子电磁形状因数的观测和测量 |物理。莱特牧师。",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aQUFOVC1UY1lsTXZ5UWxMZ3VoLTVLVHl6blpQUXQ5emdUaHE4eWRpMThIWnJ5X2R0M2xWeDZjNmZTNjV0U0l4akNpa3hGTmg0TWhWM3BuaG1GQ1FmMU9oeTZobEdEZw?oc=5",
-      "published_at": "2026-12-10T12:51:26Z",
-      "score": 90
+      "id": "e73ce446224645a1",
+      "category": "宇宙探索",
+      "title": "韦伯揭示了在其星系之前形成的黑洞",
+      "text": "韦伯揭示了在其星系之前形成的黑洞",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODV5ZWtrZ1MxVUp3WDY0YmpXYUQxWGQ2OGxCTDFmLXAxMzRWRDBXTHg0bm9va01EbHl0NVdhM1V2aTlmanp3QkhVTllMaEszSFBQQzJjN3hoMlNDbEJrWGdNN0lDQU5fcHI3dk4yYlpzUFdtQWNTVlpnUEJOMDh1eWxQenZkTFZiemhoeUQteW1vSENOZGg0ZkFQMHRLZjZtV2NJVTgtN2k0VGdwSkRpcnFHeHpubzFYcW1GZA?oc=5",
+      "published_at": "2026-12-10T23:13:48Z",
+      "score": 89
+    },
+    {
+      "id": "8a82d40d17f3be20",
+      "category": "宇宙探索",
+      "title": "韦伯和哈勃揭示了我们银河系形成的遗迹",
+      "text": "韦伯和哈勃揭示了我们银河系形成的遗迹",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGZtZGl5UXpLeWdHS3c4NUhEcnRLcEJjb3Z0dnkwNUlmUVl1NDFqTmFPLU13S2VlbWpwX2kxU1l6R19qbGYzZ1Nfa0NVVlBqLW5Ccy1pblZLTFMwRVlCVW53ZFJRdGkzbEp3cG4xeTlxLXNtSDY3cFlvUmdpbG9NTnp1MTM5Y2xxYXkxWkwybHpJNWNWeWs5bllURHA3ZnZfQmZVN0xyWGdwaW9hOV9xSlBwcWZxdmhxQUZhQzA2azA?oc=5",
+      "published_at": "2026-12-10T18:15:15Z",
+      "score": 83
     },
     {
       "id": "148a93dcd0e187a1",
@@ -86,6 +176,16 @@
       "score": 83
     },
     {
+      "id": "31174cdb74109ea0",
+      "category": "宇宙探索",
+      "title": "美国宇航局的欧罗巴快艇在前往木星冰冷卫星的途中拍摄地球图像",
+      "text": "美国宇航局的欧罗巴快艇在前往木星冰冷卫星的途中拍摄地球图像",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5",
+      "published_at": "2026-12-09T08:00:00Z",
+      "score": 89
+    },
+    {
       "id": "25f681c9bc4a291c",
       "category": "宇宙探索",
       "title": "美国宇航局钱德拉证实破纪录的超大质量黑洞对",
@@ -94,6 +194,26 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tc1ZsbXNEeUxmS05ZVDNxa3loVjYyZ05icU5JaWNWYVgwSTJVbnVJdDlTMzJFaHEtTHU5RkVKRWd1a2NucFZBbFlHdnE1a3BHclpB?oc=5",
       "published_at": "2026-12-08T08:00:00Z",
       "score": 90
+    },
+    {
+      "id": "38651f4b6423fb59",
+      "category": "宇宙探索",
+      "title": "帕洛马天文台黑尔望远镜发现美国宇航局的欧罗巴快艇",
+      "text": "帕洛马天文台黑尔望远镜发现美国宇航局的欧罗巴快艇",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVNHdUI4eUFWLUEtbDRGalF2LVVMMlR6bGNLNGhVQmp2ZDdwaHNmTVpOenFmSm81aGEteXdkZEcxbzRqaXRGbXpFRXBoTUdiVDY4MTZFMjZDWk5yV0JxcmJfeUlJc0pWTFBRWTNybkkxRlUzdGYwR0FIRE9IY05lRFRGSHpNNDRNeG42MDF0aUMtTEJBZUtTREFrNTVhQ0tVbENIMmFUbWhNRmR1?oc=5",
+      "published_at": "2026-12-08T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "230e46c0ea0cbef8",
+      "category": "宇宙探索",
+      "title": "罗马太空望远镜的第一批图像揭晓",
+      "text": "罗马太空望远镜的第一批图像揭晓",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2hyTmVfYmlaYnpxLWQtejJici14REpZSC1BeG1nY0lIWnR0RWdwLTUzRGl5N0tybkVBb0ZLUmE1TlJLQVB5MlJpaUdNeHl0SFJydWVjckVFdEJ0eWNIV0xkMzV0azdTQ0FoVHRPQ0JwcXZYRm4xczJwRnctZG5xSDBLazZPWTA0WFRackczMFd1TVhfYjQ3MnkzVWdYNmRUMnl5SEM2bW5RMXc?oc=5",
+      "published_at": "2026-12-08T08:00:00Z",
+      "score": 83
     },
     {
       "id": "1ef69fc7ac5ae882",
@@ -106,13 +226,23 @@
       "score": 83
     },
     {
-      "id": "0fa51be39fadcc76",
-      "category": "粒子物理",
-      "title": "太阳捕获对希格斯诺暗物质的强烈限制",
-      "text": "太阳捕获对希格斯诺暗物质的强烈限制",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tUFMxMmNaM0pYQXJsTHdCVWEzTDR4Qm56VUF3dWFoOWxtUEt5ZlVLX29NVHhoWUxaT0tKSnQxbG5DTjFONUYxQWl2WkowZnNEZFBCUVlwU09lTnVYWVZpbE5RM0g2QQ?oc=5",
-      "published_at": "2026-12-02T18:34:10Z",
+      "id": "b8e13a04967d8472",
+      "category": "宇宙探索",
+      "title": "XMM-牛顿绘制黑洞周围环境图",
+      "text": "XMM-牛顿绘制黑洞周围环境图",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWpaUU9hNmtQaThHN0VMNWxZWGVtakt3T3kxcFdlNmNOeVZHU21HWG56OXBnRXZIN3RmWjFGazlqT1ZXQjI5d05BeTQ0Sk1RaHZTUmxsUENJWUVpSFVkdkRwdUczeFQ1NFdsbmljTUtFaTRwQ3Q2cXFEQ2ZpOG96Yk1QSVd2ZEYwRXh4cWFyLXgybmc5bUFHbURvZk5wQjVkMHJN?oc=5",
+      "published_at": "2026-12-05T00:14:12Z",
+      "score": 83
+    },
+    {
+      "id": "31fadf16fd91a970",
+      "category": "宇宙探索",
+      "title": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
+      "text": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
+      "published_at": "2026-12-02T08:00:00Z",
       "score": 83
     },
     {
@@ -126,16 +256,6 @@
       "score": 89
     },
     {
-      "id": "18990d79e047cd49",
-      "category": "宇宙探索",
-      "title": "揭开美国宇航局罗马太空望远镜第一张图像的科学面纱",
-      "text": "揭开美国宇航局罗马太空望远镜第一张图像的科学面纱",
-      "source": "STScI",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWDF4QzhJSTFieHI1RjRQSFNTNTg0R1NYSkFvSzc0V2lzYkZkaWs0UlFGUjk2ZnFua2kydVgzOVRrNWlXQzZxQ1JNQ25oVVdCZUxMMEQ3Z01iWTZ2bzR4aFJuMHZqVmxmdHBuQktwYi0yd2JueVRFck1fVU14M0hpeFdfSFF2ZmNoLUM2THdreVZpR3ExOG9RejFRel9Cb0d0a3A1VE8yOVNiQzZySmtYNVMtUEtSRFYteWU5STgteW5qODdfbWRaM1o2QTlHVTRaNE5lSmk1MjdBVEhiYUI3UGxTd2x5MlZ6ak9WTHdvR2lTdVJPd2hoc1NaVlJCN3hhdmRqbmo2VDZaZEdiazRxYjR1NVYzdw?oc=5",
-      "published_at": "2026-12-01T01:17:55Z",
-      "score": 83
-    },
-    {
       "id": "4c03b2a5ba5ea35c",
       "category": "粒子物理",
       "title": "衰变的首次测量、动力学研究和轻子衰变普适性测试| 博士论文物理。莱特牧师。",
@@ -144,6 +264,16 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT0pBd3lPdGVUWDNvcTFxYzRjWExKeDFIaHR4UXJLd1N4OERkWVhUVTVnWlVaMGFuYTB6X3NTV0JmSlpEcXNMbmpBSlBLYmV6d2REcW5UZ0MwTmljMC01eWt6N0ZZUQ?oc=5",
       "published_at": "2026-11-25T08:00:00Z",
       "score": 97
+    },
+    {
+      "id": "b761f607b46b58ea",
+      "category": "宇宙探索",
+      "title": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
+      "text": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRGMnFiSWJWY0xTTFl2cjBLSmE2QkJCU3VNdHl6TnVSMWplV3l1TnFqZTdKZ0RlQ0xHWnZ3QU0zMF9jdzJwRGxTOWgxR1c5Y2RGTmJDNmk0ZXhFYlV2bHJuSFY3S1IxVVBKSDBVYm8wRVNXNzZsZ2tJemFvUEZzQnNsM09iMkstRzM1YmhaMk5ha3NnODYxQkRYU2trSGJlNEVQLTdheHllUjRvT3BNMUFqTjNPLXRRRkxUczhkSi1wVzcycUQxMWl1LXo3WFhQV00wc1BmQmVjaTZwLU5qeTV0TDJFUQ?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 89
     },
     {
       "id": "4e75a653631cf247",
@@ -196,6 +326,36 @@
       "score": 83
     },
     {
+      "id": "51677b459d01cc6d",
+      "category": "粒子物理",
+      "title": "电子离子对撞机 (EIC) |时事通讯 |新型 EIC 探测器的第一份采购合同完成",
+      "text": "电子离子对撞机 (EIC) |时事通讯 |新型 EIC 探测器的第一份采购合同完成",
+      "source": "Brookhaven National Laboratory",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnN1MxWXBNUEZPcXNCS0twZGtFeTdISzR5RHpHM3VXdnF3U0V6VVIzZzVLVjJkYkhnZFZmQUNQZjFwVzhZR0VoejhGUE9HREhHR1Vabkd2Y1d0M09md1hhTkFn?oc=5",
+      "published_at": "2026-11-15T16:23:56Z",
+      "score": 96
+    },
+    {
+      "id": "f7ec92e47ffaeb58",
+      "category": "粒子物理",
+      "title": "超级智能方法通过自身学习来挑选出重离子碰撞数据中的喷射信号",
+      "text": "超级智能方法通过自身学习来挑选出重离子碰撞数据中的喷射信号",
+      "source": "Brookhaven National Laboratory",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dVZ5LTIwSVZyYjBrSW5WRFd2aEpSbHpwSnFIUjVKZzk2d3NsOW9vX0xTc2EzbWFHSTE1VGd0VEllNnd1Z1p4azZTdW5rUjFPNFlqbW40aDdSUQ?oc=5",
+      "published_at": "2026-11-13T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "3e1a242b52f3a23f",
+      "category": "古生物学",
+      "title": "从化石燃料向核能和可再生能源的转变：来自日本的证据",
+      "text": "从化石燃料向核能和可再生能源的转变：来自日本的证据",
+      "source": "PLOS",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlhnbTFNSndrVzAyaFZJQ3NFQUxsbDk3cnBpdjhuY0JKZjAwMk1WbXVmbENMYWw4eVhBZC1TUmdIcm96OTBfeGtMeFBLcFlDSE1NXzNuRktQZVpLb2dyNnVuZ2JLV1dzSXdwc19DU0VGa0xBY1RQQXNSeVFHbW5OZDM4WWdCRjdVTUxTMzdzR0dsektoaTJWMw?oc=5",
+      "published_at": "2026-11-13T08:00:00Z",
+      "score": 83
+    },
+    {
       "id": "41bc743354d9be8f",
       "category": "古生物学",
       "title": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
@@ -208,12 +368,32 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
-      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
+      "text": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
       "score": 89
+    },
+    {
+      "id": "6f17505fc480d1fc",
+      "category": "宇宙探索",
+      "title": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
+      "text": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
+      "published_at": "2026-11-10T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "90e82e6ebd9328e3",
+      "category": "宇宙探索",
+      "title": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
+      "text": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
+      "published_at": "2026-11-05T08:00:00Z",
+      "score": 83
     },
     {
       "id": "749e0c11e05e761b",
@@ -266,26 +446,6 @@
       "score": 90
     },
     {
-      "id": "fdc9823de901a7e8",
-      "category": "宇宙探索",
-      "title": "研究发现银河系中心黑洞周围的气体富含金属",
-      "text": "研究发现银河系中心黑洞周围的气体富含金属",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3RScWx4MUdCdEdaNFc4eFZiUElCdHZMaXg3dnpCTUVjOFpvaVVKd21VdmU4WmNrSkRJaUxpSmJ6dzhERk5MWTdaZ3BtRmZ3Rk9PX3B6Mm5pb3d0bUNENlNfMlNOZkJqWmdRZnpvVEdKeXk4d0ZzVmU2ZkxSWl9GU0xXR1pXaW53d255R3NIa3ZsakI1QTlEOW9WaV9uUQ?oc=5",
-      "published_at": "2026-10-20T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "c172283fa26f4b8b",
-      "category": "宇宙探索",
-      "title": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
-      "text": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
-      "source": "ALMA Observatory",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXBmellaaUh0MWxaSHhzRTIxanFFVU13XzFtTmVvOVNKZFEwNU9TTWNGaktZTWtWdmFyMlVjSjBncDVFVmsybU52UDZIYWI1TWdfUHBCSldkcjZTX200U3lZQkdSWkNLMVh0b2MtaTBTcnJDNURCenlTRGtyXzBkNXd2LVl4Z1hUM1RjSW1kcjAweTBVTDNTa3RFZ25tc0luSzRnUW5uS3BEeWZmZVZRWHdUT3ZSNGhkeGc?oc=5",
-      "published_at": "2026-10-14T07:00:00Z",
-      "score": 83
-    },
-    {
       "id": "65e8a1146a356eb2",
       "category": "粒子物理",
       "title": "光束测试推动了未来圆形对撞机探测器技术的进步 – 主页",
@@ -314,16 +474,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVUgtNHYyQTBLMThtMW5FanlVdkdGTlJHcDR1LWw3VFRIMXNiVkV5SXpMZ0ItZlI2bi0yUC1xZXQyOTdqT2JyelctN2RqYVJaRUJNVVdVMGdpRXU4Q3UxaWVLSkpiMXhSVllic2RJYURXci1KMFE?oc=5",
       "published_at": "2026-10-05T07:00:00Z",
       "score": 83
-    },
-    {
-      "id": "3dca4b13fa57060f",
-      "category": "宇宙探索",
-      "title": "科学月期间：ALMA 敞开大门庆祝观测宇宙 15 周年",
-      "text": "科学月期间：ALMA 敞开大门庆祝观测宇宙 15 周年",
-      "source": "ALMA Observatory",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZEFRRkg1SE1mQmhSTVF3YWdXTlRJcjVXeTBCVkxON3YzSGN1OThFRkI4QlVjN3VSUUROcG9nR1BuUnFUMjI1LXZqWDZ0bE5waXM5TEhmbENlTzd4UEw3ZFJDdUgxaVItYVRpNlNzODFLTVRiVEJWNmk3eEdqbVd5dXd4RmlJNjREXzBycjlWQW02MzEzZFV3eVFyUm85MTVkTWJzaWh4QUJQMjduRVotX0dRYzlJOWllT2MtYU85QmI2UWtqTGlHelYtRWRlTUNhRmRSQVRR?oc=5",
-      "published_at": "2026-10-02T07:00:00Z",
-      "score": 89
     },
     {
       "id": "6187325b6e1eaaa7",
@@ -356,16 +506,6 @@
       "score": 89
     },
     {
-      "id": "1b041436bc61b51a",
-      "category": "宇宙探索",
-      "title": "史密森天体物理观测站从戈登和贝蒂摩尔基金会获得 360 万美元，用于推进下一代视界望远镜 |天体物理学中心|哈佛和史密森学会",
-      "text": "史密森天体物理观测站从戈登和贝蒂摩尔基金会获得 360 万美元，用于推进下一代视界望远镜 |天体物理学中心|哈佛和史密森学会",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYU93VW1NUUNzR3R3TEpoUGJLZFhweUpxcXR2X1dTQmx2WDRQc0ZxMjBQY2xrMUQ0NE0yaVhNcUF3QThHVE4yZDh6c0gxVUtyMnl6djh2emNEMkJqNVRUenpSOHJ5Zk15VFNrMVU5d1FLbWNqdWVyc3RvNE5tUU84X0d2d1FSVjNSSXI2bWFoUjNQbU83SjFfcVhQUGxpbGRuTjFka0dwZ0xhTG8xci1TcThpeVdWRVFPNUdKdXJfUDBTODA4TUpSakV3?oc=5",
-      "published_at": "2026-09-17T07:00:00Z",
-      "score": 83
-    },
-    {
       "id": "4165efc49ab77da0",
       "category": "粒子物理",
       "title": "使用 IceCube DeepCore 搜索稳态中微子发射",
@@ -373,16 +513,6 @@
       "source": "IceCube Neutrino Observatory",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHFlelN1OFFlUlo1WU1JTGotcmtja3pVRnROMTF3dElxa3BVRF9fYjI4Ylo5ZnJlOEpQS2VGemN6SkN6YTNOa2JoX2NjbWktcWh3WUpXOGNQZW1aV1JOZVBTMHpQbFE4SG15M1k4bzd2ZmpsUm9nUmxwM2xlNU11NGR3RXNjOUhvVFJCdEdBWXdvRWpYWFRrbndTcWJwVGszSURsQ1gzU0hYVC1YVFYwR3p3?oc=5",
       "published_at": "2026-09-15T07:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "0d76b9d308fae3b0",
-      "category": "宇宙探索",
-      "title": "新研究揭示了黑洞活动塑造附近星系的常见模式",
-      "text": "新研究揭示了黑洞活动塑造附近星系的常见模式",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHEzUXgxMHF6NlFWSVNlNEl5eWZNUU9ydWpvNldUQzEwYWk1SEtrTWVzU0lWYXBKUlhCWFNJX0Vfc3FucHJibXJHNll6SGJoWjZEV056bWtuY2g3U3FweVpES3dVRUdzc2VIcHJRVnFfTXgyWl92TlEzaFhPLXE0XzRZN2xlZnBDWmJHdWJXaGF5SzN6QzF2TjNUM184eHFxVWt6MlhKQkhLcnNLSXc?oc=5",
-      "published_at": "2026-09-13T07:00:00Z",
       "score": 83
     },
     {
@@ -406,26 +536,6 @@
       "score": 83
     },
     {
-      "id": "3fdcf5b6d435a1b9",
-      "category": "宇宙探索",
-      "title": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
-      "text": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
-      "source": "Eso.org",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DalZDUVBjSjhldHA0SzNrX00weW9oWXJfUEpsdTZpUGhTaVYzSGQtb3A0UGFMZ0Z0N0xFTmFDcl9vU1Q5U0xWNzRzUmtHUDEwUjkyNk9GM1VvMk1KbF9z?oc=5",
-      "published_at": "2026-09-03T07:00:00Z",
-      "score": 90
-    },
-    {
-      "id": "seed-esa-bepicolombo-20260903",
-      "category": "宇宙探索",
-      "title": "BepiColombo完成推进模块分离，进入水星抵达阶段",
-      "text": "ESA确认BepiColombo水星转移模块已于2026年9月3日成功分离；任务计划在2026年12月把两艘探测器送入水星轨道。",
-      "source": "ESA",
-      "url": "https://www.esa.int/Enabling_Support/Operations/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success",
-      "published_at": "2026-09-03T00:00:00Z",
-      "score": 82
-    },
-    {
       "id": "e4ce3638e64a8e15",
       "category": "粒子物理",
       "title": "LZ在寻找暗物质方面看到了令人惊讶的结果",
@@ -444,6 +554,16 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRFZsRG1hejlQUDlyck1BYTZ1eUVydTZiRkdlVTRLZk5uU1B3MWU1OTNPN19oSGZINnZJUWhpV1piY0h3VUhwT3lub21wRGozUDVNZlNERWUzYWd1?oc=5",
       "published_at": "2026-08-25T17:33:06Z",
       "score": 99
+    },
+    {
+      "id": "dd83e4094d538222",
+      "category": "粒子物理",
+      "title": "Muon g-2 实验对 Mu 子的禁忌性质提出了新的限制",
+      "text": "Muon g-2 实验对 Mu 子的禁忌性质提出了新的限制",
+      "source": "Brookhaven National Laboratory",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95SDdySE9FczFYT0lSN1V4Rk5hdURWckJsUi1LQXc1U01lVVk4NVpsckhZc3M3ZlRsdVI3aWRzSHpPX3czZmwzcm15Z19kS3V2ak1pR2ZsdWZVQQ?oc=5",
+      "published_at": "2026-08-19T09:01:29Z",
+      "score": 83
     }
   ]
 }
