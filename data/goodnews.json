@@ -1,10 +1,340 @@
 {
-  "updated_at": "2026-12-21T02:00:52.515533Z",
-  "count": 2,
-  "auto_count": 0,
+  "updated_at": "2026-12-21T08:41:16.774905Z",
+  "count": 44,
+  "auto_count": 45,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "13358c8ae805d88b",
+      "category": "粒子物理",
+      "title": "D+ → K*(892)0μ+νμ 衰变首次测量的补充材料、轻子宇宙动力学研究和测试",
+      "text": "D+ → K*(892)0μ+νμ 衰变首次测量的补充材料、轻子宇宙动力学研究和测试",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9STE1vX1FCQWNZcFFlSmtsWXlSVHlKTDREaTlSMmw5M2h2QVF5MnRVRkJHVk1LTEdueUVPSzlSbFVlcDl4QmZvblZUX3UwSnhKRVZvLVk4b1JEbkF4Zy1NcldpSDFQWEJyNC1FdUVJRjZCbXhvWHJVTA?oc=5",
+      "published_at": "2026-12-20T01:37:41Z",
+      "score": 99
+    },
+    {
+      "id": "25c4b4fd051dccb8",
+      "category": "粒子物理",
+      "title": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
+      "text": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBQZ0xHRlhtc0d1ZlJIODZ2S0U1UkRSczNPbmxORGs4UkxuWWV0NzlBUTZ6Ry16YjFwZmN3d3VLZW1ObFlERGZBTnVYZ3c3bW5DOW53Tndjb3hpWmszRmFNMk1rNTFWSmlMV2o3M0NFalM3SEVITGNhdXNLOGptQlhCZ1hUZGhWdWhXVktzX0NGeW9HX2RuUkVqRQ?oc=5",
+      "published_at": "2026-12-19T10:07:57Z",
+      "score": 83
+    },
+    {
+      "id": "1ce8bcf343fb7776",
+      "category": "宇宙探索",
+      "title": "美国国家航空航天局 (NASA) 的罗马太空望远镜下周将发布第一张图像——您可以领取像素！",
+      "text": "美国国家航空航天局 (NASA) 的罗马太空望远镜下周将发布第一张图像——您可以领取像素！",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUhhcENmaFhUMFlVcHlnd3RBMi0tZUZxbVRaX2ZqU1JQOHR5QlU1YnZVVlRQWXplUjBnc1RRUXV6MGNCTDI1UldRSHRsc1RSUmZvbldSWWNZWXJBaTV4UUJqc2hkZTRUOXhVV3EyN1YwNXpRcHJDcUx6N3huaUZhd0tyTlhKbXpFaXBHRlJ2Rko2ZzZJaXJJaVp5YmI2S3VMOFl1cldfTUlkVDhlRTJCRFpFUk1fandpSEE?oc=5",
+      "published_at": "2026-12-16T21:08:26Z",
+      "score": 83
+    },
+    {
+      "id": "48a833ea9a9c322b",
+      "category": "粒子物理",
+      "title": "测量质子-质子碰撞中对射流内部胶子极化敏感的角相关性",
+      "text": "测量质子-质子碰撞中对射流内部胶子极化敏感的角相关性",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81N244YjdPSmItUjdPTVBtck15djJfZDVobFd0bzBQN2tqV3hLWXJ5Sk14VlpKM0pSdGdyYndEanUxR0E0endwcEhwUmNxZDM3SUVtVjZLSUtTMkpzeVEzUkFvVHYtQQ?oc=5",
+      "published_at": "2026-12-11T23:49:01Z",
+      "score": 96
+    },
+    {
+      "id": "c9caedcc97976408",
+      "category": "宇宙探索",
+      "title": "ALMA 在已知最年轻的“死亡”星系周围发现了气体",
+      "text": "ALMA 在已知最年轻的“死亡”星系周围发现了气体",
+      "source": "ALMA Observatory",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkJOc05Mc08xYlU3eHVsLUpuYmRDYkZ4MEhBRk9mdDFPai0xVl9WTTA3U0NIRU9KTTRDSEo1NUY2Rmk1UlBqSlpCaE8yMlRDbU1BanVxYTlCNGxzczFtSnZpcG82WVBLRmpTaW9pZUNrTXFGU3FsTm9yVXdBLUlQT2Vfd3FBUTM1aDhNTm5BNHlmODFvdjJqQ1hCdktaX1k?oc=5",
+      "published_at": "2026-12-11T12:53:56Z",
+      "score": 83
+    },
+    {
+      "id": "c2e38a832e60ee0e",
+      "category": "粒子物理",
+      "title": "质子电磁形状因数的观测和测量 |物理。莱特牧师。",
+      "text": "质子电磁形状因数的观测和测量 |物理。莱特牧师。",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aQUFOVC1UY1lsTXZ5UWxMZ3VoLTVLVHl6blpQUXQ5emdUaHE4eWRpMThIWnJ5X2R0M2xWeDZjNmZTNjV0U0l4akNpa3hGTmg0TWhWM3BuaG1GQ1FmMU9oeTZobEdEZw?oc=5",
+      "published_at": "2026-12-10T12:51:26Z",
+      "score": 90
+    },
+    {
+      "id": "148a93dcd0e187a1",
+      "category": "古生物学",
+      "title": "史密森尼科学家在 2.7 亿年前爬行动物祖先的头骨中发现了陆生动物在空气中听觉的最早化石证据",
+      "text": "史密森尼科学家在 2.7 亿年前爬行动物祖先的头骨中发现了陆生动物在空气中听觉的最早化石证据",
+      "source": "Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUZGNi1kUEsyampDMmxzc0ZXTWNWTldrVlRNZDRHNlpqcTUyUHZBYVhfaXRSUzZzVEZYWXhLc0I5RF81UlliZ291NXlWbGwxdU1fcHFqVGRrUjk4N3k2YUpoYUc3WjJnVUZCMG8wV2tqdVd6a1VfZUxlcHEzZUE5NXBERDhHTXowY2FoMU5iekpIczBLY2QzY1N5Z1dqcm9EUlRHLW9rbEVXTWxSMVZZLVN4T0tJVGs?oc=5",
+      "published_at": "2026-12-10T08:00:00Z",
+      "score": 99
+    },
+    {
+      "id": "ddcd2977830e76ea",
+      "category": "宇宙探索",
+      "title": "在最年轻的“死亡”星系中发现的气体加深了宇宙之谜",
+      "text": "在最年轻的“死亡”星系中发现的气体加深了宇宙之谜",
+      "source": "Eso.org",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRmtNOUR0eUdYalk0STJ1ckhPVF9DVnBTYTBYTEl0M3hZeTItdTc5U0UzLTc0OEZFYTM1Z3VSUzk0SGJPcFBHaGhMSlg4MmEwaGc?oc=5",
+      "published_at": "2026-12-10T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "25f681c9bc4a291c",
+      "category": "宇宙探索",
+      "title": "美国宇航局钱德拉证实破纪录的超大质量黑洞对",
+      "text": "美国宇航局钱德拉证实破纪录的超大质量黑洞对",
+      "source": "Harvard University",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tc1ZsbXNEeUxmS05ZVDNxa3loVjYyZ05icU5JaWNWYVgwSTJVbnVJdDlTMzJFaHEtTHU5RkVKRWd1a2NucFZBbFlHdnE1a3BHclpB?oc=5",
+      "published_at": "2026-12-08T08:00:00Z",
+      "score": 90
+    },
+    {
+      "id": "1ef69fc7ac5ae882",
+      "category": "宇宙探索",
+      "title": "美国宇航局发布南希·格雷斯·罗马太空望远镜的第一张图像",
+      "text": "美国宇航局发布南希·格雷斯·罗马太空望远镜的第一张图像",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3FuZC1XakJ1XzB4SERMeUtqakZVS2FVblZfaGVQYnBUSWZHNVZvdkVsRS0zVFloY25BSnJ1bVZ3OWZNNVYzTTdrVWZoLVJsN0RXcDVsZEU0aFZhcG9fM19ndEJ1TnZIUDNlM0dlX2hNSW82RGZNVWV1MFl2NDhFb0NUOFF5Q2x2cThtSkx3WWF0WXdPX0t4ZXdXb1o4V0o3Vnc?oc=5",
+      "published_at": "2026-12-07T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "0fa51be39fadcc76",
+      "category": "粒子物理",
+      "title": "太阳捕获对希格斯诺暗物质的强烈限制",
+      "text": "太阳捕获对希格斯诺暗物质的强烈限制",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tUFMxMmNaM0pYQXJsTHdCVWEzTDR4Qm56VUF3dWFoOWxtUEt5ZlVLX29NVHhoWUxaT0tKSnQxbG5DTjFONUYxQWl2WkowZnNEZFBCUVlwU09lTnVYWVZpbE5RM0g2QQ?oc=5",
+      "published_at": "2026-12-02T18:34:10Z",
+      "score": 83
+    },
+    {
+      "id": "503f47a424b1d3d3",
+      "category": "粒子物理",
+      "title": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
+      "text": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnMGU5SFdHdC1sR0tBWVJFeHkycVVNUWJoNEZhR3J3c3dndE5RQXZpdGsyZmxoX05OWm52UDhzeHNaOVpSSjdnNkktbW5EUDZOQndZanU5b0tkb2JDZkxSS0xxWThkQQ?oc=5",
+      "published_at": "2026-12-01T08:00:00Z",
+      "score": 89
+    },
+    {
+      "id": "18990d79e047cd49",
+      "category": "宇宙探索",
+      "title": "揭开美国宇航局罗马太空望远镜第一张图像的科学面纱",
+      "text": "揭开美国宇航局罗马太空望远镜第一张图像的科学面纱",
+      "source": "STScI",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWDF4QzhJSTFieHI1RjRQSFNTNTg0R1NYSkFvSzc0V2lzYkZkaWs0UlFGUjk2ZnFua2kydVgzOVRrNWlXQzZxQ1JNQ25oVVdCZUxMMEQ3Z01iWTZ2bzR4aFJuMHZqVmxmdHBuQktwYi0yd2JueVRFck1fVU14M0hpeFdfSFF2ZmNoLUM2THdreVZpR3ExOG9RejFRel9Cb0d0a3A1VE8yOVNiQzZySmtYNVMtUEtSRFYteWU5STgteW5qODdfbWRaM1o2QTlHVTRaNE5lSmk1MjdBVEhiYUI3UGxTd2x5MlZ6ak9WTHdvR2lTdVJPd2hoc1NaVlJCN3hhdmRqbmo2VDZaZEdiazRxYjR1NVYzdw?oc=5",
+      "published_at": "2026-12-01T01:17:55Z",
+      "score": 83
+    },
+    {
+      "id": "4c03b2a5ba5ea35c",
+      "category": "粒子物理",
+      "title": "衰变的首次测量、动力学研究和轻子衰变普适性测试| 博士论文物理。莱特牧师。",
+      "text": "衰变的首次测量、动力学研究和轻子衰变普适性测试| 博士论文物理。莱特牧师。",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT0pBd3lPdGVUWDNvcTFxYzRjWExKeDFIaHR4UXJLd1N4OERkWVhUVTVnWlVaMGFuYTB6X3NTV0JmSlpEcXNMbmpBSlBLYmV6d2REcW5UZ0MwTmljMC01eWt6N0ZZUQ?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 97
+    },
+    {
+      "id": "4e75a653631cf247",
+      "category": "宇宙探索",
+      "title": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
+      "text": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
+      "source": "STScI",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90cDNTd1kzcHdiclBKcXRxQmZ1UWpSN2l0QlVuZ2NVek9zS3V4YmpWb1owVFBpV05zam9xcnNOdUUzbmxIQXBfM0h5SU15TFhLVGVXbC1pZGZzenJHdjQ3WlpJTEtTT0JYZzRKMlpGSEk?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 89
+    },
+    {
+      "id": "b248a415fa1ceaf4",
+      "category": "粒子物理",
+      "title": "费米实验室领导的团队为粒子探测器打造超快“秒表”",
+      "text": "费米实验室领导的团队为粒子探测器打造超快“秒表”",
+      "source": "Fermilab",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
+      "published_at": "2026-11-24T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "f43c654d9a7335f8",
+      "category": "粒子物理",
+      "title": "PandaX-4T Run 2 数据首次表明低能太阳中微子电子散射",
+      "text": "PandaX-4T Run 2 数据首次表明低能太阳中微子电子散射",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVkplWmlTTnJFZGNtSWFXaEEtYkotQUJoOVM5Mlduc2JVVVdVRVdBQmZOV0FlaUZSOFVaVFhjd0p3N3pMY1FnNkdNcmtxaGstTE1YME80aHllTVJxUGdKNGNjN0ViUQ?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "958e8b069bd7adbe",
+      "category": "粒子物理",
+      "title": "改进对μ子电偶极矩的直接限制",
+      "text": "改进对μ子电偶极矩的直接限制",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUVA0dDV2c3BxQTJQTW9vTlNqcFZTU3ZWbEhuNGtTVU9yTzYtcEFKbno5SldvOFNUZk9na1NIcWZ5SDktVkNfUVluS1JGMmpOVDZZTFI4Q3ZJM0RxZHBsUG8yeFlxdw?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "6b6654147c0de29b",
+      "category": "古生物学",
+      "title": "东亚大陆中更新世晚期直立人的证据",
+      "text": "东亚大陆中更新世晚期直立人的证据",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWWVUVzRFQmMzWEJrdVNMTklnaVJfU2NtU3J1LWxIUDU2Z3ZVZWlQNGFMb0tCU1RjcUVoZTZYZ0pFd3gyTlJBZ2hFbFI2am9laExRUUtaelJESld4T2Rr?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "41bc743354d9be8f",
+      "category": "古生物学",
+      "title": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
+      "text": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
+      "source": "PLOS",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BZ3pmS1RLYlF4NVdRMmNkdkM2dUZpS0hDb2tQaktkV3FGeG5UWnVuMU9hS1FWSGtqWHZvb29Ea3FudWNDOGdXU0FaTm5VN0RzakNGRS1wX2tXWXdBRi1nOThaZk5qQk5wSC1hak96ZXVvUDdERzJRV0xPdUdiUQ?oc=5",
+      "published_at": "2026-11-12T19:05:16Z",
+      "score": 83
+    },
+    {
+      "id": "75a0b609eeffd7e5",
+      "category": "古生物学",
+      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "source": "royalsocietypublishing.org",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
+      "published_at": "2026-11-11T08:00:00Z",
+      "score": 89
+    },
+    {
+      "id": "749e0c11e05e761b",
+      "category": "粒子物理",
+      "title": "LHCb 发现了百亿分之一粒子衰变的证据 – 家",
+      "text": "LHCb 发现了百亿分之一粒子衰变的证据 – 家",
+      "source": "CERN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNTWmx0TnUwZzdobjloZG10WE5UWkJ4aW5wcXdyY3A0YUt1elU3Sm9YNE1jUkJGc0JaNlVJdWVoRUJ6RWtCZE1aNHBMZlFnbmFVUjYwM1RJNzJjSnJNTVBBQnNjLTl1LV9YcFR2YjhvNU1mRWYwWkd4azhrVHMtUg?oc=5",
+      "published_at": "2026-11-03T08:00:00Z",
+      "score": 90
+    },
+    {
+      "id": "edbfd352ed93d459",
+      "category": "粒子物理",
+      "title": "使用 ALPSII 进行任意光粒子搜索：第一个科学结果",
+      "text": "使用 ALPSII 进行任意光粒子搜索：第一个科学结果",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tVTBLMzZzNG5hVTJvU1QxSzRTSDJfbmRodi1QUzFzR0tnZFZCaVZaSjBXdG9ib3lILUhOOVJ0TWFzVkJhTi1BaldmNXZ5M3hKVEVlQTFWcnlfNHU5bUtpVGZYc1gtQQ?oc=5",
+      "published_at": "2026-11-02T08:00:00Z",
+      "score": 97
+    },
+    {
+      "id": "05ce6c30dde0f3ef",
+      "category": "粒子物理",
+      "title": "SBND 合作发布首个中微子结果",
+      "text": "SBND 合作发布首个中微子结果",
+      "source": "Fermilab",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbVpGQlhMbXU5VC1FTUNRbFJoLV9RNTdjTmJNTXQzUElKQ2tRQldWVHZHY1dJbDM1RElhZjlSdk1KMER6eFBIREpZMGV1MkFUUFU0ZDRCN09KYzdBYTlqWFFFUHN0NVpFRlZUUEQ5S2lhLUJrS0ZybklwZlJObE1LLW9lcWF0RlU0M3VodnJB?oc=5",
+      "published_at": "2026-10-30T07:00:00Z",
+      "score": 90
+    },
+    {
+      "id": "160c7525ebcf0784",
+      "category": "粒子物理",
+      "title": "II型跷跷板模型对撞机搜索的鲁棒性",
+      "text": "II型跷跷板模型对撞机搜索的鲁棒性",
+      "source": "DESY",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV3lxSDhqWUJ5bTIzeWZoX0xPM0JDZHNVTUhJbVp3SmVPbENwTjR1di0yNGVyR2VIcVc0cmg3X0FYOTEwOWlMbkdwODJBZm0yNFNEaWxWMzQ4QkJXcHZUQS1PbWpMaVc5VjJmaFNMTUFzaVJENk92T3p6U3p4TmRlOA?oc=5",
+      "published_at": "2026-10-30T03:43:05Z",
+      "score": 83
+    },
+    {
+      "id": "dfe5b9c855704f7d",
+      "category": "古生物学",
+      "title": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
+      "text": "高分辨率古生物组重建突出了支撑全球陆地脊椎动物多样性的生态和历史动态",
+      "source": "PLOS",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
+      "published_at": "2026-10-23T18:29:53Z",
+      "score": 90
+    },
+    {
+      "id": "fdc9823de901a7e8",
+      "category": "宇宙探索",
+      "title": "研究发现银河系中心黑洞周围的气体富含金属",
+      "text": "研究发现银河系中心黑洞周围的气体富含金属",
+      "source": "Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3RScWx4MUdCdEdaNFc4eFZiUElCdHZMaXg3dnpCTUVjOFpvaVVKd21VdmU4WmNrSkRJaUxpSmJ6dzhERk5MWTdaZ3BtRmZ3Rk9PX3B6Mm5pb3d0bUNENlNfMlNOZkJqWmdRZnpvVEdKeXk4d0ZzVmU2ZkxSWl9GU0xXR1pXaW53d255R3NIa3ZsakI1QTlEOW9WaV9uUQ?oc=5",
+      "published_at": "2026-10-20T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "c172283fa26f4b8b",
+      "category": "宇宙探索",
+      "title": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
+      "text": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
+      "source": "ALMA Observatory",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXBmellaaUh0MWxaSHhzRTIxanFFVU13XzFtTmVvOVNKZFEwNU9TTWNGaktZTWtWdmFyMlVjSjBncDVFVmsybU52UDZIYWI1TWdfUHBCSldkcjZTX200U3lZQkdSWkNLMVh0b2MtaTBTcnJDNURCenlTRGtyXzBkNXd2LVl4Z1hUM1RjSW1kcjAweTBVTDNTa3RFZ25tc0luSzRnUW5uS3BEeWZmZVZRWHdUT3ZSNGhkeGc?oc=5",
+      "published_at": "2026-10-14T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "65e8a1146a356eb2",
+      "category": "粒子物理",
+      "title": "光束测试推动了未来圆形对撞机探测器技术的进步 – 主页",
+      "text": "光束测试推动了未来圆形对撞机探测器技术的进步 – 主页",
+      "source": "CERN",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3UwZmZLai0xb2I1S0dhZkU0SWhIcVNzV2l0QVRrclM1N0w5NmdPRnJKQ2FLUGVPYWYyYXlvN0hIdV92UzA0OTFIdHltLUo5Q1A1cDEyZ2ZHQklNTnc2azRTaVU0anpzTmM3RmVIS0hmcUNXYTJhNUZNa1ZGQjdlSWtJcDVzQUJTSXlRc2l1bmlaQXBVd19rekZpTkZfNEV2Yl9sRQ?oc=5",
+      "published_at": "2026-10-07T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "4a986067bda1f3f9",
+      "category": "古生物学",
+      "title": "侏罗纪巨型猎人：最早的双普拉亚目及其对六足动物身体模式进化的影响",
+      "text": "侏罗纪巨型猎人：最早的双普拉亚目及其对六足动物身体模式进化的影响",
+      "source": "royalsocietypublishing.org",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS3BxRTZBSXF2VFRPbW5wa0NhRVFSeTF2ZGNjZDNuSjhMODlOMlhyV0VHaExnZ2dicF9OYmhBRlNYZDA1dERzY243ZGllNlBwX1hTWTVvVGg1Ni1acEItZnkteEFpellvNjlJTzd6QkszNnp4MFdJX3ZfYWJkbnZ2VlVMMnh2cktoTzNodFVrNHFSUll6WGRMS1NNREctNm1ReVFaeE85Z2IwdlR1R3ZzOHVTY2tmMWptTTR3Qmc1OA?oc=5",
+      "published_at": "2026-10-07T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "691aa25415ad83d2",
+      "category": "古生物学",
+      "title": "古代基因组揭示了亚洲中纬度地区一种已灭绝的牛物种：当代生物学",
+      "text": "古代基因组揭示了亚洲中纬度地区一种已灭绝的牛物种：当代生物学",
+      "source": "Cell Press",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVUgtNHYyQTBLMThtMW5FanlVdkdGTlJHcDR1LWw3VFRIMXNiVkV5SXpMZ0ItZlI2bi0yUC1xZXQyOTdqT2JyelctN2RqYVJaRUJNVVdVMGdpRXU4Q3UxaWVLSkpiMXhSVllic2RJYURXci1KMFE?oc=5",
+      "published_at": "2026-10-05T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "3dca4b13fa57060f",
+      "category": "宇宙探索",
+      "title": "科学月期间：ALMA 敞开大门庆祝观测宇宙 15 周年",
+      "text": "科学月期间：ALMA 敞开大门庆祝观测宇宙 15 周年",
+      "source": "ALMA Observatory",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZEFRRkg1SE1mQmhSTVF3YWdXTlRJcjVXeTBCVkxON3YzSGN1OThFRkI4QlVjN3VSUUROcG9nR1BuUnFUMjI1LXZqWDZ0bE5waXM5TEhmbENlTzd4UEw3ZFJDdUgxaVItYVRpNlNzODFLTVRiVEJWNmk3eEdqbVd5dXd4RmlJNjREXzBycjlWQW02MzEzZFV3eVFyUm85MTVkTWJzaWh4QUJQMjduRVotX0dRYzlJOWllT2MtYU85QmI2UWtqTGlHelYtRWRlTUNhRmRSQVRR?oc=5",
+      "published_at": "2026-10-02T07:00:00Z",
+      "score": 89
+    },
+    {
+      "id": "6187325b6e1eaaa7",
+      "category": "粒子物理",
+      "title": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
+      "text": "在电子离子对撞机上制动质子：从看不见的介子衰变到新的物理搜索",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBad1diZ25MNVNKMHp4WklQekxLU25EMjZIbHVxYzhMd1FVTVJITFc2cVZWb0Y3Wk9yU2ZuWTRrRlRqSDRnYllPZHFub2Q3QnpuVW9pbWNFcGtHZ3lRVTB5QkVqUkJsUQ?oc=5",
+      "published_at": "2026-09-24T06:59:52Z",
+      "score": 96
+    },
     {
       "id": "seed-nasa-prima-20260923",
       "category": "宇宙探索",
@@ -16,6 +346,76 @@
       "score": 78
     },
     {
+      "id": "ba83eaa321aa8de2",
+      "category": "粒子物理",
+      "title": "具有胶子辐射效应的强子碰撞中完全魅力四夸克的产生",
+      "text": "具有胶子辐射效应的强子碰撞中完全魅力四夸克的产生",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ndDJQVlo5d3ZUUjJpR1BRSkVBYlBfQUlibS0ycDV2WUI5Z0RBVFBxeUFPT2lROFNCcVhLRktJR0Q0VTF4VlBNb2Yxb0dzeElidEdGRHhGVjdCRXkyODBtRDd1MFpBZw?oc=5",
+      "published_at": "2026-09-21T17:05:34Z",
+      "score": 89
+    },
+    {
+      "id": "1b041436bc61b51a",
+      "category": "宇宙探索",
+      "title": "史密森天体物理观测站从戈登和贝蒂摩尔基金会获得 360 万美元，用于推进下一代视界望远镜 |天体物理学中心|哈佛和史密森学会",
+      "text": "史密森天体物理观测站从戈登和贝蒂摩尔基金会获得 360 万美元，用于推进下一代视界望远镜 |天体物理学中心|哈佛和史密森学会",
+      "source": "Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYU93VW1NUUNzR3R3TEpoUGJLZFhweUpxcXR2X1dTQmx2WDRQc0ZxMjBQY2xrMUQ0NE0yaVhNcUF3QThHVE4yZDh6c0gxVUtyMnl6djh2emNEMkJqNVRUenpSOHJ5Zk15VFNrMVU5d1FLbWNqdWVyc3RvNE5tUU84X0d2d1FSVjNSSXI2bWFoUjNQbU83SjFfcVhQUGxpbGRuTjFka0dwZ0xhTG8xci1TcThpeVdWRVFPNUdKdXJfUDBTODA4TUpSakV3?oc=5",
+      "published_at": "2026-09-17T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "4165efc49ab77da0",
+      "category": "粒子物理",
+      "title": "使用 IceCube DeepCore 搜索稳态中微子发射",
+      "text": "使用 IceCube DeepCore 搜索稳态中微子发射",
+      "source": "IceCube Neutrino Observatory",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHFlelN1OFFlUlo1WU1JTGotcmtja3pVRnROMTF3dElxa3BVRF9fYjI4Ylo5ZnJlOEpQS2VGemN6SkN6YTNOa2JoX2NjbWktcWh3WUpXOGNQZW1aV1JOZVBTMHpQbFE4SG15M1k4bzd2ZmpsUm9nUmxwM2xlNU11NGR3RXNjOUhvVFJCdEdBWXdvRWpYWFRrbndTcWJwVGszSURsQ1gzU0hYVC1YVFYwR3p3?oc=5",
+      "published_at": "2026-09-15T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "0d76b9d308fae3b0",
+      "category": "宇宙探索",
+      "title": "新研究揭示了黑洞活动塑造附近星系的常见模式",
+      "text": "新研究揭示了黑洞活动塑造附近星系的常见模式",
+      "source": "Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHEzUXgxMHF6NlFWSVNlNEl5eWZNUU9ydWpvNldUQzEwYWk1SEtrTWVzU0lWYXBKUlhCWFNJX0Vfc3FucHJibXJHNll6SGJoWjZEV056bWtuY2g3U3FweVpES3dVRUdzc2VIcHJRVnFfTXgyWl92TlEzaFhPLXE0XzRZN2xlZnBDWmJHdWJXaGF5SzN6QzF2TjNUM184eHFxVWt6MlhKQkhLcnNLSXc?oc=5",
+      "published_at": "2026-09-13T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "fa606acd3c8de1b5",
+      "category": "古生物学",
+      "title": "蜥脚类恐龙皮肤的颜色。评论：“化石黑素体揭示了蜥脚类恐龙的颜色图案”（2025 年），作者：Gallagher 等人。",
+      "text": "蜥脚类恐龙皮肤的颜色。评论：“化石黑素体揭示了蜥脚类恐龙的颜色图案”（2025 年），作者：Gallagher 等人。",
+      "source": "royalsocietypublishing.org",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0ptc1BnTzVuMVQ4SDZKRGp3eFFIb0xfMXdfZGNTYWJKVFAwWDgyYmV0amdVeXViYWFvM19IMXFYZGJXdTJTNS1BYkM3eXY4ajZUWUFLd2dsVXBlOGdzeGFRdVJQNjFyREUyVkxRWExTT1hqOWhMT3hZSGVURE95QTJ4aW10UGZGaHZlMjVkVTJWNzJ0RmI0LXZKdWZzNXN5SGpES2JQYkJUY0ZmRDNlRA?oc=5",
+      "published_at": "2026-09-09T07:00:00Z",
+      "score": 95
+    },
+    {
+      "id": "703c0b563fef4786",
+      "category": "粒子物理",
+      "title": "寻找潮汐破坏事件中的中微子排放",
+      "text": "寻找潮汐破坏事件中的中微子排放",
+      "source": "IceCube Neutrino Observatory",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVpKeTZCZWlfY1RMRGVRTENFbFYxaGJHTlZibU45VElrTnVoeWtVQS0ycnF1RlpLUWtqN3NtbXRhb3RlVDNWenlMQTlidy1KR0x1Skl6ckl5YUFqMG9YdlJ6NnpFQ1R3OFFxYTlMWFVDMWJ1QWlCU1RTU3JkaXhtS0xBVVFuY0xhOHJyS29aLVdVdm5RSUozam8xS2lwdGJldkFYTVdJUm0?oc=5",
+      "published_at": "2026-09-09T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "3fdcf5b6d435a1b9",
+      "category": "宇宙探索",
+      "title": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
+      "text": "揭示隐藏的恒星和星系：甚大望远镜的新型 MOONS 仪器进行首次观测",
+      "source": "Eso.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DalZDUVBjSjhldHA0SzNrX00weW9oWXJfUEpsdTZpUGhTaVYzSGQtb3A0UGFMZ0Z0N0xFTmFDcl9vU1Q5U0xWNzRzUmtHUDEwUjkyNk9GM1VvMk1KbF9z?oc=5",
+      "published_at": "2026-09-03T07:00:00Z",
+      "score": 90
+    },
+    {
       "id": "seed-esa-bepicolombo-20260903",
       "category": "宇宙探索",
       "title": "BepiColombo完成推进模块分离，进入水星抵达阶段",
@@ -24,6 +424,26 @@
       "url": "https://www.esa.int/Enabling_Support/Operations/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success",
       "published_at": "2026-09-03T00:00:00Z",
       "score": 82
+    },
+    {
+      "id": "e4ce3638e64a8e15",
+      "category": "粒子物理",
+      "title": "LZ在寻找暗物质方面看到了令人惊讶的结果",
+      "text": "LZ在寻找暗物质方面看到了令人惊讶的结果",
+      "source": "SLAC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFZmdWRXV0RxaDB2VjdWNWZJeXZoWllQYXpWWUhYaVJHQmQ4UktPcklyMHN6eWtPbW9xbHFQTklKTnEwbGNJZmlIaGJLYkR3OXlsdnNKREVlSWg3dlZkTmZzWndIS01KdXRtTV81a0dyOXhSVVZpS05xdG9XTy1IRktEeTd5WC1iLTNHSjR4Qk80ZGxOaVE?oc=5",
+      "published_at": "2026-09-01T07:00:00Z",
+      "score": 90
+    },
+    {
+      "id": "036f9d6cfb5779ba",
+      "category": "古生物学",
+      "title": "灭绝音景的重建揭示了侏罗纪的超声波通信",
+      "text": "灭绝音景的重建揭示了侏罗纪的超声波通信",
+      "source": "PNAS",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRFZsRG1hejlQUDlyck1BYTZ1eUVydTZiRkdlVTRLZk5uU1B3MWU1OTNPN19oSGZINnZJUWhpV1piY0h3VUhwT3lub21wRGozUDVNZlNERWUzYWd1?oc=5",
+      "published_at": "2026-08-25T17:33:06Z",
+      "score": 99
     }
   ]
 }
