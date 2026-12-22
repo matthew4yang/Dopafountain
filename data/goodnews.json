@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T07:54:16.579810Z",
-  "count": 27,
-  "auto_count": 60,
+  "updated_at": "2026-12-22T15:44:33.590445Z",
+  "count": 24,
+  "auto_count": 56,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -26,16 +26,6 @@
       "score": 83
     },
     {
-      "id": "13358c8ae805d88b",
-      "category": "粒子物理",
-      "title": "Supplementary Materials of First Measurement of the D+ → K∗(892)0µ+νµ Decay, Study of Dynamics and Test of Lepton Univers",
-      "text": "Supplementary Materials of First Measurement of the D+ → K∗(892)0µ+νµ Decay, Study of Dynamics and Test of Lepton Univers",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9STE1vX1FCQWNZcFFlSmtsWXlSVHlKTDREaTlSMmw5M2h2QVF5MnRVRkJHVk1LTEdueUVPSzlSbFVlcDl4QmZvblZUX3UwSnhKRVZvLVk4b1JEbkF4Zy1NcldpSDFQWEJyNC1FdUVJRjZCbXhvWHJVTA?oc=5",
-      "published_at": "2026-12-20T01:37:41Z",
-      "score": 99
-    },
-    {
       "id": "c02b65a12255b4fd",
       "category": "宇宙探索",
       "title": "Webb detects most distant black hole merger to date",
@@ -43,16 +33,6 @@
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjVrVnpYb0R6YjJ2U1A2OXlJclBiOGlJbmdZRGNJRDNvODE5UFBuQ0Q4RDRPeDVDR0wyY1UwRkstQmZGOEYxaHJyUExhTlV3dVFDMW9qNUhoRThOeUFUZ3pYTGtQZGxsUVM5Yy00T2FhZno0cExUSi0tRXY4aS15Mjlza2QxblhtWTlYaEp2clRWWlByay1CUlFlVEdPNmxNUXFjcUl0MVV3UmxZaklMTXU1NXJHYjZUOEE?oc=5",
       "published_at": "2026-12-19T18:52:04Z",
-      "score": 83
-    },
-    {
-      "id": "49ad70e401afefc6",
-      "category": "古生物学",
-      "title": "Exclusive: UV light reveals a hidden glowing world in fossil leaves",
-      "text": "Exclusive: UV light reveals a hidden glowing world in fossil leaves",
-      "source": "Science",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVzluaW0xN1ZMa25mZlhRYlNUbzlEdlRqclQzNXFiOVVqcXE4OVJ3RnNpV1Z4X0NnUDNoc29hbExKZG9DZGdwTFRsdEpVcjFvR2VHakU3NDd5Y1owLUFWUFpiUXNHUE1mczhCNWhqa2U3QUFoZWdmM1I2RGU0QUFtMjM5b04tX1pjcDNYUDdfSGl3REI1LXc?oc=5",
-      "published_at": "2026-12-18T22:55:00Z",
       "score": 83
     },
     {
@@ -146,6 +126,16 @@
       "score": 83
     },
     {
+      "id": "0fa51be39fadcc76",
+      "category": "粒子物理",
+      "title": "Strong constraints on Higgsino dark matter from solar capture",
+      "text": "Strong constraints on Higgsino dark matter from solar capture",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGp3REZsY1hONXJpYThPY2FXY3J4YVg5YldVQ1N2Y3h5VDlMc1o1T3BKLXBkV2s5Nm5USXdpZHFRMmwzTWFqNkQ5Ui1pY09FY2ZkQXdHZi0tUVBsZGhIdXhsMFdiM3BvT2ttSUtsMWZYcUFRN1RBd3RjOGgwc3dvVnhCLTA?oc=5",
+      "published_at": "2026-12-03T15:22:21Z",
+      "score": 83
+    },
+    {
       "id": "31fadf16fd91a970",
       "category": "宇宙探索",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
@@ -156,6 +146,16 @@
       "score": 83
     },
     {
+      "id": "4c03b2a5ba5ea35c",
+      "category": "粒子物理",
+      "title": "First Measurement of the Decay, Study of Dynamics and Test of Lepton Universality with Decays | Phys. Rev. Lett.",
+      "text": "First Measurement of the Decay, Study of Dynamics and Test of Lepton Universality with Decays | Phys. Rev. Lett.",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT0pBd3lPdGVUWDNvcTFxYzRjWExKeDFIaHR4UXJLd1N4OERkWVhUVTVnWlVaMGFuYTB6X3NTV0JmSlpEcXNMbmpBSlBLYmV6d2REcW5UZ0MwTmljMC01eWt6N0ZZUQ?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 97
+    },
+    {
       "id": "b248a415fa1ceaf4",
       "category": "粒子物理",
       "title": "Fermilab-led team builds ultrafast ‘stopwatch’ for particle detectors",
@@ -163,16 +163,6 @@
       "source": "Fermilab",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
       "published_at": "2026-11-24T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "f43c654d9a7335f8",
-      "category": "粒子物理",
-      "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
-      "text": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVkplWmlTTnJFZGNtSWFXaEEtYkotQUJoOVM5Mlduc2JVVVdVRVdBQmZOV0FlaUZSOFVaVFhjd0p3N3pMY1FnNkdNcmtxaGstTE1YME80aHllTVJxUGdKNGNjN0ViUQ?oc=5",
-      "published_at": "2026-11-18T08:00:00Z",
       "score": 83
     },
     {
@@ -216,16 +206,6 @@
       "score": 97
     },
     {
-      "id": "09018a2c3528e598",
-      "category": "古生物学",
-      "title": "New UK dinosaur discovered using Natural History Museum’s fossil collections named after devoted dad and husband",
-      "text": "New UK dinosaur discovered using Natural History Museum’s fossil collections named after devoted dad and husband",
-      "source": "Natural History Museum",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRm9MaTgxTmpkQURqbEZheFl1WFpwN25OdlRzbFZnVjVZc3BBYVR2Nk1ZWHZ5Tm9TdnBkRl92M1BPZE5MQmNueDVxZ1NudVU2X0VEQWt3cmp2VXppT05fRWtpNkptMTZDRGJyVWhFNFRlN2ZJVVBlbDg1dFhXYjFIX1pqMHE5QUpjclRUcmpTWTdJWlVxbE93bExpS3NvQkt5VzdyeW5nck5mUQ?oc=5",
-      "published_at": "2026-10-27T07:00:00Z",
-      "score": 89
-    },
-    {
       "id": "dfe5b9c855704f7d",
       "category": "古生物学",
       "title": "High-resolution paleobiome reconstructions highlight ecological and historical dynamics underpinning global terrestrial vertebrate diversity",
@@ -264,16 +244,6 @@
       "url": "https://www.esa.int/Enabling_Support/Operations/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success",
       "published_at": "2026-09-03T00:00:00Z",
       "score": 82
-    },
-    {
-      "id": "dd83e4094d538222",
-      "category": "粒子物理",
-      "title": "Muon g-2 Experiment Places New Constraints on a Forbidden Property of Muons",
-      "text": "Muon g-2 Experiment Places New Constraints on a Forbidden Property of Muons",
-      "source": "Brookhaven National Laboratory",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95SDdySE9FczFYT0lSN1V4Rk5hdURWckJsUi1LQXc1U01lVVk4NVpsckhZc3M3ZlRsdVI3aWRzSHpPX3czZmwzcm15Z19kS3V2ak1pR2ZsdWZVQQ?oc=5",
-      "published_at": "2026-08-19T09:01:29Z",
-      "score": 83
     }
   ]
 }
