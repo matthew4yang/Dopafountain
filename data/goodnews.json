@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T01:17:15.495039Z",
-  "count": 25,
-  "auto_count": 58,
+  "updated_at": "2026-12-22T07:54:16.579810Z",
+  "count": 27,
+  "auto_count": 60,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -146,16 +146,6 @@
       "score": 83
     },
     {
-      "id": "0fa51be39fadcc76",
-      "category": "粒子物理",
-      "title": "Strong constraints on Higgsino dark matter from solar capture",
-      "text": "Strong constraints on Higgsino dark matter from solar capture",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tUFMxMmNaM0pYQXJsTHdCVWEzTDR4Qm56VUF3dWFoOWxtUEt5ZlVLX29NVHhoWUxaT0tKSnQxbG5DTjFONUYxQWl2WkowZnNEZFBCUVlwU09lTnVYWVZpbE5RM0g2QQ?oc=5",
-      "published_at": "2026-12-02T18:34:10Z",
-      "score": 83
-    },
-    {
       "id": "31fadf16fd91a970",
       "category": "宇宙探索",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
@@ -173,6 +163,16 @@
       "source": "Fermilab",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1d5WndFdjhYNk1uRGdHTkk1YTd5Nlcybko2N2pjekxxNy13UFJ0OEdhWkFGVkdVejh2b3QwYXFzdU5OeTJHOVZhV1B0eXNzOEdwRWd3WV9jSkRhZW5aSldYNTZSVl9fTjVNZnR3TUdDSG5wdThETmFmOFRmeW9sdGEtdW9RUjFKc1hkeHhjRnd2Q2JrWjdWZmRBbFlra1U?oc=5",
       "published_at": "2026-11-24T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "f43c654d9a7335f8",
+      "category": "粒子物理",
+      "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "text": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVkplWmlTTnJFZGNtSWFXaEEtYkotQUJoOVM5Mlduc2JVVVdVRVdBQmZOV0FlaUZSOFVaVFhjd0p3N3pMY1FnNkdNcmtxaGstTE1YME80aHllTVJxUGdKNGNjN0ViUQ?oc=5",
+      "published_at": "2026-11-18T08:00:00Z",
       "score": 83
     },
     {
@@ -216,6 +216,16 @@
       "score": 97
     },
     {
+      "id": "09018a2c3528e598",
+      "category": "古生物学",
+      "title": "New UK dinosaur discovered using Natural History Museum’s fossil collections named after devoted dad and husband",
+      "text": "New UK dinosaur discovered using Natural History Museum’s fossil collections named after devoted dad and husband",
+      "source": "Natural History Museum",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRm9MaTgxTmpkQURqbEZheFl1WFpwN25OdlRzbFZnVjVZc3BBYVR2Nk1ZWHZ5Tm9TdnBkRl92M1BPZE5MQmNueDVxZ1NudVU2X0VEQWt3cmp2VXppT05fRWtpNkptMTZDRGJyVWhFNFRlN2ZJVVBlbDg1dFhXYjFIX1pqMHE5QUpjclRUcmpTWTdJWlVxbE93bExpS3NvQkt5VzdyeW5nck5mUQ?oc=5",
+      "published_at": "2026-10-27T07:00:00Z",
+      "score": 89
+    },
+    {
       "id": "dfe5b9c855704f7d",
       "category": "古生物学",
       "title": "High-resolution paleobiome reconstructions highlight ecological and historical dynamics underpinning global terrestrial vertebrate diversity",
@@ -224,6 +234,16 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
       "published_at": "2026-10-23T18:29:53Z",
       "score": 90
+    },
+    {
+      "id": "691aa25415ad83d2",
+      "category": "古生物学",
+      "title": "Ancient genomes reveal an extinct bovine species from mid-latitude Asia: Current Biology",
+      "text": "Ancient genomes reveal an extinct bovine species from mid-latitude Asia: Current Biology",
+      "source": "Cell Press",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVUgtNHYyQTBLMThtMW5FanlVdkdGTlJHcDR1LWw3VFRIMXNiVkV5SXpMZ0ItZlI2bi0yUC1xZXQyOTdqT2JyelctN2RqYVJaRUJNVVdVMGdpRXU4Q3UxaWVLSkpiMXhSVllic2RJYURXci1KMFE?oc=5",
+      "published_at": "2026-10-05T07:00:00Z",
+      "score": 83
     },
     {
       "id": "seed-nasa-prima-20260923",
@@ -236,16 +256,6 @@
       "score": 78
     },
     {
-      "id": "fa606acd3c8de1b5",
-      "category": "古生物学",
-      "title": "The colour of sauropod skin. A comment on: ‘Fossilized melanosomes reveal colour patterning of a sauropod dinosaur’, (2025) by Gallagher et al.",
-      "text": "The colour of sauropod skin. A comment on: ‘Fossilized melanosomes reveal colour patterning of a sauropod dinosaur’, (2025) by Gallagher et al.",
-      "source": "royalsocietypublishing.org",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0ptc1BnTzVuMVQ4SDZKRGp3eFFIb0xfMXdfZGNTYWJKVFAwWDgyYmV0amdVeXViYWFvM19IMXFYZGJXdTJTNS1BYkM3eXY4ajZUWUFLd2dsVXBlOGdzeGFRdVJQNjFyREUyVkxRWExTT1hqOWhMT3hZSGVURE95QTJ4aW10UGZGaHZlMjVkVTJWNzJ0RmI0LXZKdWZzNXN5SGpES2JQYkJUY0ZmRDNlRA?oc=5",
-      "published_at": "2026-09-09T07:00:00Z",
-      "score": 95
-    },
-    {
       "id": "seed-esa-bepicolombo-20260903",
       "category": "宇宙探索",
       "title": "BepiColombo完成推进模块分离，进入水星抵达阶段",
@@ -254,6 +264,16 @@
       "url": "https://www.esa.int/Enabling_Support/Operations/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success",
       "published_at": "2026-09-03T00:00:00Z",
       "score": 82
+    },
+    {
+      "id": "dd83e4094d538222",
+      "category": "粒子物理",
+      "title": "Muon g-2 Experiment Places New Constraints on a Forbidden Property of Muons",
+      "text": "Muon g-2 Experiment Places New Constraints on a Forbidden Property of Muons",
+      "source": "Brookhaven National Laboratory",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95SDdySE9FczFYT0lSN1V4Rk5hdURWckJsUi1LQXc1U01lVVk4NVpsckhZc3M3ZlRsdVI3aWRzSHpPX3czZmwzcm15Z19kS3V2ak1pR2ZsdWZVQQ?oc=5",
+      "published_at": "2026-08-19T09:01:29Z",
+      "score": 83
     }
   ]
 }
