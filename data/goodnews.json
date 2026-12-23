@@ -1,19 +1,29 @@
 {
-  "updated_at": "2026-12-23T08:37:19.091405Z",
+  "updated_at": "2026-12-23T15:59:36.890041Z",
   "count": 27,
-  "auto_count": 58,
+  "auto_count": 61,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
     {
-      "id": "3409e6d92566a58c",
+      "id": "b8e13a04967d8472",
+      "category": "宇宙探索",
+      "title": "XMM-Newton maps black hole surroundings",
+      "text": "XMM-Newton maps black hole surroundings",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQem9UUVRDYXVVeGE3VkpmUjJtVWZ3Q3RrT1k2QnN0NHo1SHIxeGV2bks1UW53S0I0Y3ZEV1dkbzRjQ2JLZmNuTHpPd3hEa0xtZjNHZzB0QjRJa25lZGt3dmJSUDlXcE1RRTRSZnZwcERxU1VKTnc3UmwtMUFybURGYjFUc2NOTWlCUzUwMWItMWxpeUJBbWlqOXI4cklSVFc3TktN?oc=5",
+      "published_at": "2026-12-23T11:27:34Z",
+      "score": 83
+    },
+    {
+      "id": "209c829d69ae6396",
       "category": "粒子物理",
-      "title": "Physical Review Letters - Accepted Paper: Search for top quark flavor-changing neutral currents in multilepton final states using an effective field theory approach in proton-proton collisions at = 13 TeV",
-      "text": "Physical Review Letters - Accepted Paper: Search for top quark flavor-changing neutral currents in multilepton final states using an effective field theory approach in proton-proton collisions at = 13 TeV",
+      "title": "Evidence of Different -Baryon and D-Meson Elliptic Flow in Collisions at with ALICE at the LHC | Phys. Rev. Lett.",
+      "text": "Evidence of Different -Baryon and D-Meson Elliptic Flow in Collisions at with ALICE at the LHC | Phys. Rev. Lett.",
       "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XVkJEMVRSeG1jMURBS3V4UXB4Z0pqdExKMUEtajI5WHF2djg0b0pVb0ZheWhVbmdzVFpLZGFVVDhIM3VYSkxnZ3gzbzB2YkxkQzRHOUVTNEt5ZE1wSVh4R3RwdlRGUQ?oc=5",
-      "published_at": "2026-12-21T17:17:18Z",
-      "score": 99
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjNjk0UjIyYjFIbEwzT0VoNVRad1FWTGZ4d1pYZXhBT3lRRXpNM2ZNeFoxU1BEdEpmNzNLaDRET2xVLVFaeGpwMFNtQnZVZng1azlmV0g1d3BJMDJoWHdLTTNWZWxudw?oc=5",
+      "published_at": "2026-12-22T13:07:31Z",
+      "score": 96
     },
     {
       "id": "d42d7ab72f044f34",
@@ -36,6 +46,16 @@
       "score": 83
     },
     {
+      "id": "e82f1156cb5fe107",
+      "category": "宇宙探索",
+      "title": "Moon Image Galleries",
+      "text": "Moon Image Galleries",
+      "source": "NASA",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hZDE2RHgxZ2hiRldFejF2SUpMTHBEWF9pUWxuM0k0MTNlQWp2am5QX1hxZUZ4aTkxTVJ4ZTFSNnpZMkJoX3NhcmhmOTlMbzYwazBRbnBpTHNlZw?oc=5",
+      "published_at": "2026-12-21T08:00:00Z",
+      "score": 83
+    },
+    {
       "id": "13358c8ae805d88b",
       "category": "粒子物理",
       "title": "Supplementary Materials of First Measurement of the D+ → K∗(892)0µ+νµ Decay, Study of Dynamics and Test of Lepton Univers",
@@ -46,43 +66,13 @@
       "score": 99
     },
     {
-      "id": "c02b65a12255b4fd",
-      "category": "宇宙探索",
-      "title": "Webb detects most distant black hole merger to date",
-      "text": "Webb detects most distant black hole merger to date",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjVrVnpYb0R6YjJ2U1A2OXlJclBiOGlJbmdZRGNJRDNvODE5UFBuQ0Q4RDRPeDVDR0wyY1UwRkstQmZGOEYxaHJyUExhTlV3dVFDMW9qNUhoRThOeUFUZ3pYTGtQZGxsUVM5Yy00T2FhZno0cExUSi0tRXY4aS15Mjlza2QxblhtWTlYaEp2clRWWlByay1CUlFlVEdPNmxNUXFjcUl0MVV3UmxZaklMTXU1NXJHYjZUOEE?oc=5",
-      "published_at": "2026-12-19T18:52:04Z",
-      "score": 83
-    },
-    {
-      "id": "49ad70e401afefc6",
-      "category": "古生物学",
-      "title": "Exclusive: UV light reveals a hidden glowing world in fossil leaves",
-      "text": "Exclusive: UV light reveals a hidden glowing world in fossil leaves",
-      "source": "Science",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVzluaW0xN1ZMa25mZlhRYlNUbzlEdlRqclQzNXFiOVVqcXE4OVJ3RnNpV1Z4X0NnUDNoc29hbExKZG9DZGdwTFRsdEpVcjFvR2VHakU3NDd5Y1owLUFWUFpiUXNHUE1mczhCNWhqa2U3QUFoZWdmM1I2RGU0QUFtMjM5b04tX1pjcDNYUDdfSGl3REI1LXc?oc=5",
-      "published_at": "2026-12-18T22:55:00Z",
-      "score": 83
-    },
-    {
-      "id": "702cef5ce648a575",
-      "category": "宇宙探索",
-      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-      "text": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzVweUZYR3BMcU9BVzlDT2tkQVFabDJ0emhPMDMyMVlCZDIwUTBEOXNpTnh5LUtMc0tkcUdwSmhtYzN2cmY2Q2hTR1Z0SGpRSHNiRmxDRkhGOHJ3ZXRRVzdzMkFra0RsX1R6UUg2Smx5eTVUS3BscDd2SUtyZVVWb0NxbFk4MXNPRksyNFRjeG45eEtseF9XWHFkUG10MzN2RG5KWnJzaWNvaF9VQnp2R2VuOElPTmRyTU1Sb1RWUE92Rkd6Wkp3YmZSNFE5eklZa3pCQzRSVXJMTnFvb2tnRmln?oc=5",
-      "published_at": "2026-12-18T15:22:12Z",
-      "score": 83
-    },
-    {
-      "id": "c09f685a71f5abb6",
-      "category": "宇宙探索",
-      "title": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
-      "text": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0dCSmIwZGRrZVZEaTZQNVAzSWtJT0Zqdzh6MUl6UHdWYmVrd1picnFsaGpKQWRralZfeVAwUG12dXVwUXk0a1ZNVk5FRGJrTTQ3czNhaVc2ejk5T1BHeThZRmJETTAwWFIzY3RyUkFZUkdRbFlHal9mVHczUHBxS2MxOA?oc=5",
-      "published_at": "2026-12-17T06:27:51Z",
+      "id": "25c4b4fd051dccb8",
+      "category": "粒子物理",
+      "title": "Complementarity Between Neutrino Neutral and Charged Current Events in the Search for New Physics: Supplemental material",
+      "text": "Complementarity Between Neutrino Neutral and Charged Current Events in the Search for New Physics: Supplemental material",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBQZ0xHRlhtc0d1ZlJIODZ2S0U1UkRSczNPbmxORGs4UkxuWWV0NzlBUTZ6Ry16YjFwZmN3d3VLZW1ObFlERGZBTnVYZ3c3bW5DOW53Tndjb3hpWmszRmFNMk1rNTFWSmlMV2o3M0NFalM3SEVITGNhdXNLOGptQlhCZ1hUZGhWdWhXVktzX0NGeW9HX2RuUkVqRQ?oc=5",
+      "published_at": "2026-12-19T10:07:57Z",
       "score": 83
     },
     {
@@ -216,13 +206,13 @@
       "score": 97
     },
     {
-      "id": "09018a2c3528e598",
+      "id": "20d23446e0200450",
       "category": "古生物学",
-      "title": "New UK dinosaur discovered using Natural History Museum’s fossil collections named after devoted dad and husband",
-      "text": "New UK dinosaur discovered using Natural History Museum’s fossil collections named after devoted dad and husband",
+      "title": "Flying insects are 80 million years younger than first thought, reveals Natural History Museum fossil",
+      "text": "Flying insects are 80 million years younger than first thought, reveals Natural History Museum fossil",
       "source": "Natural History Museum",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRm9MaTgxTmpkQURqbEZheFl1WFpwN25OdlRzbFZnVjVZc3BBYVR2Nk1ZWHZ5Tm9TdnBkRl92M1BPZE5MQmNueDVxZ1NudVU2X0VEQWt3cmp2VXppT05fRWtpNkptMTZDRGJyVWhFNFRlN2ZJVVBlbDg1dFhXYjFIX1pqMHE5QUpjclRUcmpTWTdJWlVxbE93bExpS3NvQkt5VzdyeW5nck5mUQ?oc=5",
-      "published_at": "2026-10-27T07:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObU1ON2Vubng1Y2puTnJQQ3Nxb1FwdEFBOU94REdmT21pMjRjWEMxSXI2RHVRaEM3Rm9mVUMxMmZ6VVpCRldiVzc1TmMwU0Z2UTJ6Wk9FMnB5THNwOGw5WkJhYmMwcy0xNU5WVTB1Uk1lbE1FcnpGUHloWTh0MnltZ1l0UTNVV2p5aFN0eDBCVEJnY216OGdINjI3NF83eXc0X0tISXJabVctS3VjakthY2lqSVRVX1Fz?oc=5",
+      "published_at": "2026-10-29T07:00:00Z",
       "score": 89
     },
     {
@@ -244,6 +234,16 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14b2dlZ19IYnRtZ3YyLTg4RGVHU0dESmc4Vk9lb1JHZWxIOEZtZjFRcmdRNFltUi1rNHZEdVQ1cEtsS1h3MEhRMm4tX2R5Nm96WlZpRTVHVFdhMDRfU2FtSi1TU3NiQQ?oc=5",
       "published_at": "2026-10-22T03:51:18Z",
       "score": 83
+    },
+    {
+      "id": "8f20e2a4a2c95005",
+      "category": "古生物学",
+      "title": "UK dinosaur fossil identified as new long-clawed predator",
+      "text": "UK dinosaur fossil identified as new long-clawed predator",
+      "source": "Natural History Museum",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVJiX0ZGOFRYSUFHM2htdmZfTXl2YlBxQVVsMnpLaDhldVpiRk5mRU9WeXo3bzlTYkJEcXNfZktRRnBiU0Nhc2lDcTFSZHNNNVhKTDFCVkdRVUo2SF9aa2hJUkJmVU1kbUFvZTN6NzByNm1SeEY1X1JQaGV6Rlg2VVMtQTNXaWRZS09hbTFIeXdpUmVOQi1FZVZDZDhpLUFzNnZuY3F0MWxqWklZcy14YnJB?oc=5",
+      "published_at": "2026-10-14T07:00:00Z",
+      "score": 89
     },
     {
       "id": "691aa25415ad83d2",
