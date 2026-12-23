@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T01:39:58.009128Z",
-  "count": 26,
-  "auto_count": 60,
+  "updated_at": "2026-12-23T08:37:19.091405Z",
+  "count": 27,
+  "auto_count": 58,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -23,6 +23,16 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUt3dkNCZk9xYm5hTjA0dzRQLVcySHNOMnRXV2pIZWl3Z0RCNkk1VTNXNHVHWWpoSVluZXNpX01YdlpxMDVLenFocjZCM1JSMjV1RW9ncUNGUllLUERKWjMwQTdnbDlVYnhpZkVjemN6bHlKUVRtYkhzZlpwRGJOejNNNVhWS0E2N1o0aGo4dC1zVG50eVItVzBwdG5BUQ?oc=5",
       "published_at": "2026-12-21T16:36:57Z",
+      "score": 83
+    },
+    {
+      "id": "f43c654d9a7335f8",
+      "category": "粒子物理",
+      "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "text": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84TDhXUE5udDJFZXFsdVJ3Qm9SNVg3alFXZjhhckpIMzNNUXREeEdRN3V1NUdrTW5sRjZldmJhVmJnVGk2ZGxiaXBjU2N3VWV0V2J1cW5vMEtBRnVrdnNIbXR2cWlyZw?oc=5",
+      "published_at": "2026-12-21T12:40:10Z",
       "score": 83
     },
     {
@@ -146,16 +156,6 @@
       "score": 83
     },
     {
-      "id": "0fa51be39fadcc76",
-      "category": "粒子物理",
-      "title": "Strong constraints on Higgsino dark matter from solar capture",
-      "text": "Strong constraints on Higgsino dark matter from solar capture",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGp3REZsY1hONXJpYThPY2FXY3J4YVg5YldVQ1N2Y3h5VDlMc1o1T3BKLXBkV2s5Nm5USXdpZHFRMmwzTWFqNkQ5Ui1pY09FY2ZkQXdHZi0tUVBsZGhIdXhsMFdiM3BvT2ttSUtsMWZYcUFRN1RBd3RjOGgwc3dvVnhCLTA?oc=5",
-      "published_at": "2026-12-03T15:22:21Z",
-      "score": 83
-    },
-    {
       "id": "31fadf16fd91a970",
       "category": "宇宙探索",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
@@ -234,6 +234,16 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
       "published_at": "2026-10-23T18:29:53Z",
       "score": 90
+    },
+    {
+      "id": "abff581823346a3c",
+      "category": "粒子物理",
+      "title": "First Simultaneous Analysis of Transverse Momentum Dependent and Collinear Parton Distributions in the Proton",
+      "text": "First Simultaneous Analysis of Transverse Momentum Dependent and Collinear Parton Distributions in the Proton",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14b2dlZ19IYnRtZ3YyLTg4RGVHU0dESmc4Vk9lb1JHZWxIOEZtZjFRcmdRNFltUi1rNHZEdVQ1cEtsS1h3MEhRMm4tX2R5Nm96WlZpRTVHVFdhMDRfU2FtSi1TU3NiQQ?oc=5",
+      "published_at": "2026-10-22T03:51:18Z",
+      "score": 83
     },
     {
       "id": "691aa25415ad83d2",
