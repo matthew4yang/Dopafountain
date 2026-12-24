@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T15:53:56.778825Z",
-  "count": 57,
+  "updated_at": "2026-12-24T21:12:33.659097Z",
+  "count": 58,
   "auto_count": 60,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
@@ -14,6 +14,16 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQem9UUVRDYXVVeGE3VkpmUjJtVWZ3Q3RrT1k2QnN0NHo1SHIxeGV2bks1UW53S0I0Y3ZEV1dkbzRjQ2JLZmNuTHpPd3hEa0xtZjNHZzB0QjRJa25lZGt3dmJSUDlXcE1RRTRSZnZwcERxU1VKTnc3UmwtMUFybURGYjFUc2NOTWlCUzUwMWItMWxpeUJBbWlqOXI4cklSVFc3TktN?oc=5",
       "published_at": "2026-12-23T11:27:34Z",
       "score": 83
+    },
+    {
+      "id": "b1632a39bee49055",
+      "category": "粒子物理",
+      "title": "物理评论快报 - 已接受论文：轻离子碰撞中顺序抑制的证据",
+      "text": "物理评论快报 - 已接受论文：轻离子碰撞中顺序抑制的证据",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLRnd4N2RfY2lmVmJKYTNxek9QWnhzYUtvck41cmV3VWhCQ3RyTFJranIzYUc0bG90Ml9VSW1YNDV0VjdYNmRHX3BTUmNWUEh4VExINFdzeU5oeWpYRl9DLTllU0t0Zw?oc=5",
+      "published_at": "2026-12-23T08:00:00Z",
+      "score": 90
     },
     {
       "id": "209c829d69ae6396",
@@ -118,8 +128,8 @@
     {
       "id": "811a2f4a71ecf977",
       "category": "宇宙探索",
-      "title": "天文学家发现有史以来观察到的化学成分最原始的星系",
-      "text": "天文学家发现有史以来观察到的化学成分最原始的星系",
+      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
       "published_at": "2026-12-16T16:05:07Z",
@@ -246,6 +256,16 @@
       "score": 83
     },
     {
+      "id": "d431c158330ed975",
+      "category": "宇宙探索",
+      "title": "韦伯发现了最近的太阳双胞胎周围行星的新线索",
+      "text": "韦伯发现了最近的太阳双胞胎周围行星的新线索",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaEhtWjBDMHhLSGlnMnVLRDkyUTVjay03SFZ0YTR0amtpWlZQS29rVGhCclJudFlETkxZWm5RZ0VOTFJrR0RnOWEyLVJFZ0ZOaWZIMkphUEEyUXhTY1lnNHkwYkR0MVhWblZfWkRwc19aNXhsREJhNUFjWXhJbXNJbW84UFlJX1VoVUlqcWYzRnJZSU1zQ2hfZjlkRW9UMkN5MkFWcDJ4RTk4ejlFbzIybUFmOTNoaUIzSklWUGhfLUNTUQ?oc=5",
+      "published_at": "2026-12-06T05:52:16Z",
+      "score": 83
+    },
+    {
       "id": "31fadf16fd91a970",
       "category": "宇宙探索",
       "title": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
@@ -348,8 +368,8 @@
     {
       "id": "41bc743354d9be8f",
       "category": "古生物学",
-      "title": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
-      "text": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
+      "title": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
+      "text": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
       "source": "PLOS",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BZ3pmS1RLYlF4NVdRMmNkdkM2dUZpS0hDb2tQaktkV3FGeG5UWnVuMU9hS1FWSGtqWHZvb29Ea3FudWNDOGdXU0FaTm5VN0RzakNGRS1wX2tXWXdBRi1nOThaZk5qQk5wSC1hak96ZXVvUDdERzJRV0xPdUdiUQ?oc=5",
       "published_at": "2026-11-12T19:05:16Z",
@@ -358,8 +378,8 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
-      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
+      "text": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
@@ -373,16 +393,6 @@
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
       "published_at": "2026-11-10T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "90e82e6ebd9328e3",
-      "category": "宇宙探索",
-      "title": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
-      "text": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
-      "published_at": "2026-11-05T08:00:00Z",
       "score": 83
     },
     {
