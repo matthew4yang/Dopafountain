@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T01:46:15.492547Z",
-  "count": 28,
+  "updated_at": "2026-12-24T08:37:27.384872Z",
+  "count": 27,
   "auto_count": 60,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
@@ -86,13 +86,13 @@
       "score": 90
     },
     {
-      "id": "f6a754ceff449229",
+      "id": "197f7d0f7d8900a8",
       "category": "宇宙探索",
-      "title": "Rubin’s Asteroid Discoveries (fulldome video, as of 8 December 2026)",
-      "text": "Rubin’s Asteroid Discoveries (fulldome video, as of 8 December 2026)",
+      "title": "Rubin’s Asteroid Discoveries (as of 8 December 2026)",
+      "text": "Rubin’s Asteroid Discoveries (as of 8 December 2026)",
       "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabUlLc0VyU3U3Qm5GQmpsdkluN3JZd3ZFeC1yNTdiWGV4dlBSeXNSak1HZEZvLXRoYWFrNGlkTFotZExFTmNmZm00NEpMTHRtTlozb2dRdVM4b3c?oc=5",
-      "published_at": "2026-12-12T04:28:29Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56N1NQUEdUNGRjX0EzZjVtUXZqT29VeGRfci1Nc3ZqNFp6Y19ETEFoT2JxOVJ3LUpscVFjcHRqLWRVXy0yWVdZV2xXMzVhdmRRejl5ZHcwa0swY00?oc=5",
+      "published_at": "2026-12-12T05:02:58Z",
       "score": 89
     },
     {
@@ -193,16 +193,6 @@
       "source": "Brookhaven National Laboratory",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dVZ5LTIwSVZyYjBrSW5WRFd2aEpSbHpwSnFIUjVKZzk2d3NsOW9vX0xTc2EzbWFHSTE1VGd0VEllNnd1Z1p4azZTdW5rUjFPNFlqbW40aDdSUQ?oc=5",
       "published_at": "2026-11-13T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "90e82e6ebd9328e3",
-      "category": "宇宙探索",
-      "title": "NOIRLab Nuggets: The Discovery of the Most Distant Galaxy Proto-Supercluster",
-      "text": "NOIRLab Nuggets: The Discovery of the Most Distant Galaxy Proto-Supercluster",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
-      "published_at": "2026-11-05T08:00:00Z",
       "score": 83
     },
     {
