@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:49:48.447562Z",
+  "updated_at": "2026-12-25T16:24:32.064084Z",
   "count": 57,
   "auto_count": 60,
   "verified_seed_count": 2,
@@ -112,7 +112,7 @@
       "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
-      "published_at": "2026-12-16T16:05:07Z",
+      "published_at": "2026-12-16T08:00:00Z",
       "score": 90
     },
     {
@@ -123,16 +123,6 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUhhcENmaFhUMFlVcHlnd3RBMi0tZUZxbVRaX2ZqU1JQOHR5QlU1YnZVVlRQWXplUjBnc1RRUXV6MGNCTDI1UldRSHRsc1RSUmZvbldSWWNZWXJBaTV4UUJqc2hkZTRUOXhVV3EyN1YwNXpRcHJDcUx6N3huaUZhd0tyTlhKbXpFaXBHRlJ2Rko2ZzZJaXJJaVp5YmI2S3VMOFl1cldfTUlkVDhlRTJCRFpFUk1fandpSEE?oc=5",
       "published_at": "2026-12-16T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "5366c3d1841b10a9",
-      "category": "宇宙探索",
-      "title": "山顶上的罗马人：新的宇宙全景使发现成为可能",
-      "text": "山顶上的罗马人：新的宇宙全景使发现成为可能",
-      "source": "STScI",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORkc0eUpNU05wMnlvUnY1c05jN1Q2NjE5TjdnSlVxSUlWTnhreTVSVzhwM2FLMDQtejc2dGxyRy1xemRkd0pKbnIwU2dBczJpSE5UbllTYkdBaHZlMnNYOHFVVVBIU2FveWV6SE8yZ29fZXRUYUlqLW1sS0hoWi1HNFYyVXFmaFlwbUh3d2NXQ2g4SmpqaU95NjlRX19zYTU4bVJlUHBGYnhjNlFhbXotcWgtd1d5bGYyN3hLa2Z4bkFYcm1ObzNMVEdfaVNnQm5X?oc=5",
-      "published_at": "2026-12-15T19:47:25Z",
       "score": 83
     },
     {
@@ -166,16 +156,6 @@
       "score": 83
     },
     {
-      "id": "48a833ea9a9c322b",
-      "category": "粒子物理",
-      "title": "测量质子-质子碰撞中对射流内部胶子极化敏感的角相关性",
-      "text": "测量质子-质子碰撞中对射流内部胶子极化敏感的角相关性",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81N244YjdPSmItUjdPTVBtck15djJfZDVobFd0bzBQN2tqV3hLWXJ5Sk14VlpKM0pSdGdyYndEanUxR0E0endwcEhwUmNxZDM3SUVtVjZLSUtTMkpzeVEzUkFvVHYtQQ?oc=5",
-      "published_at": "2026-12-11T23:49:01Z",
-      "score": 96
-    },
-    {
       "id": "c9caedcc97976408",
       "category": "宇宙探索",
       "title": "ALMA 在已知最年轻的“死亡”星系周围发现了气体",
@@ -184,6 +164,16 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkJOc05Mc08xYlU3eHVsLUpuYmRDYkZ4MEhBRk9mdDFPai0xVl9WTTA3U0NIRU9KTTRDSEo1NUY2Rmk1UlBqSlpCaE8yMlRDbU1BanVxYTlCNGxzczFtSnZpcG82WVBLRmpTaW9pZUNrTXFGU3FsTm9yVXdBLUlQT2Vfd3FBUTM1aDhNTm5BNHlmODFvdjJqQ1hCdktaX1k?oc=5",
       "published_at": "2026-12-11T12:53:56Z",
       "score": 83
+    },
+    {
+      "id": "48a833ea9a9c322b",
+      "category": "粒子物理",
+      "title": "测量质子-质子碰撞中对射流内部胶子极化敏感的角相关性",
+      "text": "测量质子-质子碰撞中对射流内部胶子极化敏感的角相关性",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHRibnJPWXNTR09HMmRVdXM0aHRKeUwyWDJjdERrVm51Z3NpM1RacWtaMDA1M29TV1ZUVFdyWTJjczItSVlpWFFFQW1UU0hPLWM0M1JVbEZRZjFNa2pPb2J0RS12UkVPdjRKamllRUdacmktTUszeE1Sdk5VQkRidFlTWVM?oc=5",
+      "published_at": "2026-12-11T08:00:00Z",
+      "score": 96
     },
     {
       "id": "8a82d40d17f3be20",
@@ -261,7 +251,7 @@
       "title": "美国宇航局发布南希·格雷斯·罗马太空望远镜的第一张图像",
       "text": "美国宇航局发布南希·格雷斯·罗马太空望远镜的第一张图像",
       "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlE3RGlVM2V2UHJuUFI0WDJYR19xSFV1REFwdEs3cnBGY3A4WTc4cjMwN1dBLVVsYUFvNGVlXzJMQlBWNERXcWljejlJOGdIT3FPa1Q2M0d0eHB6UktLTTdCRVlGQ2hKdXdTUkJfbzFiVEM0a0ZLb2ZOaFJZZWFKNkZzUjJjZXZVME03VDA0Q3JLRWprLTZRQkRKdlQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3FuZC1XakJ1XzB4SERMeUtqakZVS2FVblZfaGVQYnBUSWZHNVZvdkVsRS0zVFloY25BSnJ1bVZ3OWZNNVYzTTdrVWZoLVJsN0RXcDVsZEU0aFZhcG9fM19ndEJ1TnZIUDNlM0dlX2hNSW82RGZNVWV1MFl2NDhFb0NUOFF5Q2x2cThtSkx3WWF0WXdPX0t4ZXdXb1o4V0o3Vnc?oc=5",
       "published_at": "2026-12-07T08:00:00Z",
       "score": 83
     },
@@ -306,16 +296,6 @@
       "score": 89
     },
     {
-      "id": "b761f607b46b58ea",
-      "category": "宇宙探索",
-      "title": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
-      "text": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU2c4TXk0NWY3UEctYnpXX1VwTXJSSmxwQTZRN2IxTFhaTDF2TnhaV0w3azBTUXdFMkhuNTNwTG05N19xTzFJcHBOM1h5ZkVZb1dadEQzc0UwRm1BUVptcXNFeWQ2X1pfSjN5RUhFcHZrZXNLblg4cUJPT0h1YmxvdkppYThEeUdzWkl3R09KMldGbjdnQU9RRmY3QUxsNTlDemJHOUQ2OVIyZHY2UG0teHhsXzJnbEd4ckJHUExWbHdsd3ZGd281eXNCX3k5ZWhkR0hrUDFUdmROV1p1Tm5NOGl0bXhDU18zcGc?oc=5",
-      "published_at": "2026-11-25T19:39:41Z",
-      "score": 89
-    },
-    {
       "id": "4c03b2a5ba5ea35c",
       "category": "粒子物理",
       "title": "衰变的首次测量、动力学研究和轻子衰变普适性测试| 博士论文物理。莱特牧师。",
@@ -324,6 +304,26 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT0pBd3lPdGVUWDNvcTFxYzRjWExKeDFIaHR4UXJLd1N4OERkWVhUVTVnWlVaMGFuYTB6X3NTV0JmSlpEcXNMbmpBSlBLYmV6d2REcW5UZ0MwTmljMC01eWt6N0ZZUQ?oc=5",
       "published_at": "2026-11-25T08:00:00Z",
       "score": 97
+    },
+    {
+      "id": "b761f607b46b58ea",
+      "category": "宇宙探索",
+      "title": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
+      "text": "赫拉揭示了航天器撞击造成的体育场大小的小行星陨石坑",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRGMnFiSWJWY0xTTFl2cjBLSmE2QkJCU3VNdHl6TnVSMWplV3l1TnFqZTdKZ0RlQ0xHWnZ3QU0zMF9jdzJwRGxTOWgxR1c5Y2RGTmJDNmk0ZXhFYlV2bHJuSFY3S1IxVVBKSDBVYm8wRVNXNzZsZ2tJemFvUEZzQnNsM09iMkstRzM1YmhaMk5ha3NnODYxQkRYU2trSGJlNEVQLTdheHllUjRvT3BNMUFqTjNPLXRRRkxUczhkSi1wVzcycUQxMWl1LXo3WFhQV00wc1BmQmVjaTZwLU5qeTV0TDJFUQ?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 89
+    },
+    {
+      "id": "4e75a653631cf247",
+      "category": "宇宙探索",
+      "title": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
+      "text": "9016 - 红移前沿的星系形成：z>13 星系的超深 NIRSpec 观测",
+      "source": "STScI",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90cDNTd1kzcHdiclBKcXRxQmZ1UWpSN2l0QlVuZ2NVek9zS3V4YmpWb1owVFBpV05zam9xcnNOdUUzbmxIQXBfM0h5SU15TFhLVGVXbC1pZGZzenJHdjQ3WlpJTEtTT0JYZzRKMlpGSEk?oc=5",
+      "published_at": "2026-11-25T08:00:00Z",
+      "score": 89
     },
     {
       "id": "b248a415fa1ceaf4",
@@ -546,16 +546,6 @@
       "score": 83
     },
     {
-      "id": "fa606acd3c8de1b5",
-      "category": "古生物学",
-      "title": "蜥脚类恐龙皮肤的颜色。评论：“化石黑素体揭示了蜥脚类恐龙的颜色图案”（2025 年），作者：Gallagher 等人。",
-      "text": "蜥脚类恐龙皮肤的颜色。评论：“化石黑素体揭示了蜥脚类恐龙的颜色图案”（2025 年），作者：Gallagher 等人。",
-      "source": "royalsocietypublishing.org",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0ptc1BnTzVuMVQ4SDZKRGp3eFFIb0xfMXdfZGNTYWJKVFAwWDgyYmV0amdVeXViYWFvM19IMXFYZGJXdTJTNS1BYkM3eXY4ajZUWUFLd2dsVXBlOGdzeGFRdVJQNjFyREUyVkxRWExTT1hqOWhMT3hZSGVURE95QTJ4aW10UGZGaHZlMjVkVTJWNzJ0RmI0LXZKdWZzNXN5SGpES2JQYkJUY0ZmRDNlRA?oc=5",
-      "published_at": "2026-09-09T07:00:00Z",
-      "score": 95
-    },
-    {
       "id": "703c0b563fef4786",
       "category": "粒子物理",
       "title": "寻找潮汐破坏事件中的中微子排放",
@@ -563,6 +553,16 @@
       "source": "IceCube Neutrino Observatory",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVpKeTZCZWlfY1RMRGVRTENFbFYxaGJHTlZibU45VElrTnVoeWtVQS0ycnF1RlpLUWtqN3NtbXRhb3RlVDNWenlMQTlidy1KR0x1Skl6ckl5YUFqMG9YdlJ6NnpFQ1R3OFFxYTlMWFVDMWJ1QWlCU1RTU3JkaXhtS0xBVVFuY0xhOHJyS29aLVdVdm5RSUozam8xS2lwdGJldkFYTVdJUm0?oc=5",
       "published_at": "2026-09-09T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "2f259e18d03dadfa",
+      "category": "古生物学",
+      "title": "脚跟着地机制揭示了古人类双足行走的进化权衡",
+      "text": "脚跟着地机制揭示了古人类双足行走的进化权衡",
+      "source": "PNAS",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUGd3TGlMcnJvS3VlRGhNRGh6Q3M4RXZlYXJxdXMyUG1EYWlSM3AtLUJwdU5nYVctWnBaRUJZUWl5YjlsWDNxRTlNN2ducmstSTJzODVXVzJMSnBX?oc=5",
+      "published_at": "2026-09-08T18:42:37Z",
       "score": 83
     },
     {
