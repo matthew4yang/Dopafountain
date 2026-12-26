@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:44:59.743118Z",
+  "updated_at": "2026-12-26T14:50:09.822237Z",
   "count": 26,
   "auto_count": 61,
   "verified_seed_count": 2,
@@ -53,16 +53,6 @@
       "source": "APS Journals",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84TDhXUE5udDJFZXFsdVJ3Qm9SNVg3alFXZjhhckpIMzNNUXREeEdRN3V1NUdrTW5sRjZldmJhVmJnVGk2ZGxiaXBjU2N3VWV0V2J1cW5vMEtBRnVrdnNIbXR2cWlyZw?oc=5",
       "published_at": "2026-12-21T12:40:10Z",
-      "score": 83
-    },
-    {
-      "id": "25c4b4fd051dccb8",
-      "category": "粒子物理",
-      "title": "Complementarity Between Neutrino Neutral and Charged Current Events in the Search for New Physics: Supplemental material",
-      "text": "Complementarity Between Neutrino Neutral and Charged Current Events in the Search for New Physics: Supplemental material",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBQZ0xHRlhtc0d1ZlJIODZ2S0U1UkRSczNPbmxORGs4UkxuWWV0NzlBUTZ6Ry16YjFwZmN3d3VLZW1ObFlERGZBTnVYZ3c3bW5DOW53Tndjb3hpWmszRmFNMk1rNTFWSmlMV2o3M0NFalM3SEVITGNhdXNLOGptQlhCZ1hUZGhWdWhXVktzX0NGeW9HX2RuUkVqRQ?oc=5",
-      "published_at": "2026-12-19T10:07:57Z",
       "score": 83
     },
     {
@@ -134,6 +124,16 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUZGNi1kUEsyampDMmxzc0ZXTWNWTldrVlRNZDRHNlpqcTUyUHZBYVhfaXRSUzZzVEZYWXhLc0I5RF81UlliZ291NXlWbGwxdU1fcHFqVGRrUjk4N3k2YUpoYUc3WjJnVUZCMG8wV2tqdVd6a1VfZUxlcHEzZUE5NXBERDhHTXowY2FoMU5iekpIczBLY2QzY1N5Z1dqcm9EUlRHLW9rbEVXTWxSMVZZLVN4T0tJVGs?oc=5",
       "published_at": "2026-12-10T08:00:00Z",
       "score": 99
+    },
+    {
+      "id": "187a3064c1e0afbc",
+      "category": "粒子物理",
+      "title": "Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics",
+      "text": "Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRkJLaENEZjBseDVXdWRnVXIzQ2R1WGJUWjA4c1NBVW5wdWtUZ2dOZG11c1Fmb0VFVkRHVjdibkFuNFM0dzNILXgxQjFjYUc2dkNycTZGRDJFQWp3UEU2MXRQaXNndw?oc=5",
+      "published_at": "2026-12-08T13:02:21Z",
+      "score": 83
     },
     {
       "id": "38651f4b6423fb59",
