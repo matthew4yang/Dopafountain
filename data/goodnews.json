@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:21:02.824572Z",
+  "updated_at": "2026-12-26T22:58:40.286578Z",
   "count": 58,
   "auto_count": 61,
   "verified_seed_count": 2,
@@ -98,22 +98,12 @@
     {
       "id": "811a2f4a71ecf977",
       "category": "宇宙探索",
-      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
-      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "title": "天文学家发现有史以来观察到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观察到的化学成分最原始的星系",
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
       "published_at": "2026-12-16T08:00:00Z",
       "score": 90
-    },
-    {
-      "id": "289b243d72c7a731",
-      "category": "宇宙探索",
-      "title": "韦伯在特别简报中提供了迄今为止最深的宇宙红外图像",
-      "text": "韦伯在特别简报中提供了迄今为止最深的宇宙红外图像",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaENWRnJQdnNxTy1Od1cyYi1uZUNsZnJMQU00WDdVZ1ZhVVpmQU8xVFdsbFVJWnBHYmtIMGZJY2ZncXNtVGh6VzNSeHI2RkNJYl9oRU9GdDNVaXFEMkc4ZHZOS2thT1FBYi1uTndVX3h2SFdZV3hYQS1pVGQwRkMtdHlGaGZwbWtLUFFFNXd5ZEE0Rjh6REZPOFZ6Z3NudDZFZUtWbF9VSVhXLXU4MDctTllGcnZ6R05GNU1VczNNS1c2VlhRcDhhX2FyNGdJWS1PV3V6dWl3?oc=5",
-      "published_at": "2026-12-14T01:50:43Z",
-      "score": 83
     },
     {
       "id": "f6a754ceff449229",
@@ -358,8 +348,8 @@
     {
       "id": "41bc743354d9be8f",
       "category": "古生物学",
-      "title": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
-      "text": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
+      "title": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
+      "text": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
       "source": "PLOS",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BZ3pmS1RLYlF4NVdRMmNkdkM2dUZpS0hDb2tQaktkV3FGeG5UWnVuMU9hS1FWSGtqWHZvb29Ea3FudWNDOGdXU0FaTm5VN0RzakNGRS1wX2tXWXdBRi1nOThaZk5qQk5wSC1hak96ZXVvUDdERzJRV0xPdUdiUQ?oc=5",
       "published_at": "2026-11-12T19:05:16Z",
@@ -368,12 +358,22 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
-      "text": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
+      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
       "score": 89
+    },
+    {
+      "id": "6f17505fc480d1fc",
+      "category": "宇宙探索",
+      "title": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
+      "text": "天文学家发现宇宙中最古老的致密类星体对 Nāpōwawaā'enakaulua",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
+      "published_at": "2026-11-10T08:00:00Z",
+      "score": 83
     },
     {
       "id": "749e0c11e05e761b",
