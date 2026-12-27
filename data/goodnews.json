@@ -1,19 +1,29 @@
 {
-  "updated_at": "2026-12-27T16:31:55.086681Z",
-  "count": 25,
-  "auto_count": 61,
+  "updated_at": "2026-12-27T20:56:16.378430Z",
+  "count": 27,
+  "auto_count": 60,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
     {
-      "id": "e73ce446224645a1",
+      "id": "c09f685a71f5abb6",
       "category": "宇宙探索",
-      "title": "Webb reveals black hole that formed before its galaxy",
-      "text": "Webb reveals black hole that formed before its galaxy",
+      "title": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
+      "text": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
       "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeFp5SEVnUWx6MTRCSk80Vjh2d1lhLVU4c1NvVld4cl95ZHVNcHVneE5WU1JlcnRGc2lHT3FiYnRlT2hMZVIxQ2ZLSlhvcG5GRW5CNEVPdm1tOGR3Z3JIUW8wWjFzeUJkNjJoLVhIT194OEg5LTY1bzFUOVJNcERsbmtDcklmZzg0R3NHQ0VLNEN3NEp6SVh3Y25JRi1LUThfSjdiWlFfcDA3RzBpdXJqcDUxVGJ1eGpjZGxEOQ?oc=5",
-      "published_at": "2026-12-25T10:06:24Z",
-      "score": 89
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTNndXI4Tms3RTFoU0VfbXQydDUxU2RvZThoYW4tWjZ1aHpMNjdZV2I4TjFHa05zbXFPRFFiVjIwTjRoYUxNZGVWSWcwODhJZFhtN0ZvT1YwX3FldXVhc3pxSnpoN1k2OU1RQ1dnWUtfaklVT2xWdmJEZHdPSk5QZWJ4bw?oc=5",
+      "published_at": "2026-12-24T16:59:40Z",
+      "score": 83
+    },
+    {
+      "id": "b8e13a04967d8472",
+      "category": "宇宙探索",
+      "title": "XMM-Newton maps black hole surroundings",
+      "text": "XMM-Newton maps black hole surroundings",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQem9UUVRDYXVVeGE3VkpmUjJtVWZ3Q3RrT1k2QnN0NHo1SHIxeGV2bks1UW53S0I0Y3ZEV1dkbzRjQ2JLZmNuTHpPd3hEa0xtZjNHZzB0QjRJa25lZGt3dmJSUDlXcE1RRTRSZnZwcERxU1VKTnc3UmwtMUFybURGYjFUc2NOTWlCUzUwMWItMWxpeUJBbWlqOXI4cklSVFc3TktN?oc=5",
+      "published_at": "2026-12-23T11:27:34Z",
+      "score": 83
     },
     {
       "id": "b1632a39bee49055",
@@ -46,26 +56,6 @@
       "score": 83
     },
     {
-      "id": "f43c654d9a7335f8",
-      "category": "粒子物理",
-      "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
-      "text": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84TDhXUE5udDJFZXFsdVJ3Qm9SNVg3alFXZjhhckpIMzNNUXREeEdRN3V1NUdrTW5sRjZldmJhVmJnVGk2ZGxiaXBjU2N3VWV0V2J1cW5vMEtBRnVrdnNIbXR2cWlyZw?oc=5",
-      "published_at": "2026-12-21T12:40:10Z",
-      "score": 83
-    },
-    {
-      "id": "0d4465214d51186b",
-      "category": "宇宙探索",
-      "title": "Gaia’s asteroid discoveries",
-      "text": "Gaia’s asteroid discoveries",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52dWJtbm1Fbl9DZ2Zxc1FqeTBPRDV1RWluNi11ZjVHVDZrcVJWSHJUMHpKMEh3dWtBRE9CS0xGcnFmOVpPUloxdkY5cVRZX084N19kVThrWW43LTB3RmdJUHd6Z0o1QnBNYmNWZk0ybHVTUEdz?oc=5",
-      "published_at": "2026-12-19T18:12:17Z",
-      "score": 83
-    },
-    {
       "id": "25c4b4fd051dccb8",
       "category": "粒子物理",
       "title": "Complementarity Between Neutrino Neutral and Charged Current Events in the Search for New Physics: Supplemental material",
@@ -76,24 +66,24 @@
       "score": 83
     },
     {
-      "id": "c09f685a71f5abb6",
+      "id": "f6a754ceff449229",
       "category": "宇宙探索",
-      "title": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
-      "text": "COSMOS Field MoM-z14 Galaxy (NIRCam pullout image)",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0dCSmIwZGRrZVZEaTZQNVAzSWtJT0Zqdzh6MUl6UHdWYmVrd1picnFsaGpKQWRralZfeVAwUG12dXVwUXk0a1ZNVk5FRGJrTTQ3czNhaVc2ejk5T1BHeThZRmJETTAwWFIzY3RyUkFZUkdRbFlHal9mVHczUHBxS2MxOA?oc=5",
-      "published_at": "2026-12-17T06:27:51Z",
-      "score": 83
+      "title": "Rubin’s Asteroid Discoveries (fulldome video, as of 8 December 2026)",
+      "text": "Rubin’s Asteroid Discoveries (fulldome video, as of 8 December 2026)",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabUlLc0VyU3U3Qm5GQmpsdkluN3JZd3ZFeC1yNTdiWGV4dlBSeXNSak1HZEZvLXRoYWFrNGlkTFotZExFTmNmZm00NEpMTHRtTlozb2dRdVM4b3c?oc=5",
+      "published_at": "2026-12-12T04:28:29Z",
+      "score": 89
     },
     {
-      "id": "811a2f4a71ecf977",
+      "id": "012aefa612725806",
       "category": "宇宙探索",
-      "title": "Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
-      "text": "Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
-      "published_at": "2026-12-16T08:00:00Z",
-      "score": 90
+      "title": "Webb reveals millions of stars in nearby galaxy",
+      "text": "Webb reveals millions of stars in nearby galaxy",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUHM0MkQzaXhRM0FBdnpJZVlXenpjX0NLVURZYXJBVmdCcnhZcENqVGZLblViUjRpdy1EZzFROUFhTHBsbVJSd2dSd2RzWl9pNEM1TGVyVjVNZ2pvMnN4VDFQdDhOWXkwaVp0YzBTOXVBa29oaE1LbDA4TjdSWUY5UGNadUN2cGMtVzV6SUQzdFpRZG81TlptYTlCb1lqRlZ3aE9uMk1LM1BfOHE4Skt1X0wzQWo?oc=5",
+      "published_at": "2026-12-12T03:17:43Z",
+      "score": 83
     },
     {
       "id": "c9caedcc97976408",
@@ -136,6 +126,16 @@
       "score": 83
     },
     {
+      "id": "0fa51be39fadcc76",
+      "category": "粒子物理",
+      "title": "Strong constraints on Higgsino dark matter from solar capture",
+      "text": "Strong constraints on Higgsino dark matter from solar capture",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGp3REZsY1hONXJpYThPY2FXY3J4YVg5YldVQ1N2Y3h5VDlMc1o1T3BKLXBkV2s5Nm5USXdpZHFRMmwzTWFqNkQ5Ui1pY09FY2ZkQXdHZi0tUVBsZGhIdXhsMFdiM3BvT2ttSUtsMWZYcUFRN1RBd3RjOGgwc3dvVnhCLTA?oc=5",
+      "published_at": "2026-12-03T15:22:21Z",
+      "score": 83
+    },
+    {
       "id": "31fadf16fd91a970",
       "category": "宇宙探索",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
@@ -174,6 +174,26 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnN1MxWXBNUEZPcXNCS0twZGtFeTdISzR5RHpHM3VXdnF3U0V6VVIzZzVLVjJkYkhnZFZmQUNQZjFwVzhZR0VoejhGUE9HREhHR1Vabkd2Y1d0M09md1hhTkFn?oc=5",
       "published_at": "2026-11-15T16:23:56Z",
       "score": 96
+    },
+    {
+      "id": "6f17505fc480d1fc",
+      "category": "宇宙探索",
+      "title": "Astronomers Discover Nāpōwawāʻenakaulua, the Oldest Compact Quasar Pair in the Universe",
+      "text": "Astronomers Discover Nāpōwawāʻenakaulua, the Oldest Compact Quasar Pair in the Universe",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
+      "published_at": "2026-11-10T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "90e82e6ebd9328e3",
+      "category": "宇宙探索",
+      "title": "NOIRLab Nuggets: The Discovery of the Most Distant Galaxy Proto-Supercluster",
+      "text": "NOIRLab Nuggets: The Discovery of the Most Distant Galaxy Proto-Supercluster",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
+      "published_at": "2026-11-05T08:00:00Z",
+      "score": 83
     },
     {
       "id": "edbfd352ed93d459",
