@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:56:18.132843Z",
+  "updated_at": "2026-12-28T18:51:58.277975Z",
   "count": 26,
   "auto_count": 60,
   "verified_seed_count": 2,
@@ -56,6 +56,16 @@
       "score": 83
     },
     {
+      "id": "25c4b4fd051dccb8",
+      "category": "粒子物理",
+      "title": "Complementarity Between Neutrino Neutral and Charged Current Events in the Search for New Physics: Supplemental material",
+      "text": "Complementarity Between Neutrino Neutral and Charged Current Events in the Search for New Physics: Supplemental material",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBQZ0xHRlhtc0d1ZlJIODZ2S0U1UkRSczNPbmxORGs4UkxuWWV0NzlBUTZ6Ry16YjFwZmN3d3VLZW1ObFlERGZBTnVYZ3c3bW5DOW53Tndjb3hpWmszRmFNMk1rNTFWSmlMV2o3M0NFalM3SEVITGNhdXNLOGptQlhCZ1hUZGhWdWhXVktzX0NGeW9HX2RuUkVqRQ?oc=5",
+      "published_at": "2026-12-19T10:07:57Z",
+      "score": 83
+    },
+    {
       "id": "8a82d40d17f3be20",
       "category": "宇宙探索",
       "title": "Webb & Hubble reveal relic of our galaxy’s formation",
@@ -106,16 +116,6 @@
       "score": 99
     },
     {
-      "id": "187a3064c1e0afbc",
-      "category": "粒子物理",
-      "title": "Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics",
-      "text": "Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRkJLaENEZjBseDVXdWRnVXIzQ2R1WGJUWjA4c1NBVW5wdWtUZ2dOZG11c1Fmb0VFVkRHVjdibkFuNFM0dzNILXgxQjFjYUc2dkNycTZGRDJFQWp3UEU2MXRQaXNndw?oc=5",
-      "published_at": "2026-12-08T13:02:21Z",
-      "score": 83
-    },
-    {
       "id": "38651f4b6423fb59",
       "category": "宇宙探索",
       "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
@@ -123,16 +123,6 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVNHdUI4eUFWLUEtbDRGalF2LVVMMlR6bGNLNGhVQmp2ZDdwaHNmTVpOenFmSm81aGEteXdkZEcxbzRqaXRGbXpFRXBoTUdiVDY4MTZFMjZDWk5yV0JxcmJfeUlJc0pWTFBRWTNybkkxRlUzdGYwR0FIRE9IY05lRFRGSHpNNDRNeG42MDF0aUMtTEJBZUtTREFrNTVhQ0tVbENIMmFUbWhNRmR1?oc=5",
       "published_at": "2026-12-08T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "0fa51be39fadcc76",
-      "category": "粒子物理",
-      "title": "Strong constraints on Higgsino dark matter from solar capture",
-      "text": "Strong constraints on Higgsino dark matter from solar capture",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGp3REZsY1hONXJpYThPY2FXY3J4YVg5YldVQ1N2Y3h5VDlMc1o1T3BKLXBkV2s5Nm5USXdpZHFRMmwzTWFqNkQ5Ui1pY09FY2ZkQXdHZi0tUVBsZGhIdXhsMFdiM3BvT2ttSUtsMWZYcUFRN1RBd3RjOGgwc3dvVnhCLTA?oc=5",
-      "published_at": "2026-12-03T15:22:21Z",
       "score": 83
     },
     {
@@ -183,6 +173,16 @@
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
       "published_at": "2026-11-10T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "90e82e6ebd9328e3",
+      "category": "宇宙探索",
+      "title": "NOIRLab Nuggets: The Discovery of the Most Distant Galaxy Proto-Supercluster",
+      "text": "NOIRLab Nuggets: The Discovery of the Most Distant Galaxy Proto-Supercluster",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
+      "published_at": "2026-11-05T08:00:00Z",
       "score": 83
     },
     {
