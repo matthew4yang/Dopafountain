@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T18:51:58.277975Z",
+  "updated_at": "2026-12-29T02:17:42.788092Z",
   "count": 26,
-  "auto_count": 60,
+  "auto_count": 57,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -76,16 +76,6 @@
       "score": 83
     },
     {
-      "id": "f6a754ceff449229",
-      "category": "宇宙探索",
-      "title": "Rubin’s Asteroid Discoveries (fulldome video, as of 8 December 2026)",
-      "text": "Rubin’s Asteroid Discoveries (fulldome video, as of 8 December 2026)",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabUlLc0VyU3U3Qm5GQmpsdkluN3JZd3ZFeC1yNTdiWGV4dlBSeXNSak1HZEZvLXRoYWFrNGlkTFotZExFTmNmZm00NEpMTHRtTlozb2dRdVM4b3c?oc=5",
-      "published_at": "2026-12-12T04:28:29Z",
-      "score": 89
-    },
-    {
       "id": "012aefa612725806",
       "category": "宇宙探索",
       "title": "Webb reveals millions of stars in nearby galaxy",
@@ -93,16 +83,6 @@
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUHM0MkQzaXhRM0FBdnpJZVlXenpjX0NLVURZYXJBVmdCcnhZcENqVGZLblViUjRpdy1EZzFROUFhTHBsbVJSd2dSd2RzWl9pNEM1TGVyVjVNZ2pvMnN4VDFQdDhOWXkwaVp0YzBTOXVBa29oaE1LbDA4TjdSWUY5UGNadUN2cGMtVzV6SUQzdFpRZG81TlptYTlCb1lqRlZ3aE9uMk1LM1BfOHE4Skt1X0wzQWo?oc=5",
       "published_at": "2026-12-12T03:17:43Z",
-      "score": 83
-    },
-    {
-      "id": "c9caedcc97976408",
-      "category": "宇宙探索",
-      "title": "ALMA finds gas around the youngest known “dead” galaxy",
-      "text": "ALMA finds gas around the youngest known “dead” galaxy",
-      "source": "ALMA Observatory",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkJOc05Mc08xYlU3eHVsLUpuYmRDYkZ4MEhBRk9mdDFPai0xVl9WTTA3U0NIRU9KTTRDSEo1NUY2Rmk1UlBqSlpCaE8yMlRDbU1BanVxYTlCNGxzczFtSnZpcG82WVBLRmpTaW9pZUNrTXFGU3FsTm9yVXdBLUlQT2Vfd3FBUTM1aDhNTm5BNHlmODFvdjJqQ1hCdktaX1k?oc=5",
-      "published_at": "2026-12-11T08:00:00Z",
       "score": 83
     },
     {
@@ -116,6 +96,16 @@
       "score": 99
     },
     {
+      "id": "ddcd2977830e76ea",
+      "category": "宇宙探索",
+      "title": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+      "text": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+      "source": "Eso.org",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRmtNOUR0eUdYalk0STJ1ckhPVF9DVnBTYTBYTEl0M3hZeTItdTc5U0UzLTc0OEZFYTM1Z3VSUzk0SGJPcFBHaGhMSlg4MmEwaGc?oc=5",
+      "published_at": "2026-12-10T08:00:00Z",
+      "score": 83
+    },
+    {
       "id": "38651f4b6423fb59",
       "category": "宇宙探索",
       "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
@@ -126,12 +116,32 @@
       "score": 83
     },
     {
+      "id": "d431c158330ed975",
+      "category": "宇宙探索",
+      "title": "Webb finds new hints for planet around closest solar twin",
+      "text": "Webb finds new hints for planet around closest solar twin",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaEhtWjBDMHhLSGlnMnVLRDkyUTVjay03SFZ0YTR0amtpWlZQS29rVGhCclJudFlETkxZWm5RZ0VOTFJrR0RnOWEyLVJFZ0ZOaWZIMkphUEEyUXhTY1lnNHkwYkR0MVhWblZfWkRwc19aNXhsREJhNUFjWXhJbXNJbW84UFlJX1VoVUlqcWYzRnJZSU1zQ2hfZjlkRW9UMkN5MkFWcDJ4RTk4ejlFbzIybUFmOTNoaUIzSklWUGhfLUNTUQ?oc=5",
+      "published_at": "2026-12-06T05:52:16Z",
+      "score": 83
+    },
+    {
       "id": "31fadf16fd91a970",
       "category": "宇宙探索",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "text": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
+      "published_at": "2026-12-02T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "24bc24609bac7ee9",
+      "category": "宇宙探索",
+      "title": "Gaia’s new map of our galaxy and its neighbours",
+      "text": "Gaia’s new map of our galaxy and its neighbours",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RkcXcwOWxSSFJKa2xUdWpud1I2ZTZRVGd2Y0FGSTE0dDdqZmg4VkhwNllxeXloVDJ3T1l6Q0tmcmNiNU1keUwwbXlsRUZHdlYwVFlZN2VTSlZDY3FYemtPTFZPRkJVdWJ1SDB6TTIweUNsNThBdk1CLVMwLTg4cGVmQjgtTW1WU3p2N3ZvRVI5alB6R1E5YmNmYzE0ZDFTeG9OVkZCX2RvWWk1?oc=5",
       "published_at": "2026-12-02T08:00:00Z",
       "score": 83
     },
@@ -164,26 +174,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnN1MxWXBNUEZPcXNCS0twZGtFeTdISzR5RHpHM3VXdnF3U0V6VVIzZzVLVjJkYkhnZFZmQUNQZjFwVzhZR0VoejhGUE9HREhHR1Vabkd2Y1d0M09md1hhTkFn?oc=5",
       "published_at": "2026-11-15T16:23:56Z",
       "score": 96
-    },
-    {
-      "id": "6f17505fc480d1fc",
-      "category": "宇宙探索",
-      "title": "Astronomers Discover Nāpōwawāʻenakaulua, the Oldest Compact Quasar Pair in the Universe",
-      "text": "Astronomers Discover Nāpōwawāʻenakaulua, the Oldest Compact Quasar Pair in the Universe",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNk8tLXdXcmpHdEpoUnhoWEdldUFSLTVsX01JbmFnMUJkQmxPb05COURVS2RUekFMSGZvWC0tVTg0OEZkcE5yck45QlBWeVEyb2pPLUMtWQ?oc=5",
-      "published_at": "2026-11-10T08:00:00Z",
-      "score": 83
-    },
-    {
-      "id": "90e82e6ebd9328e3",
-      "category": "宇宙探索",
-      "title": "NOIRLab Nuggets: The Discovery of the Most Distant Galaxy Proto-Supercluster",
-      "text": "NOIRLab Nuggets: The Discovery of the Most Distant Galaxy Proto-Supercluster",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
-      "published_at": "2026-11-05T08:00:00Z",
-      "score": 83
     },
     {
       "id": "edbfd352ed93d459",
@@ -243,6 +233,16 @@
       "source": "Cell Press",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVUgtNHYyQTBLMThtMW5FanlVdkdGTlJHcDR1LWw3VFRIMXNiVkV5SXpMZ0ItZlI2bi0yUC1xZXQyOTdqT2JyelctN2RqYVJaRUJNVVdVMGdpRXU4Q3UxaWVLSkpiMXhSVllic2RJYURXci1KMFE?oc=5",
       "published_at": "2026-10-05T07:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "31c5893fd9d18739",
+      "category": "宇宙探索",
+      "title": "Successful Earth flyby improves Juice’s course to Jupiter",
+      "text": "Successful Earth flyby improves Juice’s course to Jupiter",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDBWMjM3alBkZGJ0aDdVa2NReEpMWTVZV3ZxcUdtaTFma003ZG1yNV9oeUQwelZaa0ZFNnN4VzlHQW1mMHV6ei01V2ZvYUxibzd3NGJGYzdJRWpoQXczb20zWmxEUDJxT1BrdkEtSVlvMmV3aFJLSlY0MjhTMXZEVGxhYmtGZ1BRVnpjaVZtT3hEYlh4U2Vta3hWcjhEWUZfUkpNVmQxUkQ2VUhLR2JHY3QwSEVteFJlaW5Kc2NXZw?oc=5",
+      "published_at": "2026-09-28T07:00:00Z",
       "score": 83
     },
     {
