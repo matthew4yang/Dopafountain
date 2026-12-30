@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T03:41:06.994453Z",
-  "count": 58,
-  "auto_count": 60,
+  "updated_at": "2026-12-30T11:43:00.645696Z",
+  "count": 56,
+  "auto_count": 58,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
@@ -56,6 +56,16 @@
       "score": 96
     },
     {
+      "id": "c66526695377c54c",
+      "category": "粒子物理",
+      "title": "利用 LUX-ZEPLIN (LZ) 实验在扩展核反冲能量窗口中寻找暗物质粒子相互作用",
+      "text": "利用 LUX-ZEPLIN (LZ) 实验在扩展核反冲能量窗口中寻找暗物质粒子相互作用",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LRlN0aE9vYk9NWnNCWkJnR2xRMG50M25Gdk4tLTNjdURUZmsyckFybk0xX3VfN1JfbmJXQW5kNHNPY1lZY3JDQzdxNEtUSTNJZnZKYmI0aW1jUjhrZGJ5TnVPZzkzQQ?oc=5",
+      "published_at": "2026-12-22T13:07:28Z",
+      "score": 89
+    },
+    {
       "id": "d42d7ab72f044f34",
       "category": "宇宙探索",
       "title": "美国宇航局奥德赛号的火星最终图像显示了陨石坑景观",
@@ -63,6 +73,16 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUt3dkNCZk9xYm5hTjA0dzRQLVcySHNOMnRXV2pIZWl3Z0RCNkk1VTNXNHVHWWpoSVluZXNpX01YdlpxMDVLenFocjZCM1JSMjV1RW9ncUNGUllLUERKWjMwQTdnbDlVYnhpZkVjemN6bHlKUVRtYkhzZlpwRGJOejNNNVhWS0E2N1o0aGo4dC1zVG50eVItVzBwdG5BUQ?oc=5",
       "published_at": "2026-12-21T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "25c4b4fd051dccb8",
+      "category": "粒子物理",
+      "title": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
+      "text": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBQZ0xHRlhtc0d1ZlJIODZ2S0U1UkRSczNPbmxORGs4UkxuWWV0NzlBUTZ6Ry16YjFwZmN3d3VLZW1ObFlERGZBTnVYZ3c3bW5DOW53Tndjb3hpWmszRmFNMk1rNTFWSmlMV2o3M0NFalM3SEVITGNhdXNLOGptQlhCZ1hUZGhWdWhXVktzX0NGeW9HX2RuUkVqRQ?oc=5",
+      "published_at": "2026-12-19T10:07:57Z",
       "score": 83
     },
     {
@@ -76,16 +96,6 @@
       "score": 83
     },
     {
-      "id": "f6a754ceff449229",
-      "category": "宇宙探索",
-      "title": "鲁宾的小行星发现（全视频，截至 2026 年 12 月 8 日）",
-      "text": "鲁宾的小行星发现（全视频，截至 2026 年 12 月 8 日）",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabUlLc0VyU3U3Qm5GQmpsdkluN3JZd3ZFeC1yNTdiWGV4dlBSeXNSak1HZEZvLXRoYWFrNGlkTFotZExFTmNmZm00NEpMTHRtTlozb2dRdVM4b3c?oc=5",
-      "published_at": "2026-12-12T04:28:29Z",
-      "score": 89
-    },
-    {
       "id": "012aefa612725806",
       "category": "宇宙探索",
       "title": "韦伯揭示了附近星系中数百万颗恒星",
@@ -94,6 +104,16 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUHM0MkQzaXhRM0FBdnpJZVlXenpjX0NLVURZYXJBVmdCcnhZcENqVGZLblViUjRpdy1EZzFROUFhTHBsbVJSd2dSd2RzWl9pNEM1TGVyVjVNZ2pvMnN4VDFQdDhOWXkwaVp0YzBTOXVBa29oaE1LbDA4TjdSWUY5UGNadUN2cGMtVzV6SUQzdFpRZG81TlptYTlCb1lqRlZ3aE9uMk1LM1BfOHE4Skt1X0wzQWo?oc=5",
       "published_at": "2026-12-12T03:17:43Z",
       "score": 83
+    },
+    {
+      "id": "197f7d0f7d8900a8",
+      "category": "宇宙探索",
+      "title": "鲁宾的小行星发现（截至 2026 年 12 月 8 日）",
+      "text": "鲁宾的小行星发现（截至 2026 年 12 月 8 日）",
+      "source": "NOIRLab",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56N1NQUEdUNGRjX0EzZjVtUXZqT29VeGRfci1Nc3ZqNFp6Y19ETEFoT2JxOVJ3LUpscVFjcHRqLWRVXy0yWVdZV2xXMzVhdmRRejl5ZHcwa0swY00?oc=5",
+      "published_at": "2026-12-11T08:00:00Z",
+      "score": 89
     },
     {
       "id": "c9caedcc97976408",
@@ -146,16 +166,6 @@
       "score": 89
     },
     {
-      "id": "230e46c0ea0cbef8",
-      "category": "宇宙探索",
-      "title": "罗马太空望远镜的第一批图像揭晓",
-      "text": "罗马太空望远镜的第一批图像揭晓",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMW1IQWpqdW8wSzlDUlJURGZCTEl6RUJwSGxSa0Z0OWo5S2hxZFd2RFByWWhxN2JyVFRIY2dsMU9ZVUg5NTZUTzdtdTVpb2xXQ3AxZHFZTHo5MVJyNUd3ZjNzRXNCVDFyWW1yV2RvNWxVV3NZaThVUkM0LUVyLXNmLXZoU180Mlk1S3Q0ZEZ2VFlKSy1Bb0N5TjVibFozaVRCNHB1Y1pueDlLcTdtT1A4?oc=5",
-      "published_at": "2026-12-08T08:52:50Z",
-      "score": 83
-    },
-    {
       "id": "38651f4b6423fb59",
       "category": "宇宙探索",
       "title": "帕洛马天文台黑尔望远镜发现美国宇航局的欧罗巴快艇",
@@ -166,12 +176,12 @@
       "score": 83
     },
     {
-      "id": "187a3064c1e0afbc",
-      "category": "粒子物理",
-      "title": "寻找新物理学中中微子中性电流和带电电流事件之间的互补性",
-      "text": "寻找新物理学中中微子中性电流和带电电流事件之间的互补性",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRkJLaENEZjBseDVXdWRnVXIzQ2R1WGJUWjA4c1NBVW5wdWtUZ2dOZG11c1Fmb0VFVkRHVjdibkFuNFM0dzNILXgxQjFjYUc2dkNycTZGRDJFQWp3UEU2MXRQaXNndw?oc=5",
+      "id": "230e46c0ea0cbef8",
+      "category": "宇宙探索",
+      "title": "罗马太空望远镜的第一批图像揭晓",
+      "text": "罗马太空望远镜的第一批图像揭晓",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2hyTmVfYmlaYnpxLWQtejJici14REpZSC1BeG1nY0lIWnR0RWdwLTUzRGl5N0tybkVBb0ZLUmE1TlJLQVB5MlJpaUdNeHl0SFJydWVjckVFdEJ0eWNIV0xkMzV0azdTQ0FoVHRPQ0JwcXZYRm4xczJwRnctZG5xSDBLazZPWTA0WFRackczMFd1TVhfYjQ3MnkzVWdYNmRUMnl5SEM2bW5RMXc?oc=5",
       "published_at": "2026-12-08T08:00:00Z",
       "score": 83
     },
@@ -181,7 +191,7 @@
       "title": "美国宇航局发布南希·格雷斯·罗马太空望远镜的第一张图像",
       "text": "美国宇航局发布南希·格雷斯·罗马太空望远镜的第一张图像",
       "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3FuZC1XakJ1XzB4SERMeUtqakZVS2FVblZfaGVQYnBUSWZHNVZvdkVsRS0zVFloY25BSnJ1bVZ3OWZNNVYzTTdrVWZoLVJsN0RXcDVsZEU0aFZhcG9fM19ndEJ1TnZIUDNlM0dlX2hNSW82RGZNVWV1MFl2NDhFb0NUOFF5Q2x2cThtSkx3WWF0WXdPX0t4ZXdXb1o4V0o3Vnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlE3RGlVM2V2UHJuUFI0WDJYR19xSFV1REFwdEs3cnBGY3A4WTc4cjMwN1dBLVVsYUFvNGVlXzJMQlBWNERXcWljejlJOGdIT3FPa1Q2M0d0eHB6UktLTTdCRVlGQ2hKdXdTUkJfbzFiVEM0a0ZLb2ZOaFJZZWFKNkZzUjJjZXZVME03VDA0Q3JLRWprLTZRQkRKdlQ?oc=5",
       "published_at": "2026-12-07T08:00:00Z",
       "score": 83
     },
@@ -214,16 +224,6 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RkcXcwOWxSSFJKa2xUdWpud1I2ZTZRVGd2Y0FGSTE0dDdqZmg4VkhwNllxeXloVDJ3T1l6Q0tmcmNiNU1keUwwbXlsRUZHdlYwVFlZN2VTSlZDY3FYemtPTFZPRkJVdWJ1SDB6TTIweUNsNThBdk1CLVMwLTg4cGVmQjgtTW1WU3p2N3ZvRVI5alB6R1E5YmNmYzE0ZDFTeG9OVkZCX2RvWWk1?oc=5",
       "published_at": "2026-12-02T08:00:00Z",
       "score": 83
-    },
-    {
-      "id": "503f47a424b1d3d3",
-      "category": "粒子物理",
-      "title": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
-      "text": "通过 LUX-ZEPLIN (LZ) 实验寻找扩展核反冲能量窗口中的暗物质粒子相互作用",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnMGU5SFdHdC1sR0tBWVJFeHkycVVNUWJoNEZhR3J3c3dndE5RQXZpdGsyZmxoX05OWm52UDhzeHNaOVpSSjdnNkktbW5EUDZOQndZanU5b0tkb2JDZkxSS0xxWThkQQ?oc=5",
-      "published_at": "2026-12-01T08:00:00Z",
-      "score": 89
     },
     {
       "id": "4c03b2a5ba5ea35c",
@@ -266,16 +266,6 @@
       "score": 83
     },
     {
-      "id": "1703a2d3877e3c95",
-      "category": "宇宙探索",
-      "title": "加入我们现场观看小行星 Dimorphos 的第一张图像",
-      "text": "加入我们现场观看小行星 Dimorphos 的第一张图像",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3FTTHU0dER0WFppREwzQ1F4Q2NVZjRmRVNLNEZZMHJRZ2V1TmlnUHlUOE9kLVdMamRmNUFaclV6aUsxMzUzY1htcldZRWFZdVRWR3J4QzVsQzZ3SFo5NEE4VjlOUGx6c1ZXUWg2NWdiY3Q4ellUX19JVTBQMkhTSXRCc1M3eW1BQlBwSnoxTDdNZkkwMEZseFFDMnYwbzlXMzJWWENXTzNRLVhYOVNNSFVwMlg?oc=5",
-      "published_at": "2026-11-18T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "958e8b069bd7adbe",
       "category": "粒子物理",
       "title": "改进对μ子电偶极矩的直接限制",
@@ -308,8 +298,8 @@
     {
       "id": "41bc743354d9be8f",
       "category": "古生物学",
-      "title": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
-      "text": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
+      "title": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
+      "text": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
       "source": "PLOS",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BZ3pmS1RLYlF4NVdRMmNkdkM2dUZpS0hDb2tQaktkV3FGeG5UWnVuMU9hS1FWSGtqWHZvb29Ea3FudWNDOGdXU0FaTm5VN0RzakNGRS1wX2tXWXdBRi1nOThaZk5qQk5wSC1hak96ZXVvUDdERzJRV0xPdUdiUQ?oc=5",
       "published_at": "2026-11-12T19:05:16Z",
@@ -346,12 +336,12 @@
       "score": 83
     },
     {
-      "id": "749e0c11e05e761b",
+      "id": "5db2d32cf6ffadb1",
       "category": "粒子物理",
-      "title": "LHCb 发现了百亿分之一粒子衰变的证据 – 家",
-      "text": "LHCb 发现了百亿分之一粒子衰变的证据 – 家",
-      "source": "CERN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNTWmx0TnUwZzdobjloZG10WE5UWkJ4aW5wcXdyY3A0YUt1elU3Sm9YNE1jUkJGc0JaNlVJdWVoRUJ6RWtCZE1aNHBMZlFnbmFVUjYwM1RJNzJjSnJNTVBBQnNjLTl1LV9YcFR2YjhvNU1mRWYwWkd4azhrVHMtUg?oc=5",
+      "title": "LHCb 发现了百亿分之一粒子衰变的证据",
+      "text": "LHCb 发现了百亿分之一粒子衰变的证据",
+      "source": "INFN - Istituto Nazionale di Fisica Nucleare",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnk0M2NEdldYNUUwR21tbFNSQnBwcklaekNzZGd5U20wWDNneW01ZW55RFVUODduWUlGUVpiMndZc2lhYmY5V0RlX3VyaW1ISzVVVHlmS0tNLTJrTUxEWTlCU24wejc0cU05YjdUbEhDalNLVnRJOFl2NGM3ejR1Qm9iSWVZWGc?oc=5",
       "published_at": "2026-11-03T08:00:00Z",
       "score": 90
     },
@@ -446,16 +436,6 @@
       "score": 90
     },
     {
-      "id": "e1226b20f5b08145",
-      "category": "粒子物理",
-      "title": "暗物质直接探测的有效场论 1 有效理论介绍与总结",
-      "text": "暗物质直接探测的有效场论 1 有效理论介绍与总结",
-      "source": "SLAC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02Y09BcTBnbW50V25WWWlGa0Z4bXZlSzlKM0J4emxVTnFHQlFIcGY2ZGFIckRKY2hmTkNJRlFnMjctbGs0VzROTjVzTXpDWl9JQUxnOGdnS05WTEsxN3dheW1nRkRJcU5YNTlETnppZWh6UQ?oc=5",
-      "published_at": "2026-10-22T06:35:43Z",
-      "score": 83
-    },
-    {
       "id": "abff581823346a3c",
       "category": "粒子物理",
       "title": "质子中横向动量相关和共线帕子分布的首次同步分析",
@@ -463,6 +443,16 @@
       "source": "APS Journals",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14b2dlZ19IYnRtZ3YyLTg4RGVHU0dESmc4Vk9lb1JHZWxIOEZtZjFRcmdRNFltUi1rNHZEdVQ1cEtsS1h3MEhRMm4tX2R5Nm96WlZpRTVHVFdhMDRfU2FtSi1TU3NiQQ?oc=5",
       "published_at": "2026-10-22T03:51:18Z",
+      "score": 83
+    },
+    {
+      "id": "fdc9823de901a7e8",
+      "category": "宇宙探索",
+      "title": "研究发现银河系中心黑洞周围的气体富含金属",
+      "text": "研究发现银河系中心黑洞周围的气体富含金属",
+      "source": "Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3RScWx4MUdCdEdaNFc4eFZiUElCdHZMaXg3dnpCTUVjOFpvaVVKd21VdmU4WmNrSkRJaUxpSmJ6dzhERk5MWTdaZ3BtRmZ3Rk9PX3B6Mm5pb3d0bUNENlNfMlNOZkJqWmdRZnpvVEdKeXk4d0ZzVmU2ZkxSWl9GU0xXR1pXaW53d255R3NIa3ZsakI1QTlEOW9WaV9uUQ?oc=5",
+      "published_at": "2026-10-20T07:00:00Z",
       "score": 83
     },
     {
@@ -476,13 +466,13 @@
       "score": 89
     },
     {
-      "id": "65e8a1146a356eb2",
-      "category": "粒子物理",
-      "title": "光束测试推动了未来圆形对撞机探测器技术的进步 – 主页",
-      "text": "光束测试推动了未来圆形对撞机探测器技术的进步 – 主页",
-      "source": "CERN",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3UwZmZLai0xb2I1S0dhZkU0SWhIcVNzV2l0QVRrclM1N0w5NmdPRnJKQ2FLUGVPYWYyYXlvN0hIdV92UzA0OTFIdHltLUo5Q1A1cDEyZ2ZHQklNTnc2azRTaVU0anpzTmM3RmVIS0hmcUNXYTJhNUZNa1ZGQjdlSWtJcDVzQUJTSXlRc2l1bmlaQXBVd19rekZpTkZfNEV2Yl9sRQ?oc=5",
-      "published_at": "2026-10-07T07:00:00Z",
+      "id": "c172283fa26f4b8b",
+      "category": "宇宙探索",
+      "title": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
+      "text": "ALMA 揭示了最小圆盘中隐藏的行星形成结构",
+      "source": "ALMA Observatory",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXBmellaaUh0MWxaSHhzRTIxanFFVU13XzFtTmVvOVNKZFEwNU9TTWNGaktZTWtWdmFyMlVjSjBncDVFVmsybU52UDZIYWI1TWdfUHBCSldkcjZTX200U3lZQkdSWkNLMVh0b2MtaTBTcnJDNURCenlTRGtyXzBkNXd2LVl4Z1hUM1RjSW1kcjAweTBVTDNTa3RFZ25tc0luSzRnUW5uS3BEeWZmZVZRWHdUT3ZSNGhkeGc?oc=5",
+      "published_at": "2026-10-14T07:00:00Z",
       "score": 83
     },
     {
@@ -514,16 +504,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBad1diZ25MNVNKMHp4WklQekxLU25EMjZIbHVxYzhMd1FVTVJITFc2cVZWb0Y3Wk9yU2ZuWTRrRlRqSDRnYllPZHFub2Q3QnpuVW9pbWNFcGtHZ3lRVTB5QkVqUkJsUQ?oc=5",
       "published_at": "2026-09-24T06:59:52Z",
       "score": 96
-    },
-    {
-      "id": "seed-nasa-prima-20260923",
-      "category": "宇宙探索",
-      "title": "NASA选定PRIMA远红外望远镜进入下一阶段开发",
-      "text": "PRIMA成为NASA Probe Explorers任务类别的首个项目，将利用远红外观测研究行星、恒星、黑洞形成以及宇宙中水的演化。",
-      "source": "NASA/JPL",
-      "url": "https://www.jpl.nasa.gov/news/nasa-selects-far-infrared-telescope-as-first-in-new-mission-class/",
-      "published_at": "2026-09-23T00:00:00Z",
-      "score": 78
     },
     {
       "id": "ba83eaa321aa8de2",
