@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:38:35.536454Z",
-  "count": 58,
+  "updated_at": "2026-12-31T21:47:27.837573Z",
+  "count": 59,
   "auto_count": 61,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
@@ -126,20 +126,10 @@
       "score": 83
     },
     {
-      "id": "25c4b4fd051dccb8",
-      "category": "粒子物理",
-      "title": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
-      "text": "寻找新物理学中中微子中性和带电电流事件之间的互补性：补充材料",
-      "source": "APS Journals",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajBQZ0xHRlhtc0d1ZlJIODZ2S0U1UkRSczNPbmxORGs4UkxuWWV0NzlBUTZ6Ry16YjFwZmN3d3VLZW1ObFlERGZBTnVYZ3c3bW5DOW53Tndjb3hpWmszRmFNMk1rNTFWSmlMV2o3M0NFalM3SEVITGNhdXNLOGptQlhCZ1hUZGhWdWhXVktzX0NGeW9HX2RuUkVqRQ?oc=5",
-      "published_at": "2026-12-19T10:07:57Z",
-      "score": 83
-    },
-    {
       "id": "811a2f4a71ecf977",
       "category": "宇宙探索",
-      "title": "天文学家发现有史以来观察到的化学成分最原始的星系",
-      "text": "天文学家发现有史以来观察到的化学成分最原始的星系",
+      "title": "天文学家发现有史以来观测到的化学成分最原始的星系",
+      "text": "天文学家发现有史以来观测到的化学成分最原始的星系",
       "source": "NOIRLab",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eFNHUE1nY2hVTThFczBqbDdLbkNkWDM1a1hycjlycmM4d1hLcWlITWlQTHRrUDRtY3dxcWlBM3JIMDB2WVRWUEUzeGM5bGRIcXdZOWFqaw?oc=5",
       "published_at": "2026-12-16T08:00:00Z",
@@ -212,6 +202,16 @@
       "text": "罗马太空望远镜的第一批图像揭晓",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2hyTmVfYmlaYnpxLWQtejJici14REpZSC1BeG1nY0lIWnR0RWdwLTUzRGl5N0tybkVBb0ZLUmE1TlJLQVB5MlJpaUdNeHl0SFJydWVjckVFdEJ0eWNIV0xkMzV0azdTQ0FoVHRPQ0JwcXZYRm4xczJwRnctZG5xSDBLazZPWTA0WFRackczMFd1TVhfYjQ3MnkzVWdYNmRUMnl5SEM2bW5RMXc?oc=5",
+      "published_at": "2026-12-08T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "187a3064c1e0afbc",
+      "category": "粒子物理",
+      "title": "寻找新物理学中中微子中性电流和带电电流事件之间的互补性",
+      "text": "寻找新物理学中中微子中性电流和带电电流事件之间的互补性",
+      "source": "APS Journals",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRkJLaENEZjBseDVXdWRnVXIzQ2R1WGJUWjA4c1NBVW5wdWtUZ2dOZG11c1Fmb0VFVkRHVjdibkFuNFM0dzNILXgxQjFjYUc2dkNycTZGRDJFQWp3UEU2MXRQaXNndw?oc=5",
       "published_at": "2026-12-08T08:00:00Z",
       "score": 83
     },
@@ -328,8 +328,8 @@
     {
       "id": "cf68c6a84a09e124",
       "category": "粒子物理",
-      "title": "SuperKEKB/Belle II 项目：开拓精密前沿，探索早期宇宙中的粒子物理",
-      "text": "SuperKEKB/Belle II 项目：开拓精密前沿，探索早期宇宙中的粒子物理",
+      "title": "SuperKEKB/Belle II 项目：开拓精密前沿领域，探索早期宇宙中的粒子物理",
+      "text": "SuperKEKB/Belle II 项目：开拓精密前沿领域，探索早期宇宙中的粒子物理",
       "source": "Brookhaven National Laboratory",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16T3dWVjdjT1YzMVpEcDAzM1dnaXNrdGpHWmRGZWN4czFrMUsxbHIyTk5VZy1YT21lcm9LRGtRNjRMZWJsaC02TjdmRQ?oc=5",
       "published_at": "2026-11-13T08:00:00Z",
@@ -338,8 +338,8 @@
     {
       "id": "41bc743354d9be8f",
       "category": "古生物学",
-      "title": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
-      "text": "美国怀俄明州兰斯组存在上白垩统岸线矿床的证据",
+      "title": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
+      "text": "美国怀俄明州兰斯地层存在上白垩统岸线矿床的证据",
       "source": "PLOS",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BZ3pmS1RLYlF4NVdRMmNkdkM2dUZpS0hDb2tQaktkV3FGeG5UWnVuMU9hS1FWSGtqWHZvb29Ea3FudWNDOGdXU0FaTm5VN0RzakNGRS1wX2tXWXdBRi1nOThaZk5qQk5wSC1hak96ZXVvUDdERzJRV0xPdUdiUQ?oc=5",
       "published_at": "2026-11-12T19:05:16Z",
@@ -348,8 +348,8 @@
     {
       "id": "75a0b609eeffd7e5",
       "category": "古生物学",
-      "title": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
-      "text": "Nyana rooiwalensis：南非最早的近乎完整的蜥脚类恐龙头骨，出土于东开普省三叠纪晚期",
+      "title": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
+      "text": "Nyana rooiwalensis：来自东开普省晚三叠世的南非最早近乎完整的蜥脚类恐龙头骨",
       "source": "royalsocietypublishing.org",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjZycWpTLWY4Q0QtT0c3TmZGSWF2OEEyTldYMmZjcWs4ejVBMEhHX2VVZ2xpalN5azdDWUpvc1hBaDd4NGxkV09haW1NWXdBTFBZY1BfUFJ0Rm5xU1NvaEZ5a180em5YYzZZcUF3TElyWW9GUUViYzJ0UnlTeGJkQ2F0RzhiRVduT3RUVFBGT0pYZ3ZqUzZDN2llSHo3UXBhckpITVBCYWtSQ1o0aFU3NzIwWVpSQQ?oc=5",
       "published_at": "2026-11-11T08:00:00Z",
@@ -408,8 +408,8 @@
     {
       "id": "2bbdc1f01ba47642",
       "category": "古生物学",
-      "title": "埃迪卡拉纪中期到寒武纪早期，后生动物多样化的特点是进化速度加快",
-      "text": "埃迪卡拉纪中期到寒武纪早期，后生动物多样化的特点是进化速度加快",
+      "title": "埃迪卡拉纪中期至寒武纪早期，后生动物多样化的特点是进化速度加快",
+      "text": "埃迪卡拉纪中期至寒武纪早期，后生动物多样化的特点是进化速度加快",
       "source": "Science",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2bVNUeEVPRkdZUjUzczRBNklsZXBkWERBZnc0Rm0wbnJWRThZMmZwcTc4bERaOUw0N05PU1pPQ2QxU0ljX2k3bm9iRkZkZk9hYVVCb0hJb29vNGVOZHNz?oc=5",
       "published_at": "2026-10-30T07:00:00Z",
@@ -464,16 +464,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
       "published_at": "2026-10-23T18:29:53Z",
       "score": 90
-    },
-    {
-      "id": "e1226b20f5b08145",
-      "category": "粒子物理",
-      "title": "暗物质直接探测的有效场论 1 有效理论介绍与总结",
-      "text": "暗物质直接探测的有效场论 1 有效理论介绍与总结",
-      "source": "SLAC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02Y09BcTBnbW50V25WWWlGa0Z4bXZlSzlKM0J4emxVTnFHQlFIcGY2ZGFIckRKY2hmTkNJRlFnMjctbGs0VzROTjVzTXpDWl9JQUxnOGdnS05WTEsxN3dheW1nRkRJcU5YNTlETnppZWh6UQ?oc=5",
-      "published_at": "2026-10-22T06:35:43Z",
-      "score": 83
     },
     {
       "id": "abff581823346a3c",
@@ -584,6 +574,26 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uUGd3TGlMcnJvS3VlRGhNRGh6Q3M4RXZlYXJxdXMyUG1EYWlSM3AtLUJwdU5nYVctWnBaRUJZUWl5YjlsWDNxRTlNN2ducmstSTJzODVXVzJMSnBX?oc=5",
       "published_at": "2026-09-08T18:42:37Z",
       "score": 83
+    },
+    {
+      "id": "5c802e09d467e2ec",
+      "category": "粒子物理",
+      "title": "氚的束缚态贝塔衰变 - 首次观测之路和新的直接中微子质量可观测",
+      "text": "氚的束缚态贝塔衰变 - 首次观测之路和新的直接中微子质量可观测",
+      "source": "Agenda (Indico)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1dROVZWOE9NbjlJaFd2OEZtNndHTDlYNnpIMW5hTHd4MkV5R0xycG5CSHVqbUhTdnpRSGZkckNFLWVPOFhRaW5Vekt6VUNjeXVvRDNBeFpJeXVFMVR4Z0ltd3NGdDBPV3BGLXI3RWFiVXJXeXNIWmFVWmt4TFlLNFR5VkdvSEVpS3pTQU8zMldtVkJSbGR0VnVidVloMmZlMEFEOTk3UzlrOU0?oc=5",
+      "published_at": "2026-09-06T07:00:00Z",
+      "score": 97
+    },
+    {
+      "id": "e4ce3638e64a8e15",
+      "category": "粒子物理",
+      "title": "LZ在寻找暗物质方面看到了令人惊讶的结果",
+      "text": "LZ在寻找暗物质方面看到了令人惊讶的结果",
+      "source": "SLAC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFZmdWRXV0RxaDB2VjdWNWZJeXZoWllQYXpWWUhYaVJHQmQ4UktPcklyMHN6eWtPbW9xbHFQTklKTnEwbGNJZmlIaGJLYkR3OXlsdnNKREVlSWg3dlZkTmZzWndIS01KdXRtTV81a0dyOXhSVVZpS05xdG9XTy1IRktEeTd5WC1iLTNHSjR4Qk80ZGxOaVE?oc=5",
+      "published_at": "2026-09-01T07:00:00Z",
+      "score": 90
     }
   ]
 }
