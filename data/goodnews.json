@@ -1,20 +1,10 @@
 {
-  "updated_at": "2027-01-01T18:27:07.501968Z",
+  "updated_at": "2027-01-01T23:59:51.285482Z",
   "count": 59,
   "auto_count": 61,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
-    {
-      "id": "e73ce446224645a1",
-      "category": "宇宙探索",
-      "title": "韦伯揭示了在其星系之前形成的黑洞",
-      "text": "韦伯揭示了在其星系之前形成的黑洞",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGxoVFVrZDB6WW5wQXV3RDh2SS1hY1lDVmtGY2pMZUNzdklsLVF5TEZRSWN5MVNUdFZWaFdaWVBhMWFGcTVmZ290b04wNVdpNnhiV1R4OVpJYllLMVctTTRvX3NfbFRLbUkyeFBVd253VHdHZk5Idlg5d2JtNXQ0bDJER0tqMmhyNjJZSVdPMGp3WXVqVnQ2TC0zeGtjNHFyeEVTZ2JoRU1ZemdaSWlUV2RzR0QzVk1HdXVjVg?oc=5",
-      "published_at": "2027-01-01T09:59:19Z",
-      "score": 89
-    },
     {
       "id": "8a82d40d17f3be20",
       "category": "宇宙探索",
@@ -24,6 +14,16 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONkVEWF9JU1lZbVlsZFNKZ3M1eWZhczBkVkQ3M3RBVmRLVThwOFk3aGRIbnJtYXBvLUhmZU5QMTI0Q0EzY3B0cGR6TE5TUGxnbm53Mi1vLVpISVVSOHNyN1V2ZnN0SUYtRE5ybWxDdUlVUzEwdXhIYUdkaURuTmQ4V2l0NDU5VkxjdDBuWnI2c1F0dE4yeTltNHBlWFRERjlZekJmc29rZldHaXdzRWxfOXh3V3RuUm9Sdkc3ZkhPNHY?oc=5",
       "published_at": "2026-12-31T20:31:21Z",
       "score": 83
+    },
+    {
+      "id": "e73ce446224645a1",
+      "category": "宇宙探索",
+      "title": "韦伯揭示了在其星系之前形成的黑洞",
+      "text": "韦伯揭示了在其星系之前形成的黑洞",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV3dVUFBCWEVKcFdyR2VzMjlnX2NhTnlTUTZHLWllSk9BdnhWU2RENXVaYmJpOGdHazhlY2xWMnd5dnpQYklCSk1ybFJYM3dVWFM4MWVtcWNySFZmZFgxaVIxN3h5dDZ3NU0xRUFrSzZKVW5EQ3BtZm1CYjZLVlJkU1R4Uy1na29kb2dqR283QU9TQUxIUnhpU1BqRHVQTkhSQ1JzcjZNTGlHd25GakNCYkt4WGdSczBodERYUA?oc=5",
+      "published_at": "2026-12-31T15:33:48Z",
+      "score": 89
     },
     {
       "id": "fd1c5cbfb13d369a",
@@ -166,16 +166,6 @@
       "score": 90
     },
     {
-      "id": "5366c3d1841b10a9",
-      "category": "宇宙探索",
-      "title": "山顶上的罗马人：新的宇宙全景使发现成为可能",
-      "text": "山顶上的罗马人：新的宇宙全景使发现成为可能",
-      "source": "STScI",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORkc0eUpNU05wMnlvUnY1c05jN1Q2NjE5TjdnSlVxSUlWTnhreTVSVzhwM2FLMDQtejc2dGxyRy1xemRkd0pKbnIwU2dBczJpSE5UbllTYkdBaHZlMnNYOHFVVVBIU2FveWV6SE8yZ29fZXRUYUlqLW1sS0hoWi1HNFYyVXFmaFlwbUh3d2NXQ2g4SmpqaU95NjlRX19zYTU4bVJlUHBGYnhjNlFhbXotcWgtd1d5bGYyN3hLa2Z4bkFYcm1ObzNMVEdfaVNnQm5X?oc=5",
-      "published_at": "2026-12-15T19:47:25Z",
-      "score": 83
-    },
-    {
       "id": "197f7d0f7d8900a8",
       "category": "宇宙探索",
       "title": "鲁宾的小行星发现（截至 2026 年 12 月 8 日）",
@@ -282,6 +272,16 @@
       "text": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
+      "published_at": "2026-12-02T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "24bc24609bac7ee9",
+      "category": "宇宙探索",
+      "title": "盖亚银河系及其邻居的新地图",
+      "text": "盖亚银河系及其邻居的新地图",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1RkcXcwOWxSSFJKa2xUdWpud1I2ZTZRVGd2Y0FGSTE0dDdqZmg4VkhwNllxeXloVDJ3T1l6Q0tmcmNiNU1keUwwbXlsRUZHdlYwVFlZN2VTSlZDY3FYemtPTFZPRkJVdWJ1SDB6TTIweUNsNThBdk1CLVMwLTg4cGVmQjgtTW1WU3p2N3ZvRVI5alB6R1E5YmNmYzE0ZDFTeG9OVkZCX2RvWWk1?oc=5",
       "published_at": "2026-12-02T08:00:00Z",
       "score": 83
     },
