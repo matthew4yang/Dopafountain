@@ -1,10 +1,20 @@
 {
-  "updated_at": "2026-12-31T21:47:27.837573Z",
+  "updated_at": "2027-01-01T02:34:10.656500Z",
   "count": 59,
   "auto_count": 61,
   "verified_seed_count": 2,
   "policy": "ONLY 宇宙探索 / 粒子物理 / 古生物学; core facts only; authoritative-source whitelist",
   "items": [
+    {
+      "id": "ee6966977deaab95",
+      "category": "宇宙探索",
+      "title": "哈勃在银河系深处发现了 16 颗候选系外行星",
+      "text": "哈勃在银河系深处发现了 16 颗候选系外行星",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlJSc1N4MkFTQS1UekhPUlRTR0d6bzVoTVl1NDR2MHF5UEpQa2R1MUtYWDFuaTBFMUVBWDk0R05yQTRxekNIQXQyRGJIQmVuWW4tTnZERGs4bXhKdEdvb1hLT1Q0TjI2cjg3VnlWeXhQdWgwMEVxeVd3ekx0WnR5VzdlUlZiV2VJQzBqcFlrdGJaR2c1XzcyRDl5STFZM0gtc0pGS1JuOUZzRTN6X0dnNFc4U1N3X3FZakRJWW5ldlRVSmUyUm1B?oc=5",
+      "published_at": "2026-12-31T00:47:17Z",
+      "score": 89
+    },
     {
       "id": "8a82d40d17f3be20",
       "category": "宇宙探索",
@@ -23,16 +33,6 @@
       "source": "ESA",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRXVIUjZVUlRId0xaUUtRTGZ0SUtVZ1d2NDhMX28tdjVnb3lBTlBTTHJVQThTR3VOX0JFVzh1V3U3eWRqU1ZEUzZEMTV3dXV2eXdPV0tFV0I3ODNaN0FaTnpVd0hyX0xxZC1pY3pFb0ZFVlh3RmhjVEZiVU0zcXpqbFlzNDgtQ3FUNFJfSkdnQlZqYnhEQ0xHcWZQWmJ4Y0NfbUdoUmhjcExwclp5R2hhU0o1aExMS1dlcFZYQlQ5OW1GZjVTaGZ3WjhoZW96RlVLTXBJRDJR?oc=5",
       "published_at": "2026-12-30T17:27:08Z",
-      "score": 83
-    },
-    {
-      "id": "ca302a110d9fae19",
-      "category": "宇宙探索",
-      "title": "fits2web 图像查看器（hlsp_mt_hst_acs-hrc_j9f75al4q-asteroid-24449_f775w_v1-0_sci.fits）",
-      "text": "fits2web 图像查看器（hlsp_mt_hst_acs-hrc_j9f75al4q-asteroid-24449_f775w_v1-0_sci.fits）",
-      "source": "Hubble Legacy Archive (HLA)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYTNQdERtTmRZRDFvc2pBTFBnMUpGeDRDOV85Z2hjR1ZCc2hrUW9hS1ZrX0M3WXZCTkd2QllOUllacDM1Wk5FcmVJbEcyWEhzNHczNmU5amppMFNhWjVfeEZ0djVRMXg5eVNmbXlnNGpObVN2cTZxQkN4eDRGdDhXZmJmeE52cTQ5RGFmVS12azdtOXFJN0NjNVpDcTFWMTFLUFM5dk5PS0djdU9DNmR1Y0FjNlRJMGtHZDdMX1Z0TnFGWE9Ic2ZiYzN3?oc=5",
-      "published_at": "2026-12-30T14:07:38Z",
       "score": 83
     },
     {
@@ -123,6 +123,16 @@
       "source": "NASA",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUt3dkNCZk9xYm5hTjA0dzRQLVcySHNOMnRXV2pIZWl3Z0RCNkk1VTNXNHVHWWpoSVluZXNpX01YdlpxMDVLenFocjZCM1JSMjV1RW9ncUNGUllLUERKWjMwQTdnbDlVYnhpZkVjemN6bHlKUVRtYkhzZlpwRGJOejNNNVhWS0E2N1o0aGo4dC1zVG50eVItVzBwdG5BUQ?oc=5",
       "published_at": "2026-12-21T08:00:00Z",
+      "score": 83
+    },
+    {
+      "id": "c02b65a12255b4fd",
+      "category": "宇宙探索",
+      "title": "韦伯探测到迄今为止最远的黑洞合并",
+      "text": "韦伯探测到迄今为止最远的黑洞合并",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjVrVnpYb0R6YjJ2U1A2OXlJclBiOGlJbmdZRGNJRDNvODE5UFBuQ0Q4RDRPeDVDR0wyY1UwRkstQmZGOEYxaHJyUExhTlV3dVFDMW9qNUhoRThOeUFUZ3pYTGtQZGxsUVM5Yy00T2FhZno0cExUSi0tRXY4aS15Mjlza2QxblhtWTlYaEp2clRWWlByay1CUlFlVEdPNmxNUXFjcUl0MVV3UmxZaklMTXU1NXJHYjZUOEE?oc=5",
+      "published_at": "2026-12-19T18:52:04Z",
       "score": 83
     },
     {
@@ -226,13 +236,13 @@
       "score": 83
     },
     {
-      "id": "02090603073ca25b",
-      "category": "粒子物理",
-      "title": "用于声学中微子探测的光纤水听器",
-      "text": "用于声学中微子探测的光纤水听器",
-      "source": "DESY",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TQVk3QUd4VzhSdUc0OW1Cakx0N1FYVE1TcExyN0poczByTEY4dEtKSDE5ZkNrYjQ3bFRjZVBSSVQ1eWllX3BBZzdZYw?oc=5",
-      "published_at": "2026-12-03T05:53:00Z",
+      "id": "18990d79e047cd49",
+      "category": "宇宙探索",
+      "title": "揭开美国宇航局罗马太空望远镜第一张图像的科学面纱",
+      "text": "揭开美国宇航局罗马太空望远镜第一张图像的科学面纱",
+      "source": "STScI",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSEdoZFFaZU1ORXh1Yk5qdmJzdWlXWVRPU0swc2Z3TFMxYkVJMllJbGJyZHhYems2RUp5RHBOUTZmUWY5YWs0STlyRWw2SWxYVWVpdzJfd2tLSGZfZlE5UzVCQ2Zxc1BBTkg4QXFXOWhWQmhZOGNYZlkwR2VIRUxqWU1uemk3T1VTX0JvU0wzMUR1MDNSakhhZUZsS2tVcW9ZUXhjYmdEampkNVRMNW1TU1YzQk02M3AxNGUtR1RiYzdhOENqV1MyNHVsZDhucG4zYkphaVFNamdnSGZTNU9nOHBUMkptQkxZbXl5eTlUX08ydWNERzZlclAtdTVKZHgwRDk2alhjNFU0bkhWVExnNHhiX0Ztdw?oc=5",
+      "published_at": "2026-12-02T10:16:20Z",
       "score": 83
     },
     {
@@ -366,16 +376,6 @@
       "score": 83
     },
     {
-      "id": "90e82e6ebd9328e3",
-      "category": "宇宙探索",
-      "title": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
-      "text": "NOIRLab Nuggets：发现最遥远的星系原超星系团",
-      "source": "NOIRLab",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXNDUDJrajk1RlR6V1hhbnNyc296SUdDN3FTQUdtM3A5bzRVRlYtSW4wVDMtVVBXVllfT0JQRVd0ZXhHMmZVUU1SUFlSWUctc0pQelBLVFFEU3VjenNwZEVR?oc=5",
-      "published_at": "2026-11-05T08:00:00Z",
-      "score": 83
-    },
-    {
       "id": "749e0c11e05e761b",
       "category": "粒子物理",
       "title": "LHCb 发现了百亿分之一粒子衰变的证据 – 家",
@@ -436,16 +436,6 @@
       "score": 89
     },
     {
-      "id": "ada703b5149ce406",
-      "category": "宇宙探索",
-      "title": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
-      "text": "美国宇航局资助的研究详细介绍了迄今为止发现的最古老的火星陨石之一",
-      "source": "NASA",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEs0UzdnZHp1cHhudDNsa1BwX3p4eTc4REM4dzJ4ZnMwOWtTX3BubGdWSEdFMXVEeUFYU3AwNEJpRnFqdS1PMVcxbnBGR29yZWk5R2lhZ3h4cUhKemVvLWlfQ0RQakdZV28xUjdFa2tyclN1a2RwRjJKMDFuY19MUVpZa1UteWdjV1kwQkItdWFhU1VGdHRETkYwUjYyZw?oc=5",
-      "published_at": "2026-10-29T07:00:00Z",
-      "score": 83
-    },
-    {
       "id": "09018a2c3528e598",
       "category": "古生物学",
       "title": "使用自然历史博物馆的化石收藏发现了新的英国恐龙，以忠诚的父亲和丈夫的名字命名",
@@ -464,6 +454,16 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmpiUkNYenhwRGVBUEJSTXdDUWU3VjlRRENIbXZyNkRlQjQ0UHJ4M2prbEIzVXI4SDF4R0NWUXVFZm5kNmxuWU9OenBWSlZfQndGQWRsTmJkalN0ZkE5VXFlb1E1YlB0am0waE1wa1A5bnRORlNaV0Y0cnFUUmFLX01haw?oc=5",
       "published_at": "2026-10-23T18:29:53Z",
       "score": 90
+    },
+    {
+      "id": "e1226b20f5b08145",
+      "category": "粒子物理",
+      "title": "暗物质直接探测的有效场论 1 有效理论介绍与总结",
+      "text": "暗物质直接探测的有效场论 1 有效理论介绍与总结",
+      "source": "SLAC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02Y09BcTBnbW50V25WWWlGa0Z4bXZlSzlKM0J4emxVTnFHQlFIcGY2ZGFIckRKY2hmTkNJRlFnMjctbGs0VzROTjVzTXpDWl9JQUxnOGdnS05WTEsxN3dheW1nRkRJcU5YNTlETnppZWh6UQ?oc=5",
+      "published_at": "2026-10-22T06:35:43Z",
+      "score": 83
     },
     {
       "id": "abff581823346a3c",
